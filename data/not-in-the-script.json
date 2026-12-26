@@ -46,7 +46,7 @@
       "claim": "Of 285 virus genomes written by a genome language model and tested in the lab, 16 gave working viruses that infect E. coli. Published in Science on 6 August 2026.",
       "source": "https://arcinstitute.org/news/hie-king-first-synthetic-phage",
       "find": "This protocol enabled rapid testing of 285 designs",
-      "also": ["https://doi.org/10.1126/science.aec2657"]
+      "also": ["https://cen.acs.org/biological-chemistry/genomics/ai-program-designs-new-bacteriophages/104/web/2026/08"]
     },
     {
       "id": "dna-atlas",
@@ -60,7 +60,7 @@
       "claim": "AlphaGenome Atlas holds predictions for the effects of all 9 billion possible single-letter changes in the human genome. They are predictions of a model, not measurements.",
       "source": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
       "find": "every single-letter change possible",
-      "also": ["https://www.nature.com/articles/d41586-026-02835-4"]
+      "also": ["https://spectrum.ieee.org/alphagenome-atlas"]
     },
     {
       "id": "proteins",
@@ -116,7 +116,7 @@
       "claim": "The first patient received rentosertib in a phase 3 trial for idiopathic pulmonary fibrosis in September 2026. The company says that both the target and the molecule were found with generative AI. The drug is not approved.",
       "source": "https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3",
       "find": "it has dosed the first patient with Rentosertib",
-      "also": ["https://www.nature.com/articles/s41591-025-03743-2"]
+      "also": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC12353801/"]
     }
   ],
   "left_out": [
