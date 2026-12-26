@@ -8,7 +8,7 @@ In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes mus
 
 1. `data/abilities.json` lists 30 things Samantha does in the screenplay. 25 of them have a test for "yes" and "partly".
 2. `RULES.md` says what counts as available, what counts as evidence and who grades.
-3. `data/snapshots/<date>/` holds the evidence of one round, one file per company, each claim with its source.
+3. `COLLECT.md` is the same brief for all three companies. `data/snapshots/<date>/` holds the evidence of one round, one file per company, each claim with its source.
 4. A model from a company that isn't graded gives the grades. A person settles the disagreements.
 
 ## The page (planned)
@@ -19,7 +19,7 @@ Every ability has its own icon, so that you recognise it wherever it is mentione
 
 ```bash
 deno task check          # are all files complete and well-formed?
-deno task check --links  # also opens every source and looks for the passage it is cited for
+deno task check --links  # also opens every source and looks for the phrase it is cited for
 ```
 
 This is a fan project. It has no connection to the makers of the film or to Anthropic, Google or OpenAI.

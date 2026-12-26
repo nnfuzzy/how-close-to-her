@@ -1,8 +1,13 @@
 {
   "tasks": {
-    "check": "deno run --allow-read=data --allow-net tools/check.ts"
+    "check": "deno run --allow-read=data,cache --allow-net tools/check.ts",
+    "page": "deno run --allow-net --allow-write=cache tools/page.ts"
   },
   "fmt": {
-    "exclude": ["data/", "cache/", "*.md"]
+    "exclude": [
+      "data/",
+      "cache/",
+      "*.md"
+    ]
   }
 }

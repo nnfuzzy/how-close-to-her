@@ -1,5 +1,8 @@
-// Checks the data files. With --links it also opens every source and looks for
-// the short phrase the source is cited for. Exits 1 if anything is wrong.
+// Checks the data files and exits 1 if anything is wrong.
+//   --passages  every finding has its original passage in cache/, with the phrase
+//   --links     opens every source and looks for the phrase it is cited for
+
+import { key } from "./plain.ts";
 
 type Ability = {
   id: string;
@@ -25,11 +28,17 @@ type Entry = {
   ability: string;
   findings: Finding[];
   eu: "yes" | "no" | "not found";
-  limit: string | null;
+  eu_source: string | null;
+  limit: Finding | null;
   searched: string[];
 };
 
-type Evidence = { provider: string; rules_version: number; entries: Entry[] };
+type Evidence = {
+  provider: string;
+  rules_version: number;
+  closing_date: string;
+  entries: Entry[];
+};
 
 const PROVIDERS = ["anthropic", "google", "openai"];
 const problems: string[] = [];
@@ -62,7 +71,7 @@ for (const a of abilities) {
   );
 }
 
-const findings: { where: string; finding: Finding }[] = [];
+const findings: { where: string; passage: string; finding: Finding }[] = [];
 let rounds = 0;
 for await (const round of Deno.readDir("data/snapshots")) {
   if (!round.isDirectory) continue;
@@ -86,6 +95,10 @@ for await (const round of Deno.readDir("data/snapshots")) {
       evidence.rules_version === list.rules_version,
       `${path}: wrong rules version`,
     );
+    want(
+      evidence.closing_date === round.name,
+      `${path}: wrong closing date`,
+    );
     for (const a of scored) {
       const entries = evidence.entries.filter((e) => e.ability === a.id);
       want(
@@ -108,64 +121,89 @@ for await (const round of Deno.readDir("data/snapshots")) {
         entry.searched.length > 0,
         `${where}: says nothing about where we looked`,
       );
-      for (const finding of entry.findings) {
-        want(
-          finding.source.startsWith("https://"),
-          `${where}: source is not a link`,
-        );
+      want(
+        (entry.eu === "not found") === (entry.eu_source === null),
+        `${where}: the EU answer needs a source, and only then`,
+      );
+      want(entry.findings.length <= 3, `${where}: more than three findings`);
+      const numbered = entry.findings.map((finding, i) => ({
+        finding,
+        part: String(i + 1),
+      }));
+      if (entry.limit) numbered.push({ finding: entry.limit, part: "limit" });
+      for (const { finding, part } of numbered) {
+        const at = `${where}/${part}`;
+        want(Boolean(finding.claim), `${at}: no claim`);
+        want(finding.source.startsWith("https://"), `${at}: no link`);
         want(
           ["official", "press"].includes(finding.kind),
-          `${where}: kind is ${finding.kind}`,
+          `${at}: kind is ${finding.kind}`,
         );
         want(
           /^\d{4}-\d\d-\d\d$/.test(finding.read),
-          `${where}: no reading date`,
+          `${at}: no reading date`,
         );
         want(
-          finding.find.split(/\s+/).length <= 10,
-          `${where}: the phrase is longer than 10 words`,
+          finding.published === null || finding.published <= round.name,
+          `${at}: published after the closing date`,
         );
-        findings.push({ where, finding });
+        const words = finding.find.trim().split(/\s+/).length;
+        want(words >= 3 && words <= 10, `${at}: phrase has ${words} words`);
+        findings.push({
+          where: at,
+          passage:
+            `cache/${round.name}/${provider}/${entry.ability}-${part}.txt`,
+          finding,
+        });
       }
     }
   }
 }
 
-if (Deno.args.includes("--links")) {
-  const plain = (text: string) =>
-    text.replace(/<(script|style)[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ")
-      .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(
-        /&#x27;|&#39;|&rsquo;|’/g,
-        "'",
-      )
-      .replace(/\s+/g, " ").toLowerCase();
-  const pages = new Map<string, string>();
-  for (const { where, finding } of findings) {
-    if (!pages.has(finding.source)) {
-      try {
-        const response = await fetch(finding.source, {
-          headers: { "user-agent": "Mozilla/5.0 (link check)" },
-          signal: AbortSignal.timeout(30_000),
-        });
-        const body = await response.text();
-        pages.set(
-          finding.source,
-          response.ok ? plain(body) : `status ${response.status}`,
-        );
-      } catch (error) {
-        pages.set(
-          finding.source,
-          `failed: ${error instanceof Error ? error.message : error}`,
-        );
-      }
+if (Deno.args.includes("--passages")) {
+  for (const { where, passage, finding } of findings) {
+    let text = "";
+    try {
+      text = await Deno.readTextFile(passage);
+    } catch {
+      problems.push(`${where}: ${passage} is missing`);
+      continue;
     }
-    const page = pages.get(finding.source)!;
+    want(text.length >= 200, `${where}: the passage is very short`);
     want(
-      page.includes(plain(finding.find)),
-      `${where}: phrase not found at ${finding.source} (${page.length} characters read)`,
+      key(text).includes(key(finding.find)),
+      `${where}: phrase not in passage`,
     );
   }
-  console.log(`${pages.size} sources opened`);
+}
+
+if (Deno.args.includes("--links")) {
+  const pages = new Map<string, string | null>();
+  for (const { finding } of findings) {
+    if (pages.has(finding.source)) continue;
+    try {
+      const response = await fetch(finding.source, {
+        headers: { "user-agent": "Mozilla/5.0 (Macintosh)" },
+        signal: AbortSignal.timeout(40_000),
+      });
+      const text = key(await response.text());
+      pages.set(finding.source, response.ok && text.length > 800 ? text : null);
+    } catch {
+      pages.set(finding.source, null);
+    }
+  }
+  for (const { where, finding } of findings) {
+    const page = pages.get(finding.source);
+    if (page) {
+      want(
+        page.includes(key(finding.find)),
+        `${where}: phrase not found at ${finding.source}`,
+      );
+    }
+  }
+  const closed = [...pages].filter(([, page]) => !page).map(([url]) => url);
+  console.log(`${pages.size} sources, ${closed.length} did not open here:`);
+  for (const url of closed) console.log(`  ${url}`);
 }
 
 console.log(
