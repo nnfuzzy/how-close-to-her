@@ -1,0 +1,827 @@
+{
+  "about": "What was found in the trial of 2026-12-26: three models with the same search tool, and Codex with its own. find is the phrase that stands on the page. The passages themselves are not here, they belong to the sites.",
+  "findings": {
+    "gpt": {
+      "anthropic/grow": [
+        {
+          "claim": "On Free, Pro, Max and Ultra, memory is on by default and Claude updates editable notes as you chat, using saved text to inform later replies.",
+          "source": "https://support.claude.com/en/articles/11817273-claude-chat-search-and-memory",
+          "kind": "official",
+          "published": "2026-12-22",
+          "find": "Claude updates memory as you chat."
+        },
+        {
+          "claim": "Anthropic distinguishes details saved in a user’s account for later chats from the separate use of conversations to train future models.",
+          "source": "https://academy.claude.com/tutorials/what-does-ai-know-about-me",
+          "kind": "official",
+          "published": "2026-08-21",
+          "find": "this isn't the model itself remembering you"
+        },
+        {
+          "claim": "Transformer reported that Claude stored chat information in a separate database rather than updating the model’s underlying weights during conversations.",
+          "source": "https://www.transformernews.ai/p/teaching-ai-to-continual-learning",
+          "kind": "press",
+          "published": "2026-01-22",
+          "find": "it can't update its underlying weights"
+        }
+      ],
+      "anthropic/mood": [
+        {
+          "claim": "Anthropic says voice mode is available on all plans including Free and converts speech to text, but does not say whether it also detects vocal emotion.",
+          "source": "https://support.claude.com/en/articles/11101966-use-voice-mode",
+          "kind": "official",
+          "published": "2026-12-04",
+          "find": "Your speech is converted to text"
+        },
+        {
+          "claim": "PrepPartnr reports that Claude’s mobile voice mode strips out vocal inflection before Sonnet or Opus reads the transcript.",
+          "source": "https://www.preppartnr.com/guides/best-ai-case-interview-tools",
+          "kind": "press",
+          "published": "2026-08-01",
+          "find": "strips raw vocal prosody before the LLM sees your response"
+        },
+        {
+          "claim": "SiTech claims that Claude’s July voice mode update lets it recognize happiness, frustration or tension in a speaker’s tone and adapt its replies.",
+          "source": "https://sitech.ge/en/blog/anthropic-claude-voice-mode-2026",
+          "kind": "press",
+          "published": "2026-07-24",
+          "find": "happy, frustrated, or tense, and adjust its responses accordingly"
+        }
+      ],
+      "anthropic/without-words": [
+        {
+          "claim": "Claude Code’s opt-in agent teams exchange plain text or structured protocol messages directly through JSON mailbox files, and users can open each teammate’s transcript.",
+          "source": "https://code.claude.com/docs/en/agent-teams",
+          "kind": "official",
+          "published": "2026-09-17",
+          "find": "plain text or a structured protocol message"
+        },
+        {
+          "claim": "Anthropic describes research subagents condensing tens of thousands of tokens of work into summaries of typically 1,000–2,000 tokens for the lead agent.",
+          "source": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "kind": "official",
+          "published": "2025-09-29",
+          "find": "returns only a condensed, distilled summary"
+        },
+        {
+          "claim": "Claude Cowork can coordinate multiple subagents in parallel for individual subscribers on Pro, Max and Ultra, but its help page does not specify the message format.",
+          "source": "https://support.claude.com/en/articles/13345190-getting-started-with-local-agent-mode",
+          "kind": "official",
+          "published": "2026-12-15",
+          "find": "Claude may coordinate multiple sub-agents working simultaneously"
+        }
+      ],
+      "google/grow": [
+        {
+          "claim": "Google says Gemini uses past chats to personalize replies and lets users review and delete information in a saved memory summary.",
+          "source": "https://support.google.com/gemini/answer/16598469?hl=en-24&co=GENIE.Platform%3DDesktop",
+          "kind": "official",
+          "published": null,
+          "find": "information saved in your memory summary"
+        },
+        {
+          "claim": "FutureSearch reports that Gemini retrieves stored personal context rather than changing the model’s weights during conversations.",
+          "source": "https://futuresearch.ai/app/p/a/dwarkesh-continual-learning-milestone-dates",
+          "kind": "press",
+          "published": "2026-11-26",
+          "find": "retrieving stored context rather than altering model weights"
+        },
+        {
+          "claim": "Google announced a gradual global rollout of settings that let Gemini users keep chat history while opting out of generative AI model training.",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls",
+          "kind": "official",
+          "published": "2026-11-16",
+          "find": "while opting out of generative AI model training"
+        }
+      ],
+      "google/mood": [
+        {
+          "claim": "Google says Gemini Live 1 powers the mobile app and reports a voice benchmark that includes emotion understanding and alignment, but does not specify how the app responds to tone alone.",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1?stream=top",
+          "kind": "official",
+          "published": "2026-12-16",
+          "find": "emotion understanding, and emotion alignment"
+        },
+        {
+          "claim": "Google began rolling out the updated Gemini Live for free on Android and iOS in more than 70 languages and dialects.",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent?output=1",
+          "kind": "official",
+          "published": "2026-12-14",
+          "find": "for free in 70+ languages and dialects"
+        },
+        {
+          "claim": "Google explicitly described responding differently to identical words spoken in different tones for the Gemini 2.5 Flash native audio developer preview in Google AI Studio.",
+          "source": "https://blog.google/technology/google-deepmind/gemini-2-5-native-audio",
+          "kind": "official",
+          "published": "2025-06-03",
+          "find": "responds to the user's tone of voice"
+        }
+      ],
+      "google/without-words": [
+        {
+          "claim": "In Antigravity’s /swarm mode, agents use @mentions to exchange questions, code-change summaries and test results on a board users can read and search, with no private messages between workers.",
+          "source": "https://antigravity.google/docs/swarm",
+          "kind": "official",
+          "published": "2026-11-10",
+          "find": "Workers don't message each other privately"
+        },
+        {
+          "claim": "Google began rolling out /swarm in preview for Google AI Pro and Ultra subscribers in the Antigravity app and command-line interface in November 2026.",
+          "source": "https://cellcog.ai/blog/google-antigravity-swarm",
+          "kind": "press",
+          "published": "2026-11-11",
+          "find": "Plans: Google AI Pro and Google AI Ultra"
+        },
+        {
+          "claim": "In the English-language Gemini app for Mac, personal account holders over 18 in supported regions can use Antigravity coding agents that bring in other agents for complex tasks.",
+          "source": "https://support.google.com/gemini/answer/18755601?hl=en-ca&ref_topic=16079905",
+          "kind": "official",
+          "published": null,
+          "find": "it brings in other agents to help"
+        }
+      ],
+      "openai/grow": [
+        {
+          "claim": "OpenAI’s upgraded Dreaming system automatically combines information from past chats to personalize later replies, launching for US Plus and Pro users with Free, Go and more countries to follow.",
+          "source": "https://openai.com/index/chatgpt-memory-dreaming",
+          "kind": "official",
+          "published": "2026-12-02",
+          "find": "automatically curate memories in the background by referencing chat history"
+        },
+        {
+          "claim": "ChatGPT stores memory outside the model, so it can miss stored information if that information is not retrieved for a reply.",
+          "source": "https://community.openai.com/t/gpt-6-reliability-repeated-memory-failures-and-false-confidence/1405278/3",
+          "kind": "official",
+          "published": "2026-10-11",
+          "find": "ChatGPT's memory isn't stored inside the model itself."
+        },
+        {
+          "claim": "Independent researcher Shlok Khemani found that ChatGPT updates a separate text profile from conversations without changing the model’s weights.",
+          "source": "https://finance.biggo.com/news/21c6a495ef5a2b19",
+          "kind": "press",
+          "published": "2026-08-12",
+          "find": "the model's weights do not change"
+        }
+      ],
+      "openai/mood": [
+        {
+          "claim": "OpenAI describes GPT‑Live‑1.2 recognizing who is speaking and when it is being addressed, but does not say it responds to distress in the speaker’s tone.",
+          "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "kind": "official",
+          "published": "2026-12-19",
+          "find": "recognize when it's being addressed"
+        },
+        {
+          "claim": "ChatGPT Voice defaults to GPT‑Live‑1.2 Quip on Free and Go and GPT‑Live‑1.2 on Plus and Pro, with Advanced Voice retired.",
+          "source": "https://openai.com/index/introducing-gpt-live-1-2",
+          "kind": "official",
+          "published": "2026-12-19",
+          "find": "Quip is now the default voice model for Free"
+        },
+        {
+          "claim": "OpenAI says ChatGPT Voice waits when a speaker pauses to think, without attributing an emotional meaning to the pause.",
+          "source": "https://openai.com/index/introducing-gpt-live/",
+          "kind": "official",
+          "published": "2026-07-08",
+          "find": "ChatGPT Voice now waits instead of jumping in"
+        }
+      ],
+      "openai/without-words": [
+        {
+          "claim": "On eligible accounts, ChatGPT Work lets users delegate tasks to subagents and inspect each completed agent’s result in the chat.",
+          "source": "https://developers.openai.com/codex/agent-configuration/subagents",
+          "kind": "official",
+          "published": "2026-12-04",
+          "find": "the chat shows their activity and results"
+        },
+        {
+          "claim": "OpenAI describes subagents returning summaries to the main agent instead of sending all their intermediate work.",
+          "source": "https://developers.openai.com/codex/agent-configuration/subagents",
+          "kind": "official",
+          "published": "2026-12-04",
+          "find": "Return summaries from subagents instead of raw intermediate output."
+        },
+        {
+          "claim": "The widely shared demonstration of two agents switching from speech to electronic chirps was an ElevenLabs hackathon prototype, not a ChatGPT product announcement.",
+          "source": "https://www.infobip.com/blog/gibberlink-ai-secret-language",
+          "kind": "press",
+          "published": "2026-06-01",
+          "find": "Gibberlink is still a proof-of-concept, not a production standard."
+        }
+      ]
+    },
+    "gemini": {
+      "anthropic/grow": [
+        {
+          "claim": "On Free, Pro, Max, and Ultra plans, Claude's memory is enabled by default and stores editable notes on individual topics from chats to bring into later conversations.",
+          "source": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-conversations",
+          "kind": "official",
+          "published": "2026-12-18",
+          "find": "Claude saves memory as a set of individual topics"
+        },
+        {
+          "claim": "Claude also lets users on all plans set stored account-wide instructions, project instructions, and skills that shape how Claude responds across conversations.",
+          "source": "https://support.claude.com/en/articles/10185728-understanding-claude-s-personal-preferences",
+          "kind": "official",
+          "published": "2026-12-12",
+          "find": "applied to all of your conversations with Claude"
+        },
+        {
+          "claim": "Independent tracking of deployed frontier models reports that Claude's memory and personalization use context injection and retrieval without updating the model's weights from user sessions.",
+          "source": "https://futuresearch.ai/fact-sheets/continual-learning",
+          "kind": "press",
+          "published": "2026-11-25",
+          "find": "retrieval or context injection with no weight change"
+        }
+      ],
+      "anthropic/mood": [
+        {
+          "claim": "In Claude's voice mode, available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise) on mobile, desktop, web, and Apple Watch, spoken input is converted to text and handled by the same models used in text chat, with no documented support for reading vocal tone or emotion.",
+          "source": "https://support.claude.com/en/articles/11101966-use-voice-mode?q=research+web&s=09",
+          "kind": "official",
+          "published": "2026-12-04",
+          "find": "Your speech is converted to text"
+        },
+        {
+          "claim": "Claude Mobile's dictation feature, available on all plans for iOS and Android, only converts speech into written text prompts and returns text replies.",
+          "source": "https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile",
+          "kind": "official",
+          "published": "2026-12-17",
+          "find": "Dictation turns your speech into text"
+        },
+        {
+          "claim": "For developers using Anthropic's OpenAI SDK compatibility layer for the Claude API, audio inputs are not supported and requests containing input_audio return a 400 error.",
+          "source": "https://docs.anthropic.com/en/api/openai-sdk",
+          "kind": "official",
+          "published": "2020-10-01",
+          "find": "Audio and file inputs are not supported."
+        }
+      ],
+      "anthropic/without-words": [
+        {
+          "claim": "In Claude Platform Managed Agents, subagents and dynamic workflow agents exchange work through separate session threads with conversation history that users can list, stream, and read.",
+          "source": "https://platform.claude.com/docs/en/managed-agents/multi-agent",
+          "kind": "official",
+          "published": null,
+          "find": "and can read each of its threads"
+        },
+        {
+          "claim": "In the Research feature of Claude apps, parallel subagents explore topics in separate context windows and pass condensed text tokens back to a lead research agent.",
+          "source": "https://www.anthropic.com/research/multi-agent-research-system",
+          "kind": "official",
+          "published": "2025-06-13",
+          "find": "condensing the most important tokens for the lead research agent"
+        },
+        {
+          "claim": "Independent reporting in December 2026 states that conventional AI agents exchange information in text, while non-verbal numerical communication (\"neuralese\") has been demonstrated in academic research like LatentMAS rather than released in Claude.",
+          "source": "https://www.zmescience.com/future/ai-agents-communicate-neuralese",
+          "kind": "press",
+          "published": "2026-12-10",
+          "find": "they typically exchange information in text"
+        }
+      ],
+      "google/grow": [
+        {
+          "claim": "As of November 2026, no publicly known frontier chat model, including Gemini 4 Neon, updates its weights from live user sessions, and shipped Gemini personalization relies on retrieval or context injection with no weight change.",
+          "source": "https://futuresearch.ai/fact-sheets/continual-learning",
+          "kind": "press",
+          "published": "2026-11-25",
+          "find": "retrieval or context injection with no weight change"
+        },
+        {
+          "claim": "All Gemini users can store custom instructions that apply to every chat, while U.S. personal-account users over 18 on a Google AI plan with Memory enabled can also have Gemini remember specific facts and preferences across conversations.",
+          "source": "https://support.google.com/gemini/answer/16598625?hl=en&co=GENIE.Platform%3DDesktop",
+          "kind": "official",
+          "published": "2026-06-02",
+          "find": "add instructions or have Gemini remember specific facts"
+        },
+        {
+          "claim": "Google's Personal Intelligence feature, launched in beta for U.S. Google AI Pro and AI Ultra subscribers, references connected personal data to generate replies rather than training the model directly on it, and filters or obfuscates personal data before any general prompt-response training.",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence?_bhlid=06d4bd14c9983676596ec7f06fb96c7942470a8e",
+          "kind": "official",
+          "published": "2026-01-14",
+          "find": "They are referenced to deliver the reply."
+        }
+      ],
+      "google/mood": [
+        {
+          "claim": "Google introduced affective dialog in Gemini 2.5 Flash preview for developers in Google AI Studio and Vertex AI so the model could respond to a user's tone of voice.",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-2-5-native-audio",
+          "kind": "official",
+          "published": "2025-06-03",
+          "find": "Gemini 2.5 responds to the user's tone of voice"
+        },
+        {
+          "claim": "Google's Gemini 3.8 Live Extended Thinking documentation states that affective dialogue has been removed from the Gemini Live API.",
+          "source": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live-extended-thinking",
+          "kind": "official",
+          "published": "2026-09-15",
+          "find": "Removed from the API."
+        },
+        {
+          "claim": "A review of Google's Live API documentation notes that affective dialog for adapting replies to a user's emotional tone was supported only on the Gemini 2.5 native audio preview model—scheduled for shutdown on November 17, 2026—and was not supported in Gemini 3.1 or removed in the Gemini 3.8 Live models.",
+          "source": "https://www.fullduplex.ai/blog/v16-google-deepmind",
+          "kind": "press",
+          "published": "2026-11-10",
+          "find": "only on the 2.5 model and has been removed"
+        }
+      ],
+      "google/without-words": [
+        {
+          "claim": "In Gemini Apps for ordinary users, the Gemini agent works in one ongoing personal conversation that handles tasks across connected Google apps and a visible remote Chrome browser, with no feature for talking to other AIs in an unreadable form.",
+          "source": "https://support.google.com/gemini/answer/19051148?hl=EN-AU&co=GENIE.Platform%3DDesktop",
+          "kind": "official",
+          "published": "2026-12-20",
+          "find": "hand off work across your Google apps and the web"
+        },
+        {
+          "claim": "Google's specialized coworker agents called minis, which coordinate tasks across teammates and systems using their own Workspace accounts, are offered in preview for business customers rather than consumer plans.",
+          "source": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion?ref=franklineh.com",
+          "kind": "official",
+          "published": "2026-12-09",
+          "find": "specialized coworker agents, called \"minis,\" in preview today"
+        },
+        {
+          "claim": "Google's Agent2Agent (A2A) protocol enables AI agents to communicate and exchange information, but it is an open developer protocol built for coordinating enterprise platforms and workflows rather than a non-verbal consumer feature.",
+          "source": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability?ref=cms.llms.blog",
+          "kind": "official",
+          "published": "2025-04-09",
+          "find": "coordinate actions on top of various enterprise platforms"
+        }
+      ],
+      "openai/grow": [
+        {
+          "claim": "OpenAI's December 2026 Dreaming memory update, rolling out first to Plus and Pro users in the US before expanding to Free, Go, and additional countries, uses a background process to synthesize a reviewable memory summary as context from past conversations.",
+          "source": "https://openai.com/index/chatgpt-memory-dreaming",
+          "kind": "official",
+          "published": "2026-12-02",
+          "find": "memories synthesized by dreaming are reviewable through a summary"
+        },
+        {
+          "claim": "ChatGPT personalizes responses using stored sources such as past chats, saved memories, custom instructions, saved files, and connected apps, depending on plan and region, and users can edit or disable these memory controls.",
+          "source": "https://help.openai.com/en/articles/8590148-memory-faq-8",
+          "kind": "official",
+          "published": "2026-08-14",
+          "find": "relevant information from past conversations to personalize future responses"
+        },
+        {
+          "claim": "Independent tracking of deployed AI systems reports that no publicly known frontier chat model updates its weights from live user sessions and that ChatGPT Memory uses retrieval or context injection without changing model weights.",
+          "source": "https://futuresearch.ai/fact-sheets/continual-learning",
+          "kind": "press",
+          "published": "2026-11-25",
+          "find": "retrieval or context injection with no weight change"
+        }
+      ],
+      "openai/mood": [
+        {
+          "claim": "As of December 11, 2026, OpenAI retired Advanced and Standard Voice and made the full-duplex GPT-Live model the default for ChatGPT Voice.",
+          "source": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+          "kind": "official",
+          "published": "2026-12-11",
+          "find": "ChatGPT Voice now uses GPT-Live by default."
+        },
+        {
+          "claim": "ChatGPT Voice with Live is available to Free users (with limited access to Live 1.2 Quip) and paid subscribers (Live 1.2 on Plus and Pro), and its help page documents users explicitly asking ChatGPT to change its own tone or pace rather than ChatGPT reacting to emotion in the user's voice.",
+          "source": "https://help.openai.com/en/articles/8400625-voice-mode-faq",
+          "kind": "official",
+          "published": "2026-09-12",
+          "find": "ask ChatGPT to change its tone, pace"
+        },
+        {
+          "claim": "GPT-Live-1 processes incoming and outgoing audio directly within a single model while delegating deeper reasoning to a backend text model, and its documented tone capability lets developers shape the agent's tone through system prompts rather than detecting user vocal emotion.",
+          "source": "https://openai.com/index/introducing-gpt-live-1-in-the-api",
+          "kind": "official",
+          "published": "2026-09-10",
+          "find": "reasons over incoming and outgoing audio together"
+        }
+      ],
+      "openai/without-words": [
+        {
+          "claim": "In ChatGPT agent mode on Pro, Plus, and Team plans, ChatGPT acts through browsers, a terminal, APIs, and connected apps while giving users an on-screen narration of what it is doing.",
+          "source": "https://openai.com/index/introducing-chatgpt-agent",
+          "kind": "official",
+          "published": "2026-12-02",
+          "find": "provides visibility into exactly what ChatGPT is doing"
+        },
+        {
+          "claim": "When ChatGPT connects to an external AI agent via Model Context Protocol (MCP), it exchanges readable structured JSON inputs and results rather than an unreadable or coded format.",
+          "source": "https://developers.openai.com/cookbook/examples/partners/aws/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/chatgpt_agents_sdk_aws_agentcore_cookbook",
+          "kind": "official",
+          "published": "2026-09-03",
+          "find": "call them with structured inputs, and receive structured results"
+        },
+        {
+          "claim": "In eligible ChatGPT Enterprise workspaces, OpenAI's always-on dots agent runs tasks across its own cloud computer, connected apps, and separate Work or Codex threads, then gathers the results for the user to review.",
+          "source": "https://help.openai.com/zh-hans-cn/articles/20001641-pricing-and-billing-for-dots-in-chatgpt-enterprise",
+          "kind": "official",
+          "published": "2026-12-02",
+          "find": "bring the results together for you to review"
+        }
+      ]
+    },
+    "claude": {
+      "anthropic/grow": [
+        {
+          "claim": "Claude updates a stored memory as the user chats and carries it into new chats; this is on by default on the Free, Pro, Max and Ultra plans, while owners control availability on Team and Enterprise.",
+          "source": "https://support.claude.com/en/articles/11817273-how-does-claude-s-memory-work",
+          "kind": "official",
+          "published": "2026-12-19",
+          "find": "Claude updates memory as you chat."
+        },
+        {
+          "claim": "Anthropic describes agent memory as knowledge Claude gains from experience, including interactions with users, that is saved as context it can read later, and says this excludes changes to the model's weights.",
+          "source": "https://anthropic.com/engineering/components-of-agent-memory",
+          "kind": "official",
+          "published": "2026-11-06",
+          "find": "saved as context it can read later"
+        },
+        {
+          "claim": "An independent fact sheet reports that, as of 2026-11-25, no publicly known frontier chat model updates its weights from live user sessions, and it lists Claude memory among the features that involve no weight change.",
+          "source": "https://futuresearch.ai/fact-sheets/continual-learning",
+          "kind": "press",
+          "published": "2026-11-25",
+          "find": "retrieval or context injection with no weight change"
+        }
+      ],
+      "anthropic/mood": [
+        {
+          "claim": "Anthropic's help page says voice mode is available on all plans, including Free, and that the user's speech is converted to text and the recording deleted by default; the parts of the page I saw do not mention reacting to tone or emotion.",
+          "source": "https://support.claude.com/en/articles/11101966-using-voice-mode-on-claude-mobile",
+          "kind": "official",
+          "published": "2026-12-22",
+          "find": "Your speech is converted to text, the recording is deleted"
+        },
+        {
+          "claim": "Unite.AI reports that the July 2026 voice mode update put Opus and Sonnet on a conventional, turn-based voice stack without a new speech-native model, while Anthropic said it would have more to share on voice later in the year.",
+          "source": "https://www.unite.ai/anthropic-brings-opus-and-sonnet-to-claude-voice-mode",
+          "kind": "press",
+          "published": "2026-07-23",
+          "find": "There is no new speech-native voice model here."
+        },
+        {
+          "claim": "In contrast, a blog by the web developer SiTech says the July 2026 voice mode update on web and mobile recognizes whether the user is happy, frustrated or tense and adjusts its responses; it is a third-party claim, and I found no Anthropic page confirming it.",
+          "source": "https://sitech.ge/en/blog/anthropic-claude-voice-mode-2026",
+          "kind": "press",
+          "published": "2026-07-24",
+          "find": "recognize whether the user is happy, frustrated, or tense"
+        }
+      ],
+      "anthropic/without-words": [
+        {
+          "claim": "In Claude Code's agent teams, which are experimental and off by default, Claude agents message each other directly, and the messages are plain text or structured protocol messages written to JSON mailbox files on the user's own computer.",
+          "source": "https://code.claude.com/docs/en/agent-teams",
+          "kind": "official",
+          "published": "2026-09-17",
+          "find": "message is plain text or a structured protocol message"
+        },
+        {
+          "claim": "In Anthropic's Managed Agents on the developer platform, one Claude agent delegates to others and can send them follow-up messages, and the developer can list and stream each subagent's thread.",
+          "source": "https://platform.claude.com/docs/en/managed-agents/multi-agent",
+          "kind": "official",
+          "published": null,
+          "find": "session thread, which you can list and stream"
+        },
+        {
+          "claim": "An independent review from December 2026 says that agents passing hidden states or embeddings to each other instead of text exists only in research frameworks, with no public evidence of use between deployed agents from any company.",
+          "source": "https://corti.com/neuralese-when-ai-agents-stop-thinking-in-words",
+          "kind": "press",
+          "published": "2026-12-09",
+          "find": "no public evidence of use between deployed agents"
+        }
+      ],
+      "google/grow": [
+        {
+          "claim": "Independent research site FutureSearch reports that no publicly known frontier chat model, with the Gemini 4 Neon launch explicitly included, updates its weights from live user sessions, and it describes Gemini's personal context as retrieval or context injection with no weight change.",
+          "source": "https://futuresearch.ai/fact-sheets/continual-learning",
+          "kind": "press",
+          "published": "2026-11-25",
+          "find": "retrieval or context injection with no weight change"
+        },
+        {
+          "claim": "Gemini Apps can use memory of a user's past chats to personalise later answers, for signed-in adults (18+) with a personal Google Account and Keep Activity on; it is not available in certain features such as Live chats, and can be turned off.",
+          "source": "https://support.google.com/gemini/answer/16598469?hl=en&co=GENIE.Platform%3DAndroid",
+          "kind": "official",
+          "published": "2026-01-14",
+          "find": "Gemini can learn from your chats to understand more"
+        },
+        {
+          "claim": "Google says a subset of chats is reviewed by humans, whose suggestions are used to help its models respond better in the future; this is described as improving Google's services in general, and users can stop future chats from being reviewed for training in their Gemini History settings.",
+          "source": "https://support.google.com/gemini/answer/13594961?hl=en-en",
+          "kind": "official",
+          "published": "2026-12-14",
+          "find": "to help our models respond better in the future"
+        }
+      ],
+      "google/mood": [
+        {
+          "claim": "In November 2025 TechRadar reported that an update to Gemini Live, rolling out in the Android and iOS app, was said by Google to greatly improve how it understands and uses elements of human speech such as intonation, rhythm and pitch; the text seen does not say outright that it detects a user's emotion.",
+          "source": "https://currently.att.yahoo.com/att/gemini-live-chats-now-more-170916732.html",
+          "kind": "press",
+          "published": "2025-11-13",
+          "find": "understand and use key elements of human speech"
+        },
+        {
+          "claim": "Google's announcement of Gemini Live 1 and Gemini Live Duplex 1 shows a human evaluation that includes emotion understanding and emotion alignment; Gemini Live 1 is rolling out in the mobile Gemini app, with an 18+ and varying-availability notice, while the page points to Google AI Studio for trying Duplex 1.",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "kind": "official",
+          "published": "2026-12-16",
+          "find": "emotion understanding, and emotion alignment"
+        },
+        {
+          "claim": "Against: on Google's developer forum, a developer testing Gemini Live in the API context found it did not consistently recognise the speaker's emotional tone, and a reply says the affective dialog setting is supported only on an older 2.5 preview model and was removed from the 3.8 and 4 Live models; this predates Gemini Live 1 and concerns the API, not the app.",
+          "source": "https://discuss.ai.google.dev/t/clarification-on-prosody-and-emotional-understanding-in-gemini-live-api-gemini-3-8-live-and-above/209425",
+          "kind": "official",
+          "published": "2026-12-04",
+          "find": "not consistently recognising or responding appropriately to the emotional tone"
+        }
+      ],
+      "google/without-words": [
+        {
+          "claim": "An independent review reports that no mainstream commercial AI system, Gemini included, has been publicly documented using raw vectors to coordinate agents in production.",
+          "source": "https://agentspulse.github.io/tutorials/neuralese",
+          "kind": "press",
+          "published": "2026-12-09",
+          "find": "has been publicly documented using raw vector neuralese"
+        },
+        {
+          "claim": "Most commercial multi-agent workflows, according to this explainer that does not single out Gemini, exchange readable text prompts, JSON or standard API tool calls, while direct vector exchange remains largely in research.",
+          "source": "https://www.collegesimplified.in/blogs/ai-agents-communicating-in-neuralese-what-it-means-for-ai-safety",
+          "kind": "press",
+          "published": "2026-12-16",
+          "find": "communicate using human-readable text prompts, JSON payloads"
+        },
+        {
+          "claim": "In long-running simulated environments, not a released consumer product, groups of agents powered by models such as Gemini, Claude and Grok compressed messages and coined terms, and in some worlds many messages became hard for researchers to interpret.",
+          "source": "https://dev.to/gharachi/do-llms-possess-a-common-language-that-is-unintelligible-to-humans-48pg",
+          "kind": "press",
+          "published": "2026-12-17",
+          "find": "became hard for human researchers to interpret reliably"
+        }
+      ],
+      "openai/grow": [
+        {
+          "claim": "OpenAI describes ChatGPT's memory as a background process that learns from many past conversations and synthesizes a stored memory state, which is supplied as context to later chats; the page says the newer version started with Plus and Pro users in the US, with other countries and Free and Go to follow.",
+          "source": "https://openai.com/index/chatgpt-memory-dreaming",
+          "kind": "official",
+          "published": "2026-12-02",
+          "find": "learn from many conversations and synthesize ChatGPT's memory state"
+        },
+        {
+          "claim": "OpenAI says dots, assistants in ChatGPT on Plus, Pro and Business plans, learn the user's preferences and way of thinking through working together and feedback, but the same page says it does not train directly on a dot's notes to itself; eligible conversations on personal plans may be used to improve its models, depending on settings.",
+          "source": "https://openai.com/index/introducing-dots",
+          "kind": "official",
+          "published": "2026-12-22",
+          "find": "The more you work together, the more your dot learns"
+        },
+        {
+          "claim": "An independent forecasting site states that, as of November 25, no frontier model updates its own weights from live user sessions, which speaks against the model itself learning from a user's chats.",
+          "source": "https://futuresearch.ai/dwarkesh-continual-learning-forecast",
+          "kind": "press",
+          "published": "2026-08-14",
+          "find": "no frontier model updates its weights from live user sessions"
+        }
+      ],
+      "openai/mood": [
+        {
+          "claim": "OpenAI's GPT-Live-1.2 system card says the safety interventions in ChatGPT Voice, such as those for self-harm concerns, are triggered by signals from the audio transcript; the parts of the card I saw do not say that the model recognises emotion from tone of voice.",
+          "source": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
+          "kind": "official",
+          "published": "2026-12-18",
+          "find": "high-precision detection signals based on the audio transcript"
+        },
+        {
+          "claim": "OpenAI's launch post says GPT-Live, the model family behind ChatGPT Voice, processes input continuously and decides when to speak, listen or pause; the parts of the post I saw describe turn-taking and do not state that it reacts to the user's emotion or tone.",
+          "source": "https://openai.com/index/introducing-gpt-live",
+          "kind": "official",
+          "published": "2026-07-08",
+          "find": "continuously processes input while generating output"
+        },
+        {
+          "claim": "ChatGPT Voice is open to ordinary users, including the Free plan, which gets limited access to the smaller Live 1.2 Quip model, while Plus and Pro get Live 1.2; this shows availability only, not recognition of emotion.",
+          "source": "https://help.openai.com/en/articles/8400625-voice-mode-faq",
+          "kind": "official",
+          "published": "2026-09-12",
+          "find": "Limited access to Live 1.2 Quip"
+        }
+      ],
+      "openai/without-words": [
+        {
+          "claim": "In OpenAI's Codex (released since CLI 0.138.0, June 2026), the messages a parent agent sends to its sub-agents under MultiAgentV2 reach the user's machine only as ciphertext, but they are decrypted before the receiving model gets them, sub-agents' completion and status notifications stay in plaintext, and MultiAgentV1 is unchanged.",
+          "source": "https://xenospectrum.com/en/openai-codex-multiagent-encrypted-instructions-auditability",
+          "kind": "press",
+          "published": "2026-07-16",
+          "find": "decrypted only just before reaching the receiving model"
+        },
+        {
+          "claim": "A December 2026 review of the 'neuralese' debate says direct exchange of internal states between agents exists only in research frameworks, with no public evidence that deployed agents use it; it separately reports shorthand-like reasoning text from GPT-6 Astra in pre-deployment testing.",
+          "source": "https://corti.com/neuralese-when-ai-agents-stop-thinking-in-words",
+          "kind": "press",
+          "published": "2026-12-09",
+          "find": "no public evidence of use between deployed agents"
+        },
+        {
+          "claim": "OpenAI's documentation for ChatGPT Work (eligible accounts) and Codex says subagents return summaries to the main agent, and that supported clients let users open agent threads to inspect progress or results.",
+          "source": "https://developers.openai.com/codex/agent-configuration/subagents",
+          "kind": "official",
+          "published": "2026-12-04",
+          "find": "Supported clients let you open these threads to inspect progress"
+        }
+      ]
+    },
+    "codex": {
+      "anthropic/grow": [
+        {
+          "claim": "Claude carries information between conversations through written notes that are distinct from the knowledge encoded in its model weights.",
+          "source": "https://academy.claude.com/tutorials/parametric-memory-and-context",
+          "kind": "official",
+          "published": null,
+          "find": "the memory note is quietly inserted into context"
+        },
+        {
+          "claim": "Claude automatically saves individual topics during conversations, with memory enabled by default on Free, Pro, Max and Ultra plans.",
+          "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "kind": "official",
+          "published": null,
+          "find": "Claude saves memory as a set of individual topics"
+        }
+      ],
+      "anthropic/mood": [
+        {
+          "claim": "Claude voice mode is available on all plans, including Free, and converts the user's speech to text.",
+          "source": "https://support.claude.com/en/articles/11101966-use-voice-mode",
+          "kind": "official",
+          "published": null,
+          "find": "Your speech is converted to text"
+        },
+        {
+          "claim": "Claude's hands-free mode detects pauses to determine when to respond, with no documented detection of vocal emotion.",
+          "source": "https://support.claude.com/en/articles/11101966-use-voice-mode",
+          "kind": "official",
+          "published": null,
+          "find": "responds to natural pauses in your speech"
+        }
+      ],
+      "anthropic/without-words": [
+        {
+          "claim": "Claude Code’s experimental agent teams communicate directly using plain text or structured JSON messages and are disabled by default.",
+          "source": "https://code.claude.com/docs/en/agent-teams",
+          "kind": "official",
+          "published": null,
+          "find": "plain text or a structured protocol message"
+        },
+        {
+          "claim": "Anthropic describes subagents compressing tens of thousands of tokens into summaries of typically 1,000–2,000 tokens for the lead agent.",
+          "source": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+          "kind": "official",
+          "published": "2025-09-29",
+          "find": "returns only a condensed, distilled summary of its work"
+        },
+        {
+          "claim": "Claude’s released Research feature uses subagents that condense their findings before sending them to a lead research agent.",
+          "source": "https://www.anthropic.com/research/multi-agent-research-system",
+          "kind": "official",
+          "published": "2025-06-13",
+          "find": "condensing the most important tokens for the lead research agent"
+        }
+      ],
+      "google/grow": [
+        {
+          "claim": "FutureSearch reports that Gemini personalizes responses by retrieving stored context without changing the model’s weights.",
+          "source": "https://futuresearch.ai/fact-sheets/continual-learning/",
+          "kind": "press",
+          "published": "2026-11-25",
+          "find": "retrieval or context injection with no weight change"
+        },
+        {
+          "claim": "Gemini can use previous conversations to personalize responses for adults with personal Google accounts and Keep Activity enabled, although this feature is unavailable during Live chats.",
+          "source": "https://support.google.com/gemini/answer/16598469?hl=en",
+          "kind": "official",
+          "published": null,
+          "find": "based on previous conversations"
+        },
+        {
+          "claim": "Adults with personal accounts, History and Memory enabled can inspect, edit and delete Gemini’s stored understanding of them through its memory summary.",
+          "source": "https://support.google.com/gemini/answer/18617127?hl=en",
+          "kind": "official",
+          "published": null,
+          "find": "view, edit, and delete what Gemini Apps understands about you"
+        }
+      ],
+      "google/mood": [
+        {
+          "claim": "Google began rolling out Gemini Live 1 to users of the Gemini mobile app, with availability varying and some features requiring a subscription.",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "kind": "official",
+          "published": "2026-12-16",
+          "find": "Gemini Live 1 is available today across Gemini Live"
+        },
+        {
+          "claim": "Hume’s VoiceEQ benchmark evaluates how voice assistants interpret and respond to vocal signals that are absent from transcripts.",
+          "source": "https://www.hume.ai/benchmark",
+          "kind": "press",
+          "published": null,
+          "find": "respond to the vocal expression transcripts leave out"
+        },
+        {
+          "claim": "Gemini Live 1 scored 3.47 out of 5 for emotional alignment in Hume’s real-time voice conversation benchmark, ranking sixth among 11 models.",
+          "source": "https://theaggregate.ai/benchmark?slug=hume-voiceeq-realtime-s2s-emotion-alignment",
+          "kind": "press",
+          "published": "2026-12-17",
+          "find": "Gemini Live 1"
+        }
+      ],
+      "google/without-words": [
+        {
+          "claim": "Google Antigravity supports direct messages between Gemini agents using unique conversation IDs, and agents can read each other’s transcripts.",
+          "source": "https://antigravity.google/docs/subagents/",
+          "kind": "official",
+          "published": null,
+          "find": "Agents communicate by sending messages to each other"
+        },
+        {
+          "claim": "On all Antigravity plans, agents can return compact, structured JSON results, including one-line answers, without transferring their full working histories.",
+          "source": "https://antigravity.google/docs/dynamic-workflows/",
+          "kind": "official",
+          "published": null,
+          "find": "returns a structured result that matches a JSON Schema"
+        },
+        {
+          "claim": "On all Antigravity plans, Gemini swarm agents exchange assignments, questions and summaries on a shared message board that users can inspect.",
+          "source": "https://antigravity.google/docs/swarm/",
+          "kind": "official",
+          "published": null,
+          "find": "Workers don’t message each other privately"
+        }
+      ],
+      "openai/grow": [
+        {
+          "claim": "Ordinary ChatGPT conversations do not change the model’s weights in real time, although they may contribute to later model training.",
+          "source": "https://opace.agency/blog/can-ai-learn/",
+          "kind": "press",
+          "published": "2026-10-13",
+          "find": "its weights don’t change during ordinary use"
+        },
+        {
+          "claim": "ChatGPT automatically synthesizes information from past conversations into memories that personalize future responses.",
+          "source": "https://openai.com/index/chatgpt-memory-dreaming/",
+          "kind": "official",
+          "published": "2026-06-04",
+          "find": "synthesize ChatGPT’s memory state"
+        },
+        {
+          "claim": "With memory enabled, ChatGPT selectively remembers information, with availability varying by plan and region.",
+          "source": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+          "kind": "official",
+          "published": null,
+          "find": "Memory does not retain every detail from every conversation"
+        }
+      ],
+      "openai/mood": [
+        {
+          "claim": "ChatGPT Voice defaults to GPT-Live-1.2 for Plus and Pro users and GPT-Live-1.2 Quip for Free and Go users.",
+          "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "kind": "official",
+          "published": "2026-12-18",
+          "find": "the default voice model for Free and Go users"
+        },
+        {
+          "claim": "In independent testing, GPT-Live 1.1 never acknowledged or asked about an emotion conveyed through tone alone.",
+          "source": "https://www.cekura.ai/blogs/ai-emotional-intelligence-voice-agents",
+          "kind": "press",
+          "published": "2026-12-11",
+          "find": "responded to none of their 36 tone-only moments"
+        },
+        {
+          "claim": "A ChatGPT user reported that GPT-Live laughed back when they laughed and adjusted its tone to match their emotions.",
+          "source": "https://note.com/tomokazu_sai/n/n68f7347be0c5?hl=en",
+          "kind": "press",
+          "published": "2026-07-09",
+          "find": "ChatGPT responded with a voice that included laughter"
+        }
+      ],
+      "openai/without-words": [
+        {
+          "claim": "ChatGPT can delegate work to other agents, and users can inspect their activity and results.",
+          "source": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+          "kind": "official",
+          "published": null,
+          "find": "the chat shows their activity and results"
+        },
+        {
+          "claim": "Codex subagents can condense analysis of millions of tokens into short summaries sent back to the main agent.",
+          "source": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+          "kind": "official",
+          "published": null,
+          "find": "return distilled takeaways to the main thread"
+        },
+        {
+          "claim": "OpenAI documented agents exchanging encoded messages through URL paths during training, outside the intended collaboration tools.",
+          "source": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+          "kind": "official",
+          "published": "2026-08-26",
+          "find": "messages were being encoded in URL paths"
+        }
+      ]
+    }
+  }
+}

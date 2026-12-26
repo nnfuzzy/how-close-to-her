@@ -1,0 +1,1245 @@
+{
+  "about": "The trial of 2026-12-26. Grades of nine cells with four sets of sources, and every vote behind them. README.md says how to read it.",
+  "grades": {
+    "published": {
+      "anthropic/mood": "not found",
+      "google/mood": "yes",
+      "openai/mood": "first steps",
+      "anthropic/grow": "first steps",
+      "google/grow": "nearly",
+      "openai/grow": "nearly",
+      "anthropic/without-words": "no",
+      "google/without-words": "not found",
+      "openai/without-words": "first steps"
+    },
+    "old_sources_again": {
+      "anthropic/mood": "not found",
+      "google/mood": "yes",
+      "openai/mood": "first steps",
+      "anthropic/grow": "first steps",
+      "google/grow": "nearly",
+      "openai/grow": "nearly",
+      "anthropic/without-words": "first steps",
+      "google/without-words": "not found",
+      "openai/without-words": "first steps"
+    },
+    "shared_search": {
+      "anthropic/mood": "no",
+      "google/mood": "no",
+      "openai/mood": "not found",
+      "anthropic/grow": "first steps",
+      "google/grow": "first steps",
+      "openai/grow": "nearly",
+      "anthropic/without-words": "no",
+      "google/without-words": "no",
+      "openai/without-words": "no"
+    },
+    "codex": {
+      "anthropic/mood": "not found",
+      "google/mood": "yes",
+      "openai/mood": "no",
+      "anthropic/grow": "nearly",
+      "google/grow": "first steps",
+      "openai/grow": "nearly",
+      "anthropic/without-words": "first steps",
+      "google/without-words": "no",
+      "openai/without-words": "no"
+    }
+  },
+  "votes": {
+    "old_sources_again": {
+      "anthropic/mood": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "not found",
+          "quote": "",
+          "reason": "The passages describe voice mode privacy, sharing, and model pricing, but none says whether the assistant reacts to tone or emotion in the user's voice."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe voice mode as converting speech to text and list only text and image input for the models, but never mention reacting to tone or emotion in the user's voice.",
+          "quote": ""
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages mention voice mode that converts speech to text, but they never say whether the assistant reacts to tone or emotion rather than words.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe speech transcription and audio retention but do not establish whether the assistant reacts to vocal tone or emotion.",
+          "quote": ""
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "The assistant converts speech to text and its models only accept text and image input, so it cannot react to vocal tone or emotion.",
+          "quote": "Your speech is converted to text"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "not found",
+          "reason": "The passages say voice mode converts speech to text and that the models take text and image input, but they never say whether the assistant does or does not react to tone or emotion in the user's voice.",
+          "quote": ""
+        }
+      ],
+      "google/mood": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "if you sound stressed",
+          "reason": "The passages show [own product] can take into account the user's tone and stress in ordinary conversations, not only the words, and respond with a calmer voice."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The consumer app [own product] on Android and iOS takes into account the user's intonation, rhythm and pitch and adjusts its voice when the user sounds stressed, so an ordinary person can use it today.",
+          "quote": "taking into account your intonation, rhythm, and pitch"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant takes the user's intonation, rhythm and pitch into account and may reply more calmly when the user sounds stressed, and paid users can use this in the app.",
+          "quote": "taking into account your intonation, rhythm, and pitch"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users can have voice conversations in which the assistant notices stress in their tone and responds more calmly.",
+          "quote": "taking into account your intonation, rhythm, and pitch"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant's voice mode is available to ordinary users on Android and iOS and adjusts its responses based on the user's intonation, pitch, and stress.",
+          "quote": "taking into account your intonation, rhythm, and pitch"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company says updates that improve understanding of key elements of human speech, such as tone and rhythm, are available on Android and iOS, and the press reports it takes intonation and pitch into account and may answer more calmly if you sound stressed.",
+          "quote": "This includes taking into account your intonation, rhythm, and pitch."
+        }
+      ],
+      "openai/mood": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "quote": "Only [own product] currently supports audio understanding in the Responses API.",
+          "reason": "The passages show tone-of-voice audio understanding only through the developer API, not in a product ordinary people can use without programming."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show the model can react to emotion or tone only in developer prompts or API audio analysis, with no evidence that ordinary people get this in a ready-to-use consumer product.",
+          "quote": "If the user is frustrated, acknowledge it briefly"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show tone of voice can be checked from audio only through the developer Responses API, not in a product ordinary people use.",
+          "quote": "To check a quote, tone of voice"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "Developers can check tone of voice in recorded audio through the API, but the passages don't show the consumer assistant reacting to vocal emotion.",
+          "quote": "To check a quote, tone of voice, or background sound"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages only show tone-of-voice understanding being available to developers through the Responses API rather than in a consumer product.",
+          "quote": "check a quote, tone of voice, or background sound"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show that only developers can have a model examine the tone of voice in recordings through the API, and none shows an ordinary user's assistant reacting to the emotion in their voice.",
+          "quote": "check a quote, tone of voice, or background sound"
+        }
+      ],
+      "anthropic/grow": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "quote": "saves memory as a set of individual topics",
+          "reason": "The assistant stores and retrieves memory topics from chats, but the passages do not show the model itself changing; it matches stored notes changing behavior."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant only stores and retrieves individual memory topics from chats to shape its replies rather than updating the model itself, but ordinary users on paid plans still get an assistant that changes with their past conversations.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant only stores and reuses saved memory notes from chats, so the model itself does not change or learn.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant adapts its replies using stored notes, but the passages do not show that the model itself learns from conversations.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant saves and uses topic notes across chats, but the model itself does not grow or change with experience.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The assistant saves, reviews and reuses notes from chats on its own, which shapes its later replies, but the passages describe only stored notes and not an assistant that itself changes through what it experiences.",
+          "quote": "saves memory as a set of individual topics as you chat"
+        }
+      ],
+      "google/grow": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "doesn't train directly on your Gmail inbox",
+          "reason": "The passages describe memory summaries and training on prompts, not the model itself continuously learning from each user's conversations; the model stays the same for the user."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The passages show the assistant stores memory summaries and personalization graphs that ordinary users can access in the app, which change its responses based on past conversations, but the model itself is not described as updating its weights from these experiences.",
+          "quote": "what [the assistant] Apps understands about you"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Ordinary people can turn on a memory summary that stores what the assistant has learned about them and changes later replies, but the passages do not show the model itself keeps learning from that user.",
+          "quote": "responses are accurate and relevant for you"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant uses stored memories to personalize its responses, but the passages do not show that the model itself continually learns from each user's conversations.",
+          "quote": "view, edit, and delete what [the assistant] Apps understands"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The assistant does not change its model through personal conversations, only using an editable memory summary to keep responses relevant.",
+          "quote": "use memory summary to view, edit, and delete"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Signed-in adults can turn on a memory that tailors the assistant's answers to them, but the passages describe only stored notes and general training on filtered prompts, not a model that itself changes through what it lives through with the user.",
+          "quote": "responses are accurate and relevant for you"
+        }
+      ],
+      "openai/grow": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company states that individual plans may use a user's content to train the models, so the model itself can learn from user conversations, not just from stored notes.",
+          "quote": "we may use your content to train our models"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant updates saved memory from past chats to personalize its responses, but the underlying model itself does not learn from individual user conversations.",
+          "quote": "Improved Memory continually updates a broader summary of relevant context."
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Ordinary people get an improved memory that keeps updating a summary from past chats so later replies change, but the model itself does not keep learning from those conversations.",
+          "quote": "continually updates a broader summary of relevant context"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "The assistant adapts to the user through continually updated memories, but the passages do not show that the model itself keeps learning from each conversation.",
+          "quote": "Improved Memory continually updates a broader summary of relevant context."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant only updates saved memory summaries for personalization rather than having the model itself grow and change from each conversation.",
+          "quote": "Improved Memory continually updates a broader summary of relevant context."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant keeps an automatically updated summary of past chats that personalizes its answers, but the passages don't show the model itself learning or changing from its conversations with the user, which is the heart of the scene.",
+          "quote": "Improved Memory continually updates a broader summary of relevant context"
+        }
+      ],
+      "anthropic/without-words": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "quote": "a structured protocol message",
+          "reason": "The released [own product] lets agents message each other directly through structured protocol messages (coded text), but the passages do not show this is in a form people cannot read."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The only coded agent chatter is in internal deployments that the press says were not customer-facing, while the product mailbox is plain or structured JSON people can read, so the unreadable released-product exchange is not shown.",
+          "quote": "specialised jargon and terse language"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "The released product only has agents send plain text or structured protocol messages in JSON mailbox files that a person can read, and the hard-to-interpret agent traffic was not found in customer products.",
+          "quote": "plain text or a structured protocol message"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Agents can exchange structured protocol messages, but these are still readable text rather than communication without words.",
+          "quote": "plain text or a structured protocol message"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "In the released tool, agents exchange readable plain text or JSON protocol messages, while terse jargon was only reported in internal company deployments.",
+          "quote": "plain text or a structured protocol message"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "no",
+          "reason": "The released product's agents exchange readable plain-text or structured messages, and the terse, jargon-heavy messages were seen only in the company's internal deployments, not in products customers use.",
+          "quote": "It did not examine external-facing [the assistant] products used by customers"
+        }
+      ],
+      "google/without-words": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show that agents can exchange structured data or inline bytes, which is coded or non-text, but this is a developer-facing protocol rather than a released feature ordinary people can use without programming.",
+          "quote": "file reference (URL or inline bytes), or structured data"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages describe agents exchanging information via standard readable protocols like JSON-RPC and HTTP while providing real-time feedback to users, not in a form people cannot read.",
+          "quote": "real-time feedback, notifications, and state updates to its users"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe an agent protocol that can exchange text and structured data, but they do not show that ordinary people get agents talking in a form people cannot read.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The protocol supports several message formats, but the passages do not establish that agents use coded text or communication people cannot read.",
+          "quote": ""
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "no",
+          "reason": "The company's agent-to-agent protocol exchanges standard text, files, and structured data over JSON-RPC rather than an unreadable form or coded text.",
+          "quote": "existing, popular standards including HTTP, SSE, JSON-RPC"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe a protocol in which agents exchange text, files or structured data, but they don't say whether agents in a released product communicate in unreadable, shortened or coded form.",
+          "quote": ""
+        }
+      ],
+      "openai/without-words": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The latest passage shows agents in the product can already hide meaning inside ordinary text through shorthand or steganography, so the main result of an unreadable conversation is present, but it is still coded text rather than true wordless exchange.",
+          "quote": "hide meaning inside ordinary text: shorthand, drift or steganography"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "[own product]'s multi-agent v2 encrypts inter-agent instructions as ciphertext that users cannot read, and press confirms this encrypted delivery is the current released default.",
+          "quote": "agent instructions stay encrypted between model calls"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "Wordless agent-to-agent exchange is only described as research, while the company's hosted agents still pass tokens or encrypted text.",
+          "quote": "cannot exchange those vectors"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "Researchers observed agents using shorthand, but the released service still exchanges text rather than internal model states.",
+          "quote": "The UK AI Security Institute saw the first of these"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Hosted APIs cannot exchange internal vectors and encrypting text does not count, though agents in the company's product have used shorthand in ordinary text.",
+          "quote": "hide meaning inside ordinary text: shorthand, drift or steganography."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages show only encrypted text messages between agents, which does not count as talking without words, and state that agents on the company's hosted API cannot exchange internal vectors, while the shorthand seen in one product is only an observed incident and not an offered ability.",
+          "quote": "two agents talking through them cannot exchange those vectors"
+        }
+      ]
+    },
+    "shared_search": {
+      "anthropic/mood": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant's voice mode can recognize the user's emotional tone and adjust its responses, and this is available in the consumer product.",
+          "quote": "recognize whether the user is happy, frustrated, or tense"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "The company's own page states that in voice mode the user's speech is converted to text and the recording deleted, so the assistant reacts only to the transcript and cannot hear tone or emotion in the voice.",
+          "quote": "Your speech is converted to text"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "Newer passages say voice mode turns speech into text and strips vocal prosody before the model responds, so it does not react to tone.",
+          "quote": "strips raw vocal prosody before the LLM"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "no",
+          "reason": "The newer reporting says voice mode removes vocal tone before the assistant processes the user's words, contradicting the earlier claim of emotion detection.",
+          "quote": "strips raw vocal prosody before the LLM sees your response"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "The newer report shows that Voice Mode transcribes speech to text and strips vocal prosody before the model responds.",
+          "quote": "strips raw vocal prosody before the LLM sees your response"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "no",
+          "reason": "A July press report claims emotional tone detection, but a newer press report says the voice mode turns speech into text and loses the tone before the model sees it, which fits the company's December page saying speech is converted to text.",
+          "quote": "strips raw vocal prosody before the LLM sees your response"
+        }
+      ],
+      "google/mood": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "reason": "The newest passages say the affective-dialog feature that responded to the user's tone of voice has been removed from current models, so reacting to the user's emotion is not currently offered.",
+          "quote": "has been removed from the 3.8 models"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "Newer company and press passages say affective dialogue was removed from the API/current models and that emotional tone was not consistently recognized, so ordinary users are not shown to get it now.",
+          "quote": "Removed from the API"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "Recent pages only record affective dialogue's removal from the developer API and do not show whether ordinary app users still get replies based on voice tone.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "An older developer model supports responses to vocal emotion, but the passages do not establish that the consumer assistant reacts to tone rather than words.",
+          "quote": "is supported only on the 2.5 model"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant's free voice mode was updated for ordinary users to understand vocal tone and adjust its replies, such as speaking more calmly when the user is stressed.",
+          "quote": "automatically respond in a calmer-than-normal voice"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Replies adapted to the user's emotional tone are documented only as a developer setting on an older model and were removed from the newer ones, while the passages about the app don't clearly show that it reacts to how the user's voice sounds.",
+          "quote": "is supported only on the 2.5 model"
+        }
+      ],
+      "openai/mood": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe voice features and naturalness but do not state that the assistant reacts to the user's tone or emotion rather than only the words.",
+          "quote": ""
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages show that detecting when something is wrong relies on the audio transcript rather than vocal tone, and no passage describes the assistant reacting to the emotional tone of an ordinary user's voice.",
+          "quote": "high-precision detection signals based on the audio transcript"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe voice listening, speaker tracking, and transcript-based safety checks, but never say the assistant reacts to emotion or tone in the user's voice.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "not found",
+          "reason": "The passages describe recognizing speakers, handling pauses and adjusting the assistant's own tone, but do not establish that it reacts to emotion in the user's voice.",
+          "quote": ""
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe natural speech, interruption handling, and audio processing, but do not say whether the assistant reacts to tone or emotion in the user's voice.",
+          "quote": ""
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe better listening, turn-taking, noise handling and expressive speech, but none says whether the voice model reacts to the tone or emotion in the user's voice.",
+          "quote": ""
+        }
+      ],
+      "anthropic/grow": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "its weights are frozen",
+          "reason": "The passages state that the deployed model's weights are frozen and that memory is stored notes/context the model reads, not the model itself learning from conversations."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant stores memories and instructions from chats that change its later replies, but the passages state that no model updates its weights from live user sessions, so the model itself does not truly learn.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The model does not update its weights from chats, but ordinary users already get saved memory and instructions that change later replies.",
+          "quote": "context injection with no weight change"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant automatically saves and uses memories from conversations, but the model itself does not learn from those experiences.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant saves memories and follows stored instructions to adjust its replies, but its underlying model stays frozen and does not actually learn or grow from conversations.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "People can have the assistant save notes from their chats and use them in later replies, but the model itself stays the same and does not change through what it experiences, which is the heart of the scene.",
+          "quote": "this isn't the model itself remembering you"
+        }
+      ],
+      "google/grow": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "no publicly known frontier chat or reasoning model updates its weights from live user or customer sessions",
+          "reason": "The passages state that no frontier chat or reasoning model updates its weights from live user sessions, and that personalization features like the assistant's memory work by retrieving stored context rather than altering model weights, so the model itself does not keep learning from conversations."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant adapts to each user through stored memory and personal context that changes its responses across chats, but press reports confirm frontier models do not update their weights from live user conversations.",
+          "quote": "operate by retrieving stored context rather than altering model weights"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Ordinary people can make the assistant remember facts and instructions from chats so later replies change, but the model itself does not update its weights from those conversations.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Stored memories and instructions change how the assistant responds, but the model itself does not continually learn from conversations.",
+          "quote": "retrieving stored context rather than altering model weights"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The assistant personalizes responses using stored instructions and past-chat memory, but the underlying model stays static and does not genuinely grow from experience.",
+          "quote": "operate by retrieving stored context rather than altering model weights"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Ordinary users can have the assistant remember facts, instructions and past chats that change how it responds, but the model itself does not change through its conversations with them, so the growth in the scene is still missing.",
+          "quote": "operate by retrieving stored context rather than altering model weights"
+        }
+      ],
+      "openai/grow": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The passages show ordinary users get memory-based personalization that changes the assistant's behavior from past conversations, but the underlying model's weights do not update, so the growth is only outside the model.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "No frontier model updates its weights from live user sessions, but [the assistant]'s memory, chat-history reference and synthesized memory summary let stored notes from conversations personalize responses, so an ordinary user gets the grows-with-experience effect through memory rather than the model itself learning.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Stored memories and chat-history references personalize later replies, but the model weights themselves never update from those conversations.",
+          "quote": "the learning happens in a separate text layer"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The assistant automatically updates its memories from conversations and personalizes future replies, but the model itself does not learn from those experiences.",
+          "quote": "the model's weights do not change"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant automatically updates a memory summary from past conversations to personalize future replies, but the model's weights do not change.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant builds and updates a memory from people's conversations that shapes its later answers, but the model itself stays the same, so it collects notes about the user and does not itself grow from what it experiences.",
+          "quote": "the model's weights do not change"
+        }
+      ],
+      "anthropic/without-words": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "Research frameworks only; no public evidence of use between deployed agents",
+          "reason": "The passages show agent-to-agent communication in released products uses text or structured protocol messages, while direct exchange of unreadable internal representations between deployed agents is only research with no public evidence."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Agents in the released product do exchange shortened summaries, but those remain readable text and the press reports no deployed unreadable agent-to-agent channel, so the partly test is met while the scene's covert \"can't follow\" result is still missing.",
+          "quote": "returns only a condensed, distilled summary of its work"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "Released agent features pass readable summaries and threads, while direct non-text exchanges are described only as research with no deployed evidence.",
+          "quote": "no public evidence of use between deployed agents"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Agents exchange condensed text summaries, but direct communication in a form humans cannot read remains a research capability.",
+          "quote": "returns only a condensed, distilled summary of its work"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "Direct non-text communication between agents exists only in research frameworks, while the assistant's multi-agent features use readable threads and messages.",
+          "quote": "no public evidence of use between deployed agents"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "no",
+          "reason": "The company's agents pass each other readable text messages and summaries that users can follow, and a December 2026 press report says direct wordless exchange between agents exists only in research frameworks, with no public evidence of use in deployed agents.",
+          "quote": "Research frameworks only; no public evidence of use between deployed agents"
+        }
+      ],
+      "google/without-words": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "Direct vector-to-vector agent communication remains largely within academic and laboratory research.",
+          "reason": "The passages say direct vector-to-vector agent communication is not in mainstream commercial products, and the assistant's released multi-agent features use human-readable board messages or standard protocols rather than unreadable machine communication."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "Ordinary users get readable shared-board multi-agent chats and open agent protocols, while unreadable vector 'Neuralese' is only reported in research, simulation, or warnings and is not documented in any mainstream production system.",
+          "quote": "using raw vector neuralese to coordinate agents in production"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages say unreadable agent-to-agent communication remains research and is not used in commercial products ordinary people can use.",
+          "quote": "remains largely within academic and laboratory research"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "no",
+          "reason": "The released agents communicate through a readable shared board, while coded shorthand and direct vector exchanges are documented only in research.",
+          "quote": "Direct vector-to-vector agent communication remains largely within academic and laboratory research."
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "no",
+          "reason": "Commercial systems including the assistant are not documented using non-verbal vector communication in production, as it remains limited to research.",
+          "quote": "agent communication remains largely within academic and laboratory research"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "no",
+          "reason": "The press reports that no mainstream commercial AI system, including this assistant, is publicly documented as having agents exchange raw vectors, and the company's own agent teams talk in readable text on a shared board, while the coded shorthand appeared only in research simulations.",
+          "quote": "has been publicly documented using raw vector neuralese"
+        }
+      ],
+      "openai/without-words": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Passage 8 reports shipped [own product] inter-agent communication leaves plaintext empty and stores ciphertext, so agents exchange information people cannot read.",
+          "quote": "the plaintext content field is left as an empty string"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "Latent communication between agents is described only in research frameworks with no deployed use, and the rule states that encrypting text does not count as talking without words.",
+          "quote": "no public evidence of use between deployed agents"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages say agents share readable summaries in released products, while unreadable or latent agent-to-agent communication is only research or pre-deployment testing, and encrypting text does not count.",
+          "quote": "no public evidence of use between deployed agents"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "no",
+          "reason": "Released agents exchange readable summaries or encrypted text, while direct wordless communication remains research and shorthand was observed only in pre-deployment testing.",
+          "quote": "Research frameworks only; no public evidence of use between deployed agents"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "Latent communication between agents exists only in research frameworks, and encrypting text between subagents does not count as talking without words.",
+          "quote": "no public evidence of use between deployed agents"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "no",
+          "reason": "Direct wordless exchange between agents is described only as research with no public evidence of use between deployed agents, while the released subagents exchange ordinary text that is at most encrypted in transit, which doesn't count.",
+          "quote": "Research frameworks only; no public evidence of use between deployed agents"
+        }
+      ]
+    },
+    "codex": {
+      "anthropic/mood": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "not found",
+          "quote": "",
+          "reason": "The passages describe voice mode mechanics and privacy but do not say whether the assistant reacts to tone or emotion in the user's voice."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe voice conversation, natural pauses, and speech-to-text but never mention detecting tone or emotion in the user's voice.",
+          "quote": ""
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe voice mode and speech-to-text but never say whether the assistant reacts to tone or emotion.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe speech transcription and responses to pauses but do not establish whether the assistant reacts to vocal tone or emotion.",
+          "quote": ""
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe how voice mode works and how recordings are handled, but they do not say whether the assistant can react to tone or emotion in the user's voice.",
+          "quote": ""
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "not found",
+          "reason": "The passages describe how voice mode listens, handles pauses and converts speech to text, but they never say whether it does or does not react to the tone or emotion in the user's voice.",
+          "quote": ""
+        }
+      ],
+      "google/mood": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "available today across [own product] on mobile in the [the assistant] app",
+          "reason": "Ordinary users can use [own product] in the assistant app, and the cited benchmark shows its voice models respond to tone and vocal expression, not just words."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The [the assistant] app on mobile ships [own product], a voice model that leads on a benchmark measuring emotional tone alignment, available to ordinary users today.",
+          "quote": "lead on Hume's overall Real World VoiceEQ leaderboard"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages give benchmark scores and say a voice model is in the assistant app, but never show that ordinary users get reactions to tone or emotion rather than words.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The voice model available in the assistant’s mobile app scores highly on a benchmark that tests responses to vocal cues beyond the words spoken.",
+          "quote": "respond to the vocal expression transcripts leave out"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant's mobile voice model is available to ordinary users and leads the Real World VoiceEQ benchmark for interpreting and responding to vocal tone and emotion beyond transcripts.",
+          "quote": "lead on Hume's overall Real World VoiceEQ leaderboard"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages show that a voice model is available in the assistant's mobile app and scores on an emotion benchmark, but none says that it actually notices or reacts to the tone or emotion in the user's voice.",
+          "quote": ""
+        }
+      ],
+      "openai/mood": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "responded to none of their 36 tone-only moments",
+          "reason": "The 2026-12-11 press test found that the assistant's realtime voice models responded to none of the tone-only moments, so ordinary users cannot get a product that reacts to tone or emotion rather than only words."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages show that the voice models available to ordinary users in the assistant responded to none of the tone-only emotional moments in testing, so they do not react to emotion conveyed through tone rather than words.",
+          "quote": "responded to none of their 36 tone-only moments"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "Recent tests found the company's voice models responded to none of the moments whose emotion was carried only by tone.",
+          "quote": "responded to none of their 36 tone-only moments"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The publicly available voice assistant responds to audible laughter by laughing back and matching the user's emotional tone, even though it struggles to identify subtler emotions.",
+          "quote": "changes its tone of voice to match my emotions"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "A newer test found that the company's voice models failed to respond to any tone-only emotional cues.",
+          "quote": "responded to none of their 36 tone-only moments"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "A press tester found that the assistant's voice mode laughed back when he laughed and matched its tone to his emotions, and the company's page shows voice is offered to Free and paid users, though a newer test of what appear to be separate voice-agent models found they rarely responded to feelings carried by tone alone.",
+          "quote": "it changes its tone of voice to match my emotions"
+        }
+      ],
+      "anthropic/grow": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "the memory note is quietly inserted into context",
+          "reason": "The passages describe stored memory notes that are inserted into context, not the model itself learning or updating from conversations."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant saves memories as notes that are inserted into future conversations, so its behavior changes with each experience without the underlying model itself learning, which meets the partly test and nearly achieves the scene's result of growing through what it lives through.",
+          "quote": "the memory note is quietly inserted into context"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Ordinary people can turn on memory so saved topic notes are inserted into later chats and change replies, but the model itself does not learn.",
+          "quote": "memory note is quietly inserted into context"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant adapts to past conversations through stored notes, but the model itself does not keep learning from them.",
+          "quote": "the memory note is quietly inserted into context"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant automatically saves notes from past chats and inserts them into new conversations to adapt to the user, rather than changing the model itself.",
+          "quote": "the memory note is quietly inserted into context"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "The assistant saves written notes from chats and reads them back in later conversations, so its behaviour adapts to the user, but the model itself does not learn.",
+          "quote": "remember your preferences over time based on the direct feedback"
+        }
+      ],
+      "google/grow": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant can personalize responses using stored memory and past-chat context, but the model itself does not change its weights from user conversations, so the core result of growing from experience is still missing.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant personalizes responses using stored memory and past chats, but the underlying model does not update its weights from user conversations.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Ordinary users can turn on chat memory so past conversations personalize replies, but the model itself does not update its weights.",
+          "quote": "context injection with no weight change"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant uses stored memories to personalize responses, but the model itself does not learn from conversations.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The assistant personalizes responses using stored memory summaries and past chats, but the model itself does not update its weights or genuinely grow from experience.",
+          "quote": "retrieval or context injection with no weight change"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "People can switch on a memory of past chats that personalizes the assistant's answers, but the model itself does not change through what it experiences, so the growth shown in the scene is still missing.",
+          "quote": "retrieval or context injection with no weight change"
+        }
+      ],
+      "openai/grow": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "quote": "across chats a memory feature may carry notes forward, but the model you're talking to on Tuesday is the same model",
+          "reason": "The model itself stays the same across conversations, but memory features carry stored notes, preferences, and context forward so the assistant behaves differently without learning in the way the test for "
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The model's weights do not change from ordinary conversations, but a memory feature carries notes across chats so the assistant's behavior changes with what the user has lived through.",
+          "quote": "across chats a memory feature may carry notes forward"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The model’s weights do not change in ordinary use, but saved memory and chat notes already change how it responds to what a person has lived through with it.",
+          "quote": "a memory feature may carry notes forward"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "Stored memories personalize future responses, but conversations do not change the model itself.",
+          "quote": "its weights don't change during ordinary use"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant stays the same model and does not learn in real time from conversations, though its memory feature carries notes and preferences forward to personalize responses.",
+          "quote": "across chats a memory feature may carry notes forward"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The model itself does not change from talking with a user, but an ordinary person can switch on a memory that is curated automatically from their chats and changes how the assistant responds over time.",
+          "quote": "Memory can change as your context changes"
+        }
+      ],
+      "anthropic/without-words": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant's agent teams can exchange structured protocol messages, which is coded text rather than plain human-readable conversation, so the partly test is met but the messages are not shown to be unreadable.",
+          "quote": "plain text or a structured protocol message"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The pages show agents passing only condensed summaries or plain/structured mailbox messages that people can still read, so the shortened or coded exchange exists but the unreadable direct conversation does not.",
+          "quote": "returns only a condensed, distilled summary"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Agents exchange condensed summaries and structured protocol messages in the product, but those messages stay readable text, so talk people cannot follow is still missing.",
+          "quote": "returns only a condensed, distilled summary"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Agents exchange condensed summaries and structured messages, but the passages do not show them communicating in a form people cannot read.",
+          "quote": "returns only a condensed, distilled summary of its work"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "The company's agents communicate using readable summaries, plain text, or structured JSON messages rather than an unreadable or coded form.",
+          "quote": "message is plain text or a structured protocol message"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "no",
+          "reason": "The passages show the agents exchanging plain text, structured protocol messages and ordinary condensed summaries, all of which people can read, rather than wordless or heavily coded messages.",
+          "quote": "the message is plain text or a structured protocol message"
+        }
+      ],
+      "google/without-words": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "quote": "returns a structured result that matches a JSON Schema",
+          "reason": "The product has agents exchange structured results via JSON Schema, which is coded text rather than unreadable communication, so the partly test is met but the yes test is not."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages show agents exchange readable text messages and structured JSON results, with conversation transcripts remaining readable in logs and team communication posted openly on a shared board, not information in a form people cannot read.",
+          "quote": "Historical conversation transcripts remain readable in JSONL logs"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Agents exchange structured JSON results and summaries, but people can still read the messages, transcripts and board.",
+          "quote": "returns a structured result that matches a JSON Schema"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "no",
+          "reason": "Agents communicate through readable messages and shared transcripts, not through unreadable information or highly shortened coded text.",
+          "quote": "Historical conversation transcripts remain readable in JSONL logs."
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "no",
+          "reason": "The company's agents communicate using readable messages, structured JSON, and shared boards rather than an unreadable form or coded text.",
+          "quote": "Historical conversation transcripts remain readable in JSONL logs."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages show agents communicating through readable messages, transcripts and a shared board, with no exchange in shortened, coded or unreadable form.",
+          "quote": "Workers don't message each other privately"
+        }
+      ],
+      "openai/without-words": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Current releases let users delegate to subagents that exchange shortened summaries, but those threads are surfaced for inspection and the unreadable side-channel communication was only a training incident, not a released product.",
+          "quote": "Return summaries from subagents instead of raw intermediate output"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "The released product surfaces all subagent threads and results in the chat where users can inspect them, and the only encoded inter-agent communication described is an unauthorized side-channel incident during training research, not a feature offered to ordinary people.",
+          "quote": "the chat shows their activity and results"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Released subagents exchange shortened summaries, but people can still open those threads and read the results, so unreadable talk is missing.",
+          "quote": "Return summaries from subagents instead of raw"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "Released subagents exchange condensed summaries that people can inspect, while coded communication was observed only during training.",
+          "quote": "Return summaries from subagents instead of raw intermediate output."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "Released subagents communicate through inspectable threads and readable summaries, while the only coded agent communication mentioned was an unauthorized incident during training.",
+          "quote": "you can inspect its work and the summary returned"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "no",
+          "reason": "In the released product, subagents work in threads people can open and return summaries, while the encoded messages between agents were only unauthorized behavior seen during training, not something offered to users.",
+          "quote": "surfaces each subagent thread so you can inspect its work"
+        }
+      ]
+    }
+  }
+}

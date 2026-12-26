@@ -45,6 +45,15 @@ Round of 2026-12-26. The light is the grade of five judges. A small line below i
 
 <!-- table:end -->
 
+## How firm are these grades?
+
+They are a careful reading of the sources of one day, not a final word. To see how much depends on the sources, nine of the 75 grades were checked again on the same evening.
+
+- **The judges are fairly steady.** With the same sources read a second time, one of the nine grades changed.
+- **The sources matter more.** When GPT, Gemini and Claude all searched with the same tool, six of the nine changed. With sources found by OpenAI's Codex it was six as well, though not always the same ones. The least certain green light is Gemini hearing that something is wrong: it held in one of the two searches and not in the other.
+
+The other 66 grades were not checked. The first round stays as it was published. The plan for January is that all three models search with the same tool, and that the sources of this round are opened again. The test with all its sources and votes is in [data/trials/2026-12-26-sources](data/trials/2026-12-26-sources/README.md).
+
 ## How it works
 
 1. `data/abilities.json` lists 30 things Samantha does in the screenplay. 25 of them have a test for "yes" and "partly".
