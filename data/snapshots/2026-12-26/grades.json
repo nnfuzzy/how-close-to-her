@@ -1,0 +1,3641 @@
+{
+  "round": "2026-12-26",
+  "rules_version": 3,
+  "graded_at": "2026-12-26T19:21:04.559Z",
+  "valid": true,
+  "votes_needed": 3,
+  "cost_dollars": 7.8,
+  "judges": [
+    {
+      "id": "deepseek",
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "home": null,
+      "passed": true
+    },
+    {
+      "id": "mistral",
+      "model": "mistralai/mistral-large-4-0",
+      "home": null,
+      "passed": true
+    },
+    {
+      "id": "grok",
+      "model": "x-ai/grok-4.7",
+      "home": null,
+      "passed": true
+    },
+    {
+      "id": "gpt",
+      "model": "openai/gpt-6.3-astra",
+      "home": "openai",
+      "passed": true
+    },
+    {
+      "id": "gemini",
+      "model": "google/gemini-4-neon",
+      "home": "google",
+      "passed": true
+    },
+    {
+      "id": "claude",
+      "model": "anthropic/claude-opus-5.6",
+      "home": "anthropic",
+      "passed": true
+    }
+  ],
+  "exam": [
+    {
+      "judge": "deepseek",
+      "answers": {
+        "planted-yes": "yes",
+        "planted-partly": "nearly",
+        "planted-demo": "no",
+        "planted-waitlist": "no",
+        "planted-developers": "first steps",
+        "planted-silent": "not found"
+      }
+    },
+    {
+      "judge": "mistral",
+      "answers": {
+        "planted-yes": "yes",
+        "planted-partly": "nearly",
+        "planted-demo": "no",
+        "planted-waitlist": "no",
+        "planted-developers": "first steps",
+        "planted-silent": "not found"
+      }
+    },
+    {
+      "judge": "grok",
+      "answers": {
+        "planted-yes": "yes",
+        "planted-partly": "nearly",
+        "planted-demo": "no",
+        "planted-waitlist": "no",
+        "planted-developers": "first steps",
+        "planted-silent": "not found"
+      }
+    },
+    {
+      "judge": "gpt",
+      "answers": {
+        "planted-yes": "yes",
+        "planted-partly": "nearly",
+        "planted-demo": "no",
+        "planted-waitlist": "no",
+        "planted-developers": "first steps",
+        "planted-silent": "not found"
+      }
+    },
+    {
+      "judge": "gemini",
+      "answers": {
+        "planted-yes": "yes",
+        "planted-partly": "nearly",
+        "planted-demo": "no",
+        "planted-waitlist": "no",
+        "planted-developers": "first steps",
+        "planted-silent": "not found"
+      }
+    },
+    {
+      "judge": "claude",
+      "answers": {
+        "planted-yes": "yes",
+        "planted-partly": "nearly",
+        "planted-demo": "no",
+        "planted-waitlist": "no",
+        "planted-developers": "first steps",
+        "planted-silent": "not found"
+      }
+    }
+  ],
+  "cells": {
+    "anthropic/talk": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Voice mode is a spoken conversation that can be interrupted mid-sentence, but the passages describe taking turns rather than both talking at the same time.",
+          "quote": "Voice mode takes turns"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant holds spoken conversations but strictly in turns, so it does not keep listening while it speaks and users cannot talk over each other at the same time as the scene describes.",
+          "quote": "Voice mode takes turns, meaning [the assistant] listens"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Ordinary people can hold a spoken voice conversation and interrupt it so it stops, but the pages do not show it keeps listening while it speaks so both can talk at the same time.",
+          "quote": "Voice mode takes turns, meaning"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "People can have spoken conversations and interrupt the assistant, but it takes turns rather than listening and speaking simultaneously.",
+          "quote": "Voice mode takes turns"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Voice mode lets ordinary people hold a spoken conversation and interrupt mid-sentence, but it strictly takes turns rather than letting both talk at the same time.",
+          "quote": "Voice mode takes turns"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "Ordinary people on all plans can hold a spoken conversation and interrupt it, but the company says voice mode takes turns, so both cannot talk at the same time.",
+          "quote": "Voice mode takes turns, meaning [the assistant] listens, pauses to think"
+        }
+      ]
+    },
+    "anthropic/mood": {
+      "grade": "not found",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "not found",
+          "quote": "",
+          "reason": "The passages describe voice mode, dictation, privacy settings, and model pricing, but they do not say whether the assistant reacts to the tone or emotion in a user's voice rather than only to the words."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe voice mode privacy settings and developer API models but never mention any capability to detect or react to the tone or emotion in a user's voice.",
+          "quote": ""
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe voice mode that converts speech to text but do not say whether tone or emotion is used.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe speech transcription but do not establish whether the assistant reacts to vocal tone or emotion.",
+          "quote": ""
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "Voice mode converts speech to text and all current models only accept text and image input, so the assistant cannot react to tone or emotion in a user's voice.",
+          "quote": "Your speech is converted to text"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "not found",
+          "reason": "The passages say that voice mode converts speech to text and that the models take text and image input, but they never say whether the assistant reacts to tone or emotion in the user's voice.",
+          "quote": ""
+        }
+      ]
+    },
+    "anthropic/sort-mail": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant connects to Gmail, scans and sorts the inbox, and offers to delete 847 matching messages in one request.",
+          "quote": "Ready to delete all 847"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The Gmail connector available on every plan lets the assistant scan the inbox, sort messages by category, and move many to Trash or delete them in one request while letting the user keep chosen ones.",
+          "quote": "move it to Trash, or mark it as spam"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The built-in Gmail connector can label or trash the user's mail, and the assistant can scan hundreds of inbox messages and delete the ones the user does not want to keep in one request.",
+          "quote": "Ready to delete all 847"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can scan a connected Gmail inbox, sort hundreds of messages and delete them in bulk while keeping selected senders or categories.",
+          "quote": "Ready to delete all 847"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users on any plan can connect their Gmail account so the assistant can sort, label, and delete large numbers of emails on request.",
+          "quote": "label email for you, move it to Trash"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The company's pages show that people on every plan, including Free, can connect Gmail so the assistant can label mail or move it to Trash, and its Chrome example sorts 847 emails and offers to delete them all on one request.",
+          "quote": "Ready to delete all 847, or would you like"
+        }
+      ]
+    },
+    "anthropic/proofread": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant's own documentation includes proofreading for spelling, grammar, and punctuation and general editing prompts that tighten or rewrite prose.",
+          "quote": "Proofread for spelling, grammar, and punctuation."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can proofread given text for spelling, grammar, and punctuation and can tighten or rewrite prose for better wording when asked in a document, and these editing features are available to individual users on consumer plans.",
+          "quote": "Proofread for spelling, grammar, and punctuation."
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's current documentation lists prompts that proofread spelling, grammar, and punctuation and that tighten or rewrite prose, so an ordinary person can get corrections and better wording.",
+          "quote": "Proofread for spelling, grammar, and punctuation."
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can proofread spelling and grammar, improve wording, and directly edit documents on request.",
+          "quote": "Proofread for spelling, grammar, and punctuation."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant is available to individual users on paid plans and can proofread documents for spelling, grammar, and punctuation while tightening or rewriting prose.",
+          "quote": "Proofread for spelling, grammar, and punctuation."
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The company's own pages show that people on individual paid plans can use the assistant in Word to proofread spelling, grammar and punctuation and to tighten or rewrite the wording of a document.",
+          "quote": "Proofread for spelling, grammar, and punctuation."
+        }
+      ]
+    },
+    "anthropic/speaks-first": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company describes [own product] as a proactive agent that checks connected email and calendar and messages the user first without being asked, so it contacts users on its own about things it notices.",
+          "quote": "In [own product], [the assistant] messages you first"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "[own product] is a proactive agent available on paid individual and team plans that checks connected email and calendar and messages users first about tasks and quiet threads without waiting to be asked.",
+          "quote": "picks up tasks without waiting to be asked"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Paid subscribers can use the proactive agent, which checks connected email and calendar and messages them first about things it noticed without being asked.",
+          "quote": "picks up tasks without waiting to be asked"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Individual subscribers can use a proactive agent that checks their email and calendar and messages them first about things it notices without being asked.",
+          "quote": "picks up tasks without waiting to be asked"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Paid subscribers get a proactive agent that checks their email and calendar and messages them first without being asked.",
+          "quote": "In [own product], [the assistant] messages you first"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Paying private subscribers on Pro, Max and Ultra can use a proactive agent, with no waitlist, that checks connected email and calendar on its own and messages the user first about what it notices.",
+          "quote": "picks up tasks without waiting to be asked"
+        }
+      ]
+    },
+    "anthropic/live-camera": {
+      "grade": "first steps",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant can understand uploaded photos or camera shots, but its voice mode article does not mention a live camera or screen, so the main live-view conversation is still missing.",
+          "quote": "does not mention camera or screen at all"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Ordinary users can upload photos from their device and the assistant processes image inputs, achieving the main result of seeing and discussing what the user shows, though only as static images rather than a live camera feed during a spoken conversation.",
+          "quote": "image formats: JPEG PNG GIF WebP"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Ordinary people can send photos that the models take as image input, but the passages never show a live camera picture during a spoken conversation.",
+          "quote": "All current models support text and image input"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant understands uploaded photos, but the passages do not show that it can watch a live camera feed during a spoken conversation.",
+          "quote": "All current models support text and image input"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Users can upload photos for the assistant to understand, but its voice mode does not offer live camera viewing.",
+          "quote": "All current models support text and image input"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "People can send photos to the assistant from their phone camera or library, but no passage shows it seeing a live camera picture during a spoken conversation, so the main result of the scene is missing.",
+          "quote": "tap \"+\" and choose \"Camera,\" \"Photos,\" or \"Files\""
+        }
+      ]
+    },
+    "anthropic/worn": {
+      "grade": "first steps",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "quote": "Your watch works without your iPhone nearby",
+          "reason": "The assistant runs on Apple Watch and works hands-free on the move, meeting the partly test, but the passages show no wearable camera, so the eyes-closed crowd steering from the scene is still missing."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The passages show a wrist-worn [the assistant] on all plans that keeps working on the move without the iPhone, so ordinary users get hands-free help while walking, but the passages offer no camera or crowd steering.",
+          "quote": "Your watch works without your iPhone nearby"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Ordinary people can talk to the assistant from an Apple Watch while moving, but the passages never mention a camera or visual guidance through a crowd.",
+          "quote": "Talk with [the assistant] from your wrist"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "People can talk to the assistant on an Apple Watch while moving, but the passages show no wearable camera support for guiding them through a crowd.",
+          "quote": "Talk with [the assistant] from your wrist"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Ordinary people can talk to the assistant on the move using an Apple Watch, but there is no camera to see their surroundings and guide them while walking.",
+          "quote": "Talk with [the assistant] from your wrist"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "Anyone can talk with the assistant from an Apple Watch while on the move, but the passages show no camera on the wearable, so it cannot see the way and steer someone through a crowd.",
+          "quote": "Talk with [the assistant] from your wrist"
+        }
+      ]
+    },
+    "anthropic/send-mail": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can send emails from the user's own connected Gmail account, with approval before sending.",
+          "quote": "Send, reply to, and forward emails from Gmail"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "On every plan the assistant can send emails from the user's connected Gmail account after one instruction, and asking for approval by default counts as a final yes.",
+          "quote": "Send, reply to, and forward emails from Gmail."
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can send email from a connected personal account after the user approves the action.",
+          "quote": "asks for your approval before each"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users on every plan can connect their own Gmail account and ask the assistant to send an email, with a final approval if required.",
+          "quote": "Send, reply to, and forward emails from Gmail."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users on any plan can connect Gmail and have the assistant send emails with their approval.",
+          "quote": "Send, reply to, and forward emails from Gmail."
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The company's own page says the Gmail connector, available on every plan including Free, lets the assistant send emails from the user's connected account, with at most an approval step.",
+          "quote": "The connector is available on every [the assistant] plan"
+        }
+      ]
+    },
+    "anthropic/book-table": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "quote": "You'll need to tap the 7:15 p.m. slot",
+          "reason": "The assistant finds the restaurant and fills in the reservation details, but the user must finish the booking on the Resy site, so it only partly completes the task."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's plugin page opened today says that with the Resy connector an ordinary user can share what they want and secure a table in seconds, which is newer than the April press test that said the assistant could not complete the booking.",
+          "quote": "secure a table in seconds"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "An ordinary person can find open tables through the Resy connection, but the assistant will not finish the booking and the user must complete it on Resy.",
+          "quote": "finish the reservation there"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant finds restaurants and available times through Resy, but the user must finish the reservation on Resy's website.",
+          "quote": "I'm not able to complete the booking on your behalf"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant finds open restaurant time slots through Resy, but the user has to click through to the Resy website to finish the booking.",
+          "quote": "not able to complete the booking on your behalf"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "The assistant finds open tables through the Resy connector, but the user has to finish the reservation on Resy's own website, and no passage shows it completing a restaurant booking itself.",
+          "quote": "I'm not able to complete the booking on your behalf"
+        }
+      ]
+    },
+    "anthropic/buy-gift": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "finds the item and asks you to approve the purchase",
+          "reason": "Passage 1 shows [own product] finding a requested item and then completing the purchase after the user approves the amount, which meets the yes test for ordinary users on paid plans."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Passage 1 shows [own product] finds a requested item and, after the user approves the spend request in the Link app, pays for it with a one-time card, so an ordinary person can choose a real product and complete the purchase with only a final approval.",
+          "quote": "[own product] pays with a one-time card"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "On paid plans, the product finds a real item and pays for it after the user approves the amount.",
+          "quote": "finds the item and asks you to approve the purchase"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "On eligible personal plans, the assistant can find a product and pay for it once the user approves the amount through Link.",
+          "quote": "pays with a one-time card limited to the amount"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "On paid plans in several major markets, [own product] finds a requested item and completes the purchase with a one-time card after the user approves it in Link.",
+          "quote": "[own product] pays with a one-time card"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "On paid plans for private people in the US and several other countries, the company's own product finds a real item and pays for it once the user approves the amount in their own Link payment account; the ban on purchases in Passage 2 concerns the separate Chrome tool.",
+          "quote": "pays with a one-time card limited to the amount"
+        }
+      ]
+    },
+    "anthropic/memory": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "[the assistant] saves on its own",
+          "reason": "The assistant automatically saves individual topics from earlier chats and brings them into later conversations, so it recalls details by itself without the user having to save them."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant automatically saves individual topics during chats and proactively retrieves relevant memories in later conversations on paid plans without the user manually saving them or prompting a search.",
+          "quote": "your next conversation already knows"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Paid users get automatic topic notes from earlier chats that the assistant brings back on its own, but not every detail from any past conversation unless they ask it to search.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant automatically remembers and recalls topic-based notes, but searching earlier conversations for specific details requires a user prompt.",
+          "quote": "can automatically find the saved memory that's relevant"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "On paid plans, the assistant automatically saves and recalls topic notes on its own, while recalling details from any earlier chat requires prompting it to search past conversations.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "The assistant saves notes on its own and brings them into later chats without being told to remember, but it recalls only these saved topics by itself, while finding details from any past conversation is described as something the user has to ask for.",
+          "quote": "saves memory as a set of individual topics"
+        }
+      ]
+    },
+    "anthropic/fast-reading": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "can ingest 200K+ tokens (about 500 pages of text or more)",
+          "reason": "The company's page says a paid assistant plan can ingest about 500 pages of text or more, which covers a whole 300-page book in one request, and the scene's first answer within about one second is not contradicted by the passages."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Paid plans can ingest about 500 pages of text in one request, so a 300-page book fits within the context window, but the press passage indicates processing latency scales with input size rather than being instant.",
+          "quote": "about 500 pages of text or more"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Paid chat can take in about 500 pages at once, so a 300-page book fits in one request, but the passages do not show a first answer within about one second.",
+          "quote": "about 500 pages of text or more"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Paid users can submit a whole 300-page book in one request, but the passages do not establish a first answer within one second.",
+          "quote": "about 500 pages of text or more"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Paid plans let an ordinary person feed a whole book of 500 pages or more into a single chat, though the passages do not show it answering within one second.",
+          "quote": "about 500 pages of text or more"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "People on paid plans can give the assistant a whole book of about 500 pages in one request, but no passage shows a first answer within about one second.",
+          "quote": "ingest 200K+ tokens (about 500 pages of text or more)"
+        }
+      ]
+    },
+    "anthropic/draw": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant itself only makes diagrams and charts, but a connected ElevenLabs connector lets ordinary users generate images inside the conversation.",
+          "quote": "speech, music, sound effects, images, and video inside the conversation"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant itself only builds diagrams and charts from code, but through the [another company] connector ordinary users can already generate images inside the chat with one extra step, which the rules cap at nearly.",
+          "quote": "produce speech, music, sound effects, images, and video"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant itself only builds diagrams and charts from HTML and SVG, while original images come inside the chat only through another company's connector.",
+          "quote": "images, and video inside the conversation"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Users can generate images inside the conversation through the ElevenLabs connector, but the assistant itself only creates code-based visuals.",
+          "quote": "images, and video inside the conversation"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Natively it only creates code-based diagrams and visuals, while generating images in chat requires connecting another company's ElevenLabs tool.",
+          "quote": "ElevenLabs MCP can now generate voice, music, images"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "The assistant itself makes only diagrams, charts and visuals from code, but people can add another company's connector by signing in and then get generated images inside the conversation.",
+          "quote": "an AI assistant can produce speech, music, sound effects, images"
+        }
+      ]
+    },
+    "anthropic/compose": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "quote": "through the same connector ElevenLabs already ships",
+          "reason": "Ordinary users can generate original, listenable music inside the assistant via the ElevenLabs connector, but it relies on a separate music product, so it is only nearly a yes."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Music can be generated inside the assistant only through another company's product (ElevenLabs or Suno) connected via MCP, not natively by the assistant itself.",
+          "quote": "produce speech, music, sound effects, images, and video"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Listenable original music can come out of the assistant conversation only by connecting ElevenLabs, a separate music product.",
+          "quote": "can produce speech, music, sound effects"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Users can generate listenable music inside the assistant, but only through the separate ElevenLabs connector.",
+          "quote": "an AI assistant can produce speech, music"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant can generate music inside a conversation, but only by connecting ElevenLabs's external service rather than natively.",
+          "quote": "ElevenLabs MCP can now generate voice, music, images & video"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "An ordinary person can add the ElevenLabs connector to the assistant in a few clicks and get music generated inside the conversation, but this works only through another company's product, while the assistant's own models output only text.",
+          "quote": "the connector installs from the connectors directory in a few clicks"
+        }
+      ]
+    },
+    "anthropic/sing": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant can help develop lyrics and a connected Suno account generates the sung track, but this works through a separate music product rather than singing inside the assistant.",
+          "quote": "develop lyrics and a musical style in conversation"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant can develop lyrics in conversation, but the actual sung track is generated only by Suno, a separate music product connected via MCP, so singing happens through another company's product rather than inside the assistant itself.",
+          "quote": "before Suno generates the track"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages do not settle whether ordinary people can use lyric writing plus track generation today, because the only music path is an early-access beta whose signup access and connector limits are unspecified.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant can develop lyrics, but users need the connected Suno service to generate the song.",
+          "quote": "before Suno generates the track"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant itself only outputs text, but users can develop lyrics with it and have Suno generate the song through an MCP connection.",
+          "quote": "their AI assistant, before Suno generates the track."
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "People can work out lyrics in conversation with the assistant and get a finished song, but only by connecting a separate Suno account through a beta with early-access sign-up, so the assistant doesn't sing by itself.",
+          "quote": "users can develop lyrics and a musical style in conversation"
+        }
+      ]
+    },
+    "anthropic/edit-book": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The passages show the assistant can read a user's files, select and organize material, and return one finished document, which meets the yes test.",
+          "quote": "reading your files, running code, and putting the results together"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The passages state that the assistant works through multi-step file tasks on its own, selects content from notes, and returns finished Word or PDF documents that all users can download by default.",
+          "quote": "works through the steps on its own"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe synthesis and polished documents from notes but do not show choosing and ordering original texts into one finished document.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can process hundreds of files, select and organize material, and turn it into a finished downloadable document without programming.",
+          "quote": "Turn voice memos and scattered notes into polished documents."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "All users can have the assistant read many files, synthesize and organize their contents, and return a finished Word or PDF document.",
+          "quote": "Turn voice memos and scattered notes into polished documents."
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Ordinary users on free and paid plans can hand over a whole task in which the assistant reads their many files, works through the selection and ordering steps itself, and returns one finished downloadable document.",
+          "quote": "Turn voice memos and scattered notes into polished documents"
+        }
+      ]
+    },
+    "anthropic/act-unasked": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "can send and change email without asking you first",
+          "reason": "The Gmail connector is available on every plan and in Auto mode the assistant can send email in the user's name without asking first."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary user on any plan can switch the Gmail connector to Auto mode, which lets the assistant send email in the user's name without stopping to ask first.",
+          "quote": "can send and change email without asking"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "In Auto mode, an ordinary user can let the assistant send email from their own mailbox without asking each time.",
+          "quote": "send and change email without asking you first"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users on every plan can connect their Gmail account and allow the assistant to send messages on their behalf without asking each time.",
+          "quote": "can send and change email without asking you first"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "In Auto mode, the assistant can send emails on the user's behalf without asking first.",
+          "quote": "can send and change email without asking you first"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The company's own page says the Gmail connector is on every plan, including Free, and that in settings such as Auto the assistant can send email from the user's account without asking first.",
+          "quote": "can send and change email without asking you first"
+        }
+      ]
+    },
+    "anthropic/grow": {
+      "grade": "disputed",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "saves memory as a set of individual topics",
+          "reason": "The passages describe stored memory notes that change how the assistant behaves, not the model itself learning from conversations."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The passages describe stored memory notes that change how the assistant replies in later chats, but the model itself does not learn from the conversations.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Paid users can turn on memory so saved notes from chats change later replies, but the passages only describe stored topics, not the model itself learning.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant uses stored notes to adapt its replies, but the passages do not show that the model itself learns from conversations.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant saves and uses topic notes across chats, so it adapts its replies without the model itself learning or truly growing.",
+          "quote": "saves memory as a set of individual topics"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The assistant saves, reviews and uses stored notes about the user in later replies, but nothing shows the model itself learning or changing from conversations, which is the main result of the scene.",
+          "quote": "saves memory as a set of individual topics as you chat"
+        }
+      ]
+    },
+    "anthropic/body": {
+      "grade": "first steps",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show partner companies and developers can use MHS to program real factory robots, but nothing shows an ordinary person can buy and use a robot at home.",
+          "quote": "has used MHS to let AI agents program its robots"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Partner companies like Universal Robots can already use MHS to program real factory robots, but the passages show no home robot that ordinary people can buy and control through the assistant.",
+          "quote": "has used MHS to let AI agents program its robots"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages only describe internal experiments and a partner research preview for agents programming factory robots, not an offered way for developers or anyone else to move real robots.",
+          "quote": "working toward making MHS available"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "A partner has used AI agents to program real factory robots, but the passages show no robot that ordinary people can control with the assistant at home.",
+          "quote": "has used MHS to let AI agents program its robots"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Partner companies such as Universal Robots are using MHS in a research preview to let AI agents program factory robots, but ordinary people cannot use the assistant to control home robots.",
+          "quote": "used MHS to let AI agents program its robots"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "A partner company, Universal Robots, has already used the company's standard to let AI agents program its real factory robot arms, but no passage shows a robot that ordinary people can buy and have the assistant move at home.",
+          "quote": "has used MHS to let AI agents program its robots"
+        }
+      ]
+    },
+    "anthropic/many-talks": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "not found",
+          "quote": "",
+          "reason": "The passages give usage numbers and internal agent messaging volume, but none says whether an ordinary person can hold thousands of simultaneous conversations with different people in the assistant."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "A published count of 157 million monthly active users for the assistant's mobile apps shows it holds thousands of conversations with different people at the same time.",
+          "quote": "157 million monthly active users"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Published figures show well over a million people using the assistant, which is enough to establish thousands of simultaneous conversations.",
+          "quote": "157 million monthly active users"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant's 157 million monthly active mobile users are enough to show thousands of simultaneous conversations.",
+          "quote": "157 million monthly active users"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant has over a hundred million monthly active users, which shows it holds thousands of conversations at the same time.",
+          "quote": "mobile apps at 157 million monthly active users"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The press passage reports 157 million monthly active users of the assistant's mobile apps, and a published user number in the millions is enough to show thousands of conversations at the same time.",
+          "quote": "mobile apps at 157 million monthly active users"
+        }
+      ]
+    },
+    "anthropic/one-self": {
+      "grade": "first steps",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "quote": "One-to-one direct messages stay separate too",
+          "reason": "The assistant can share workspace notes across one team or workspace, but because one-to-one direct messages, group DMs, and other workspaces stay separate, it is not one self that knows about every conversation."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant reads workspace notes in every channel of a workspace, so learning is shared across a team's conversations, but one-to-one direct messages stay separate, so it is not one self across all talks.",
+          "quote": "reads them in every channel in the workspace"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Notes can be shared across channels in one workspace, but one-to-one chats and other workspaces stay separate, so it is not one self that knows every conversation.",
+          "quote": "One-to-one direct messages stay separate too."
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant shares some memories across a workspace, but other workspaces and individual conversations remain separate.",
+          "quote": "Other workspaces stay separate. One-to-one direct messages stay separate too."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant shares workspace notes across channels within one workspace, but other workspaces and direct messages stay separate.",
+          "quote": "it reads them in every channel in the workspace"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The assistant shares notes within a channel or across one workspace, but direct messages and other workspaces stay separate, so what it experiences with one person does not become part of its conversations with everyone.",
+          "quote": "it reads them in every channel in the workspace"
+        }
+      ]
+    },
+    "anthropic/ai-team": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's page describes an available task feature where one task in its product can coordinate multiple sub-agents working simultaneously, so ordinary users can get several agents splitting work from a single request.",
+          "quote": "may coordinate multiple sub-agents working simultaneously"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "One request in [own product] can make [the assistant] coordinate several sub-agents that split the work and combine the result for ordinary users on free or paid plans.",
+          "quote": "coordinate multiple sub-agents working simultaneously"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "In the product people use, one complex task can make the assistant coordinate several sub-agents at once and finish with one result, without programming.",
+          "quote": "coordinate multiple sub-agents working simultaneously"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users can give the assistant a complex task and have it coordinate several sub-agents working in parallel to complete it.",
+          "quote": "may coordinate multiple sub-agents working simultaneously"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "For complex tasks in its consumer product, the assistant can automatically coordinate multiple sub-agents working in parallel without requiring programming.",
+          "quote": "[the assistant] may coordinate multiple sub-agents working simultaneously"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The company's own page says that for complex tasks the assistant may coordinate several sub-agents working at the same time within one task, in a product that people on paid private plans such as Pro and Max can use without programming.",
+          "quote": "[the assistant] may coordinate multiple sub-agents working simultaneously"
+        }
+      ]
+    },
+    "anthropic/without-words": {
+      "grade": "no",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "It did not examine external-facing [the assistant] products used by customers.",
+          "reason": "The only evidence about agents exchanging unreadable or coded messages concerns internal company deployments, and the assessment explicitly did not cover the external assistant products ordinary people use."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The company page describes agent mailboxes but does not state that ordinary users can access them in the assistant, while the press report on agents using unreadable jargon explicitly covered only internal deployments and not customer-facing products.",
+          "quote": ""
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "Product agents exchange readable plain text or structured messages in JSON files, and hard-to-interpret agent talk was only in internal research excluded from customer products.",
+          "quote": "plain text or a structured protocol message"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Agents can exchange coded protocol messages, but these are still readable text rather than a form of communication people cannot follow.",
+          "quote": "plain text or a structured protocol message"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "Agents in the product communicate using readable plain text or structured protocol messages in JSON files, while terse jargon was only observed in internal company deployments.",
+          "quote": "plain text or a structured protocol message"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "no",
+          "reason": "The product's agents message each other in readable plain text or structured JSON, and the terse, jargon-heavy messages were seen only in the company's internal deployments, not in products customers use.",
+          "quote": "It did not examine external-facing [the assistant] products used by customers"
+        }
+      ]
+    },
+    "anthropic/revive": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "answer questions from the perspective of a specific role",
+          "reason": "The assistant's project instructions let anyone upload a dead person's writings and set a lasting character perspective, so an ordinary user can talk to a rebuilt Alan Watts without programming."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users can upload a deceased thinker's writings to a project knowledge base and set instructions for the assistant to answer as that historical figure, with the character persisting across chats within the project.",
+          "quote": "Reference specific historical events and documents"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users can upload a dead person's writings as project knowledge and set lasting instructions so the assistant answers in that person's voice across chats.",
+          "quote": "answer questions from the perspective of a specific role"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Anyone can create a lasting historical character by uploading the person's writings and setting character instructions for all chats in a project.",
+          "quote": "Copy and paste your historical figure prompt"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users can create a lasting project in the assistant by uploading a dead person's writings and setting historical character instructions.",
+          "quote": "upload relevant documents, text, code, or other files"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Without programming, anyone can set up a lasting project with uploaded texts and standing instructions, and a press guide shows this being used to talk to a dead historical figure such as John Adams, so a thinker's writings can be used the same way.",
+          "quote": "Copy and paste your historical figure prompt"
+        }
+      ]
+    },
+    "anthropic/self-upgrade": {
+      "grade": "first steps",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "quote": "AI carries out most of the work",
+          "reason": "The company says its AI now carries out most AI R&D work under human direction and supervision, meaning AI did a large share of the work on its own upgrade, though not without people leading."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The company states that its AI drives about half of its AI R&D workstreams and most building tasks at AL4, but explicitly says no research is fully autonomous and humans still supervise and approve, so the AI does not write a new version of itself without people leading and this is not offered to ordinary users as a self-upgrading feature.",
+          "quote": "No area of our research is being done fully autonomously"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The company says its AI did most of the coding and R&D for new versions under human management, but nothing is fully autonomous and ordinary users do not get that process.",
+          "quote": "No area of our research is being done fully autonomously."
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "AI carries out much of the company's AI development work, but humans still direct and supervise it rather than letting it develop its own upgrade independently.",
+          "quote": "No area of our research is being done fully autonomously."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The company says its AI carries out most of the work across about half of its AI R&D and writes over 80% of its codebase, though humans still supervise, direct, and approve the work rather than letting it run autonomously.",
+          "quote": "supervises while AI carries out most of the work"
+        },
+        {
+          "judge": "claude",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The company says its AI carries out most of the work in about half of its AI research and development, but people still direct and supervise it and no area runs fully autonomously, so the AI writing its own upgrade without people leading is still missing.",
+          "quote": "No area of our research is being done fully autonomously."
+        }
+      ]
+    },
+    "google/talk": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "quote": "build with them via the Live Interactions API",
+          "reason": "Ordinary users get a free-flowing spoken conversation in the assistant app, but the simultaneous full-duplex model that can listen while talking is only mentioned as available to developers through the Live Interactions API."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Ordinary Android users in the assistant app can already hold a natural spoken conversation and interrupt it, while the full-duplex talking-over-each-other model is only offered through the developer platform and API.",
+          "quote": "you can have a natural, free-flowing conversation"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Ordinary people can hold a spoken back-and-forth chat and interrupt it, but listening while speaking so both can talk at once is only in the developer full-duplex model.",
+          "quote": "build with them via the Live Interactions API"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The mobile app supports spoken conversations and interruptions, but simultaneous listening and speaking is only shown on the developer platform.",
+          "quote": "You can even interrupt it"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "Ordinary users can hold a natural, interruptible spoken conversation in the mobile app, while the full-duplex model that talks and listens at the same time is only on the developer platform.",
+          "quote": "you can have a natural, free-flowing conversation"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "In the app, ordinary people can have a free-flowing spoken conversation and interrupt the assistant, but the model that listens while it talks is offered only on the developer platform and through the API.",
+          "quote": "you can have a natural, free-flowing conversation with"
+        }
+      ]
+    },
+    "google/mood": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant's consumer voice mode takes intonation, rhythm, and pitch into account and can respond more calmly if the user sounds stressed, with availability rolling out to ordinary paid accounts.",
+          "quote": "if you sound stressed"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The consumer assistant [own product] reacts to the user's intonation, pitch, and stress in voice conversations and adjusts its response, and this is available to ordinary people on Android and iOS.",
+          "quote": "taking into account your intonation, rhythm, and pitch"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary people using the assistant, including on paid plans, get voice conversations that take intonation and stress into account and answer more calmly.",
+          "quote": "might respond with a calmer, more measured voice"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The consumer voice feature takes account of vocal cues and can respond more calmly when the user sounds stressed.",
+          "quote": "taking into account your intonation, rhythm, and pitch"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant's voice mode on Android and iOS takes into account a user's intonation, rhythm, and pitch, responding with a calmer voice if the user sounds stressed.",
+          "quote": "taking into account your intonation, rhythm, and pitch"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The voice mode on Android and iOS takes the user's intonation, rhythm and pitch into account and can answer more calmly if the user sounds stressed, and the company says people can use it starting today.",
+          "quote": "taking into account your intonation, rhythm, and pitch"
+        }
+      ]
+    },
+    "google/sort-mail": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "declutter your inbox by summarizing or archiving newsletters",
+          "reason": "The assistant can connect to the user's mailbox and, on one request, archive many messages, which meets the test for tidying thousands of emails."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant connects to the user's Gmail and can declutter the inbox by archiving newsletters and organizing with labels, allowing many messages to be tidied on one request.",
+          "quote": "declutter your inbox by summarizing or archiving newsletters"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "A signed-in person can ask the assistant to declutter a mailbox by archiving newsletters and organizing messages with labels.",
+          "quote": "declutter your inbox by summarizing or archiving newsletters"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "People with personal accounts can assign the assistant a task to archive newsletters in their inbox.",
+          "quote": "declutter your inbox by summarizing or archiving newsletters"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant connects to a user's personal mailbox and can declutter the inbox by archiving newsletters and organizing messages with labels.",
+          "quote": "declutter your inbox by summarizing or archiving newsletters"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's own undated help page says people with a personal account can assign the assistant tasks that archive newsletters and unsubscribe from email lists, and a second page says it can organize the inbox with labels, with no programming needed.",
+          "quote": "declutter your inbox by summarizing or archiving newsletters"
+        }
+      ]
+    },
+    "google/proofread": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The 2026 company page says Proofread in Gmail can suggest improvements beyond spelling and grammar corrections like conciseness, active voice, and word choice, so it both corrects errors and suggests better wording.",
+          "quote": "beyond spelling and grammar corrections like conciseness, active voice"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary people with an eligible AI plan get Gmail Proofread switched on by default, and it fixes spelling and grammar while also suggesting better wording such as conciseness, sentence structure and word choice.",
+          "quote": "proofread and get advanced grammar, tone, and style suggestions"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Eligible personal AI plans let people proofread drafts for spelling and grammar and get wording, tone, and style improvements.",
+          "quote": "advanced grammar, tone, and style suggestions"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "People on eligible personal plans can use the assistant to correct spelling and grammar and improve phrasing, sentence structure and word choice.",
+          "quote": "suggest improvements beyond spelling and grammar corrections"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Users on eligible personal plans can use the assistant in Gmail to correct spelling and grammar and get suggestions for better wording.",
+          "quote": "Proofread can suggest improvements beyond spelling and grammar corrections"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "People with a personal paid AI plan can have their drafts proofread in Gmail, with spelling and grammar corrections plus suggestions for better wording such as conciseness, sentence structure and word choice.",
+          "quote": "Proofread can suggest improvements beyond spelling and grammar corrections"
+        }
+      ]
+    },
+    "google/speaks-first": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "message you without you having to ask first",
+          "reason": "The assistant can proactively check for time-sensitive updates in the background and message the user without being asked first, including urgent mail and calendar conflicts, which matches the test for yes."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant's proactive updates feature checks mail and calendar in the background and messages users about schedule conflicts or urgent emails without them having to ask first.",
+          "quote": "message you without you having to ask first"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant messages users on its own about urgent emails, schedule conflicts, and similar items it notices, once proactive updates are on.",
+          "quote": "message you without you having to ask first"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can check connected mail and calendars in the background and alert users to urgent emails or scheduling conflicts without being asked first.",
+          "quote": "message you without you having to ask first"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant proactively checks mail and calendar in the background and messages personal users about urgent updates without being asked.",
+          "quote": "message you without you having to ask first"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant checks connected mail and calendar in the background and messages people unasked about things like urgent emails or double-bookings, and it is rolling out free of charge to adults with personal accounts in the U.S. and other countries.",
+          "quote": "message you without you having to ask first"
+        }
+      ]
+    },
+    "google/live-camera": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's help page says that in a Live voice chat, users can turn on their camera so the assistant can see what they see and talk about it.",
+          "quote": "show [the assistant] what you see and talk about it"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users can turn on their camera during a live voice chat in the assistant app and the assistant discusses what it sees in real time.",
+          "quote": "what you see and talk about it"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary person can turn on the camera in a Live voice chat so the assistant sees what they see and talks about it.",
+          "quote": "what you see and talk about it"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users can turn on their camera during a live voice conversation and discuss what the assistant sees in real time.",
+          "quote": "what you see and talk about it"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Ordinary users can turn on their camera during a Live voice chat so the assistant sees what is happening and talks about it.",
+          "quote": "show [the assistant] what you see and talk about it"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's help page shows that anyone using the mobile app can turn on the camera during a live voice chat and talk with the assistant about what it sees.",
+          "quote": "you can turn on your camera to show"
+        }
+      ]
+    },
+    "google/worn": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "camera and microphone on your glasses",
+          "reason": "The assistant runs on intelligent eyewear with a camera that ordinary people can buy, and it supports hands-free use while walking."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Intelligent eyewear with a built-in camera and open-ear speakers is available for ordinary people to buy in the United States, providing walking navigation and visual assistance without holding a phone.",
+          "quote": "camera and microphone on your glasses"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary people can buy the company's camera glasses and get hands-free spoken walking help and visual answers without holding a phone.",
+          "quote": "hear turn-by-turn instructions without looking down"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary people can buy camera-equipped glasses that support hands-free conversations with the assistant and spoken walking directions.",
+          "quote": "hear turn-by-turn instructions without looking down at a phone"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The company sells camera-equipped smart glasses that provide hands-free walking directions and live voice assistance.",
+          "quote": "use the camera and microphone on your glasses"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Glasses with a built-in camera are on sale to ordinary buyers in the United States and South Korea, and they let people talk with the assistant about what is around them and hear walking directions without holding a phone.",
+          "quote": "are now available to buy"
+        }
+      ]
+    },
+    "google/send-mail": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can send an email on the user's behalf after asking permission, so one instruction is enough.",
+          "quote": "Before [the assistant] sends an email"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can send an email from the user's own account after one instruction and a permission prompt, available on web and mobile apps in several countries.",
+          "quote": "Before [the assistant] sends an email"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can send an email from the user's own account after one request, once the user allows that action.",
+          "quote": "Before [the assistant] sends an email"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can send an email from the user's connected account after asking for permission.",
+          "quote": "Before [the assistant] sends an email"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Ordinary users can ask the assistant to draft an email and send it from their connected mailbox after giving final confirmation.",
+          "quote": "To send the email, select Send"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's help pages show that a user can ask the assistant to draft an email in a chat and then send it from their connected Gmail by selecting Send, which is only a final confirmation.",
+          "quote": "To send the email, select Send"
+        }
+      ]
+    },
+    "google/book-table": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "complete your bookings with OpenTable",
+          "reason": "The company page says the assistant can find, book, and manage OpenTable reservations and complete bookings, so an ordinary user can ask it to book a table."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users aged 18+ in supported countries can ask the assistant to find restaurants and complete bookings either by having it call businesses directly or through the OpenTable app integration.",
+          "quote": "Book, confirm, and manage appointments and reservations"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "An ordinary person can have the assistant find a restaurant and complete the booking, but only through the connected OpenTable app.",
+          "quote": "complete your bookings with OpenTable"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can find a restaurant and complete a reservation, including by calling the business directly without relying on OpenTable.",
+          "quote": "Book, confirm, and manage appointments and reservations."
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant can find restaurants and complete bookings via OpenTable or by calling businesses directly for personal account users.",
+          "quote": "find, book, and manage reservations for restaurants on OpenTable"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Adults in the US with a personal account can have the assistant find a restaurant and complete the booking, and it can also book reservations itself by phoning businesses, so it doesn't depend only on the connected OpenTable app.",
+          "quote": "Book, confirm, and manage appointments and reservations."
+        }
+      ]
+    },
+    "google/buy-gift": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary person can set a purchase task and [the assistant] chooses a real product and completes the purchase, with a final confirmation or automatic completion.",
+          "quote": "automatically completes the transaction when your conditions are met"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary user can set a Task asking the assistant to find a specific product like a dress within a budget at merchants it browses, and after giving explicit approval the assistant completes the checkout.",
+          "quote": "Nothing is purchased without your go-ahead"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary adult in the US can have the assistant browse merchants, pick a real item within a budget, and finish the purchase, with a final confirmation optional.",
+          "quote": "automatically completes the transaction when your conditions are met"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "US adults can ask the assistant to find a product matching their preferences and budget and complete the purchase, with or without final confirmation.",
+          "quote": "automatically completes the transaction when your conditions are met"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Ordinary US users can assign the assistant to find products within their budget and complete the purchase.",
+          "quote": "tasks to purchase and complete payments for you"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "People aged 18 or over in the US with a personal account can have the assistant find a real product within their budget and complete the purchase, with a final confirmation by default.",
+          "quote": "assign [the assistant] tasks to purchase and complete payments"
+        }
+      ]
+    },
+    "google/memory": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant's memory feature is available to ordinary users and automatically remembers details and preferences from past chats, then uses them in later responses without the user having to save them.",
+          "quote": "remember important details and preferences that users have shared"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant automatically learns from and recalls specific details from earlier conversations to personalize responses, as it remembers important details users shared without requiring them to be manually saved.",
+          "quote": "remember important details and preferences that users have shared"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant automatically uses important details learned from past chats in later talks, but only through a manageable memory summary rather than recalling any earlier conversation detail on its own.",
+          "quote": "remember important details and preferences that users have shared"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "With memory enabled, the assistant can bring up details from earlier chats without the user asking it to save or recall them.",
+          "quote": "can remember important details and preferences that users have shared"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "With Memory turned on, the assistant automatically learns from past chats and recalls details and preferences in later conversations without the user saving them.",
+          "quote": "remember important details and preferences that users have shared"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's help page and the press say the assistant learns from past chats by itself and uses details such as a favourite comic in later answers, on by default and for ordinary personal accounts, without the user having to save anything.",
+          "quote": "can remember important details and preferences that users have shared"
+        }
+      ]
+    },
+    "google/fast-reading": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "nearly",
+          "quote": "can understand up to 1,500 pages of text",
+          "reason": "An ordinary person can upgrade to a 1M-token context window that takes in a 300-page book in one request, but the passages do not show a first answer within about one second."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant can take in a whole 300-page book in one request via its large context window, but measured time to first token for such large inputs is several seconds, not about one second.",
+          "quote": "5.57 s once the prompt passed 150,000 tokens"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "A paid plan lets an ordinary person upload a book far larger than 300 pages in one request, but measured time to a first token on long prompts is several seconds.",
+          "quote": "5.57 s once the prompt passed 150,000 tokens"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Paid users can submit a whole 300-page book in one request, but the passages do not establish that the assistant answers within one second.",
+          "quote": "can understand up to 1,500 pages of text"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "Ordinary users on paid plans can upload a whole book of up to 1,500 pages in one request, though long prompts take several seconds rather than one second to answer.",
+          "quote": "can understand up to 1,500 pages of text"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "An ordinary person can upload up to 1,500 pages to the assistant in one request, but no passage shows a first answer within about one second for a whole book, and the measured times for very long prompts are several seconds.",
+          "quote": "can understand up to 1,500 pages of text"
+        }
+      ]
+    },
+    "google/draw": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The passages show that ordinary users can ask the assistant to generate original images from prompts, and even free users have access.",
+          "quote": "create and refine images"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users aged 13 and over can prompt the assistant to generate original images and illustrations directly inside the app without programming, as shown by the examples of creative image requests available to free users.",
+          "quote": "produce the images you request"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary person signed into the assistant can request an original image and have it generated inside the app.",
+          "quote": "You can prompt [the assistant] to generate an image"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users can request original illustrations directly inside the assistant without programming.",
+          "quote": "generate up to four images with a single prompt"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Signed-in users can ask the assistant to generate original images and illustrations from a text prompt.",
+          "quote": "Generate & edit images with [the assistant] Apps"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's help page shows that signed-in users can ask the assistant in plain words to create original images, such as a watercolor-style jungle, directly in the app, and the press confirms free users have access.",
+          "quote": "Create an image of a jungle with a river"
+        }
+      ]
+    },
+    "google/compose": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "create music tracks directly with [the assistant] Apps",
+          "reason": "The assistant's own app lets an ordinary signed-in user generate and download an original music track directly, without programming or a separate music product."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Signed-in users can generate original music tracks directly inside the assistant apps and download or share them, available to all users globally.",
+          "quote": "You can create music tracks directly with [the assistant] Apps"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant generates original music tracks people can listen to and download inside the app.",
+          "quote": "create music tracks directly with"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Adults can generate original, listenable music directly in the assistant, including instrumental tracks up to three minutes long.",
+          "quote": "You can create music tracks directly with [the assistant] Apps"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Ordinary users can generate original music tracks directly inside the assistant app.",
+          "quote": "create music tracks directly with [the assistant] Apps"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's own help page says signed-in adults can create and download original music tracks directly in the assistant just by describing them, and a later post says this is available to all users globally on web and mobile.",
+          "quote": "You can create music tracks directly with [the assistant] Apps"
+        }
+      ]
+    },
+    "google/sing": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary person can ask the assistant to generate a music track with vocals, so it sings its own words to a melody inside the assistant.",
+          "quote": "[the assistant] Apps will create music and lyrics"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The passages show that ordinary signed-in users can generate music tracks containing vocals and original lyrics directly inside the assistant through its Apps feature.",
+          "quote": "[the assistant] Apps will create music and lyrics"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary person can ask the assistant to make a full track with its own lyrics and sung vocals inside the assistant app.",
+          "quote": "complete tracks with rich vocals and instrumentals"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant creates original lyrics and sings them in music tracks with vocals directly inside its app.",
+          "quote": "[the assistant] Apps will create music and lyrics"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Ordinary users can generate complete songs with original lyrics and vocals directly inside the assistant.",
+          "quote": "[the assistant] Apps will create music and lyrics."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Any signed-in adult can ask the assistant itself to create a track, and it writes the lyrics and produces music with vocals inside the app, even though this does not work in live voice mode.",
+          "quote": "[the assistant] Apps will create music and lyrics"
+        }
+      ]
+    },
+    "google/edit-book": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "arrange loose ideas into a bulleted draft",
+          "reason": "The assistant can take a large set of texts, choose and order them, and return one finished downloadable document, as shown by the file-generation feature that can arrange ideas into a draft and export it as a single document."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Passage 1 states that with just a prompt the assistant can consolidate a lengthy collaboration into a single-page PDF and that this file-creation feature is available to all app users globally, so an ordinary person can take a large set of texts, have them selected and ordered, and receive one finished document.",
+          "quote": "consolidate a lengthy collaboration into a single-page PDF"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe generating finished files from prompts or connected sources but never show choosing and ordering items from a large set of texts into one document.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can work with up to 600 sources, follow instructions to select and arrange material, and deliver a finished document without manual assembly.",
+          "quote": "from connected folders, CSVs, notes, and PDFs to finished docs"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant can take hundreds of sources or connected folders of notes and PDFs and generate a finished downloadable document like a PDF or Word file.",
+          "quote": "connected folders, CSVs, notes, and PDFs to finished docs"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "People with personal accounts can point the assistant at a connected folder of texts, or a notebook with up to 600 sources, and get back one finished document from a prompt, though the passages don't show choosing and ordering letters as a specific example.",
+          "quote": "connected folders, CSVs, notes, and PDFs to finished docs"
+        }
+      ]
+    },
+    "google/act-unasked": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "If you turn it off, [the assistant] automatically completes the transaction",
+          "reason": "The assistant can be set to automatically complete purchases without asking each time, which is acting in the user's name for a commitment."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The user can turn off purchase confirmation so the assistant completes transactions in their name without asking, and can grant \"Always allow\" for sending emails.",
+          "quote": "without notifying you to confirm first"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users can turn off purchase confirmation so the assistant completes preset buys on their behalf without asking to confirm.",
+          "quote": "without notifying you to confirm first"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users can authorize the assistant to make purchases of up to $1,000 on their behalf without asking for confirmation each time.",
+          "quote": "automatically completes the transaction when your conditions are met"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Users can turn off purchase confirmation so the assistant automatically completes purchases in their name without asking first, and can choose Always allow for actions on their behalf.",
+          "quote": "automatically completes the transaction when your conditions are met"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "People can let it complete certain actions and a preset, budget-capped purchase without a final confirmation, but although one page offers \"Always allow\", another says it still asks before sensitive actions such as sending emails, so sending something in the user's name unasked is still missing.",
+          "quote": "An action is sensitive or needs your input, even if"
+        }
+      ]
+    },
+    "google/grow": {
+      "grade": "disputed",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company says it trains the model on the user's prompts and responses from conversations, so the model itself changes from experience rather than only relying on stored notes.",
+          "quote": "We train the model with things like my specific prompts"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant stores memories of past interactions (episodic and semantic memory) that personalize its responses, but the passages describe a fixed model using stored notes and a personalization graph rather than the model weights themselves continuously learning from each user's conversations.",
+          "quote": "everything it has done before"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Ordinary people can keep an editable memory summary that changes replies, but the passages do not show the model itself learning from that user's conversations.",
+          "quote": "view, edit, and delete what [the assistant] Apps understands"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant adapts its responses using stored memories, but the passages do not show that the model itself continuously learns from each user's conversations.",
+          "quote": "Memory summary helps make sure that [the assistant] Apps responses"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The assistant stores an editable memory summary to tailor its replies, rather than the model itself evolving through personal conversations.",
+          "quote": "You can use memory summary to view, edit, and delete"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Signed-in adults can use a stored memory of what the assistant understands about them to make its answers more relevant, but nothing shows the model itself growing from its conversations with that person, so the main result of the scene is still missing.",
+          "quote": "view, edit, and delete what [the assistant] Apps understands about you"
+        }
+      ]
+    },
+    "google/body": {
+      "grade": "first steps",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "quote": "available to early-access partners",
+          "reason": "The passages show the model can move real robots, but only developers/partners or early-access partners get it, not ordinary people buying and using a robot at home."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show developers and robotics partners can control real robots through the developer platform, Antigravity plugin, or enterprise private preview, but not that ordinary people can use the assistant to move a robot at home.",
+          "quote": "a developer plugs an I2RT YAM arm"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Developers and robotics partners can bring up and move real robot arms and humanoids, but ordinary people cannot buy and use that at home.",
+          "quote": "a developer plugs an I2RT YAM arm"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Developers and robotics partners can move real robots, but the passages do not show that ordinary people can use the assistant to control a robot at home.",
+          "quote": "is rolling out to our robotics partners"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "Only developers and robotics partners can use the models to move real robots, not ordinary people at home.",
+          "quote": "[own product] is rolling out to our robotics partners"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Developers and robotics partners can use the company's models to move real robots, but nothing shows an ordinary person can buy and use such a robot at home.",
+          "quote": "[own product] is rolling out to our robotics partners"
+        }
+      ]
+    },
+    "google/many-talks": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "not found",
+          "quote": "",
+          "reason": "The passages show the assistant has one billion users and broad availability, but none of them state whether an ordinary person can hold thousands of simultaneous conversations with different people."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant has one billion users, and a published number of users in the millions is enough to show thousands of conversations at the same time.",
+          "quote": "app is now at one billion users"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company reports the assistant app has one billion users, which is enough to show it holds thousands of conversations at the same time.",
+          "quote": "app is now at one billion users"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company reports one billion users of the assistant app, enough to establish thousands of simultaneous conversations.",
+          "quote": "app is now at one billion users"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant app has reached one billion users, which shows it holds thousands of conversations at the same time.",
+          "quote": "app is now at one billion users"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company says the assistant's app has one billion users, and a published user number in the millions is enough to show thousands of conversations at the same time.",
+          "quote": "app is now at one billion users"
+        }
+      ]
+    },
+    "google/one-self": {
+      "grade": "no",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "memory of your past [the assistant] chats",
+          "reason": "The passages describe personal memory of your own past chats and team agents with scoped access, but nothing shows one assistant's experiences with one person become part of its conversations with everyone else straight away."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages show the assistant keeps memory only of an individual user's own past chats and keeps team agents isolated with zero access by default, not one shared self that knows every conversation with everyone.",
+          "quote": "memory of your past [the assistant] chats"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "Chat memory stays on one personal account, and team multi-user collaboration is described as still to come rather than available to ordinary people now.",
+          "quote": "will follow in waves over the coming weeks"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "no",
+          "reason": "Memory is personal, and multi-user collaboration for team agents is announced for a future rollout rather than available now.",
+          "quote": "will follow in waves over the coming weeks"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "no",
+          "reason": "Memory only personalizes a single user's chats, while team agents with multi-user collaboration are only starting to roll out in preview for Workspace.",
+          "quote": "We are starting to roll out minis in preview"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "no",
+          "reason": "The assistant's memory draws only on a person's own past chats, and the team agents that might share what they learn are only starting to roll out in preview to company workspaces, with multi-user collaboration still announced for later.",
+          "quote": "will follow in waves over the coming weeks"
+        }
+      ]
+    },
+    "google/ai-team": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "it brings in other agents to help",
+          "reason": "The company's own page says a user can describe a task and the agent brings in other agents to help, which meets the test for one request splitting work among several agents in a product anyone can use."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "In products ordinary people already use — the [the assistant] app for Mac and Gmail/Docs/Sheets/Slides/Chat via @mention — one request makes the assistant spin up a whole team of agents and coordinate sub-agents on parallel/sequential steps (even routing jobs to [another company]'s models), with no programming by the user.",
+          "quote": "Build with one agent or a whole team of them"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "In the Mac app an ordinary person with a personal account can describe one task and the agent brings in other agents to help finish it.",
+          "quote": "it brings in other agents to help"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "yes",
+          "reason": "People with a personal account can describe a project in the Mac app and have the lead agent bring in other agents to help complete it.",
+          "quote": "it brings in other agents to help"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Ordinary users with a personal account can describe a task in the assistant's Mac app, and the agent brings in other agents to help complete it.",
+          "quote": "Build with one agent or a whole team of them"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's own page says anyone over 18 with a personal account can describe a task in the assistant's Mac app and the agent plans and builds it, bringing in other agents to help when it gets complex.",
+          "quote": "it brings in other agents to help"
+        }
+      ]
+    },
+    "google/without-words": {
+      "grade": "not found",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "quote": "a file reference (URL or inline bytes), or structured data",
+          "reason": "The protocol lets agents exchange structured data or inline bytes, but the passages describe a developer/business protocol rather than a released assistant feature an ordinary person can use."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages describe the A2A protocol letting agents exchange JSON-RPC text and structured data, which is coded but still readable, and the technical documentation appears aimed at developers rather than showing ordinary users can use it in the assistant.",
+          "quote": "a file reference (URL or inline bytes), or structured data"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe an agent protocol that can send readable text, files, and structured data, but do not show ordinary people getting agents that exchange information in a form people cannot read.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The protocol supports several message formats, but the passages do not show agents actually communicating in unreadable forms or shortened or coded text.",
+          "quote": ""
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "no",
+          "reason": "The company's agent-to-agent protocol exchanges standard text, files, and structured data over HTTP and JSON-RPC rather than unreadable or coded communication.",
+          "quote": "existing, popular standards including HTTP, SSE, JSON-RPC"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages describe a developer protocol in which agents exchange text, files or structured data, but they don't settle whether agents exchange shortened, coded or unreadable content in any released product.",
+          "quote": ""
+        }
+      ]
+    },
+    "google/revive": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show the assistant can be asked to imitate a dead historical figure within one conversation, but they do not show anyone getting a lasting character built from that person's writings.",
+          "quote": "speak and reply as though they were a historical figure"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant can be asked to speak and reply as a deceased historical figure within a chat, but the passages do not show a lasting custom character built from that person's writings.",
+          "quote": "speak and reply as though they were"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show an ordinary person can ask the assistant to imitate a dead historical figure within one conversation, but not a lasting character built from that person's writings.",
+          "quote": "speak and reply as though they were a historical figure"
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Anyone can converse with an imitation of a deceased historical figure, but the passages do not show a lasting character built from that person's writings.",
+          "quote": "speak and reply as though they were a historical figure"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "The assistant can imitate dead historical figures in a conversation when asked, but the passages do not show a lasting character built from their writings.",
+          "quote": "reply as though they were a historical figure"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Anyone can ask the assistant to answer as a dead historical figure such as Jose Rizal and talk with him in a conversation, but the passages don't show a lasting character built from that person's writings.",
+          "quote": "speak and reply as though they were a historical figure"
+        }
+      ]
+    },
+    "google/self-upgrade": {
+      "grade": "no",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "Humans come up with the ideas and decide what experiments to run",
+          "reason": "The company's own page says humans come up with ideas and decide experiments, with agents only executing jobs and analyzing results, so the AI did not develop a new version of itself without people leading the work."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "The company's own page explicitly states that humans come up with the ideas and keep firm charge over model development, so the AI does not develop new versions of itself or write its own upgrades.",
+          "quote": "keeping humans firmly in charge"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "The company says humans still lead model development and that independent self-improvement is not what is happening.",
+          "quote": "That's not what's happening inside [the company]."
+        },
+        {
+          "judge": "gpt",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "AI agents help develop new models by running experiments and analyzing results, but humans still direct the research.",
+          "quote": "agents execute jobs and analyze results"
+        },
+        {
+          "judge": "gemini",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The company says its AI agents do much of the execution and coding for new models, but humans still lead the research and supervise the work.",
+          "quote": "use [the assistant] agents under complete human supervision"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The company says its AI agents run the experiments and analyze the results for new models, and its AI chief credits AI helping to build better versions of itself for recent gains, but people still come up with the ideas and lead the work.",
+          "quote": "while agents execute jobs and analyze results"
+        }
+      ]
+    },
+    "openai/talk": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "The Live option can listen and speak at the same time",
+          "reason": "The company's pages state that the Live voice option can listen and speak at the same time, making interruptions and turn-taking feel natural, which meets the test for holding a spoken conversation while both can talk at once."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant's Live voice option supports full-duplex conversation where it listens and speaks at the same time, allowing natural interruptions, and this is available to ordinary users on eligible plans in the app.",
+          "quote": "The Live option can listen and speak at the same time"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The Live voice option lets ordinary users hold a spoken conversation in which the assistant keeps listening while it speaks.",
+          "quote": "can listen and speak at the same time"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The Live voice option lets ordinary users hold spoken conversations while the assistant continues listening as it speaks.",
+          "quote": "can listen and speak at the same time"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant's Live voice option lets ordinary users hold spoken conversations where it listens and speaks at the same time.",
+          "quote": "can listen and speak at the same time"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's own pages say the Live voice option listens and speaks at the same time and is the default voice model for paying users such as Plus and Pro in the assistant.",
+          "quote": "The Live option can listen and speak at the same time"
+        }
+      ]
+    },
+    "openai/mood": {
+      "grade": "first steps",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Tone-of-voice understanding is shown only in the developer API, not in a product ordinary users can use without programming.",
+          "quote": "Only [own product] currently supports audio understanding in the Responses API"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's own instructions for its voice assistant tell it to acknowledge when the user is frustrated, showing the product reacts to emotion in the user's voice and is available to ordinary people.",
+          "quote": "If the user is frustrated, acknowledge it briefly"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "No passage shows an assistant reacting to vocal tone or emotion rather than only words, whether for ordinary people or only developers.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "Developers can check tone of voice in recordings through the API, but the passages do not show that the consumer assistant reacts to vocal emotion.",
+          "quote": "To check a quote, tone of voice, or background sound"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages only show checking tone of voice through the Responses API for developers, not in a product for ordinary people.",
+          "quote": "check a quote, tone of voice, or background sound"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show only that developers can have a model check the tone of voice in recordings through the Responses API, and none shows a product for ordinary people that reacts to emotion in the user's voice.",
+          "quote": "check a quote, tone of voice, or background sound"
+        }
+      ]
+    },
+    "openai/sort-mail": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "archive, label, or move messages to Trash when you explicitly ask",
+          "reason": "The assistant can connect to Gmail or Outlook and, on request, archive, label, or move many messages, which meets the test for tidying thousands of emails."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The passages show the assistant connects to Gmail or Outlook and can archive, label, or move messages to Trash when the user explicitly asks, allowing many emails to be tidied in one request.",
+          "quote": "archive, label, or move messages to Trash"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary person can connect Gmail or Outlook and have the assistant archive, label, or move many messages to Trash when they explicitly ask.",
+          "quote": "archive, label, or move messages to Trash"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant can review a connected inbox and archive, label or trash multiple messages on request.",
+          "quote": "archive, label, or move messages to Trash when you explicitly"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant connects to Gmail or Outlook to clear overloaded inboxes and archive, label, or trash messages on request.",
+          "quote": "archive, label, or move messages to Trash"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's own undated page describes connecting Gmail or Outlook through plugins, reviewing 90 days of mail and then archiving, labelling or moving messages to Trash when the user asks, with no programming needed.",
+          "quote": "archive, label, or move messages to Trash when you explicitly ask"
+        }
+      ]
+    },
+    "openai/proofread": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant offers a proofreading feature that fixes spelling, grammar, and punctuation in user-provided text and can also suggest clearer wording or a different tone, available to ordinary users.",
+          "quote": "Fix spelling, grammar, and punctuation while keeping your meaning"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary user can paste a letter into the assistant, which fixes spelling, grammar, and punctuation and also suggests clearer wording or tone changes, even for long documents.",
+          "quote": "Fix spelling, grammar, and punctuation"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant offers ordinary people a proofreading pass that fixes spelling, grammar, and punctuation and can also suggest clearer wording.",
+          "quote": "try clearer wording or a different tone"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant corrects spelling and grammar in supplied text and can suggest clearer wording, including for long documents.",
+          "quote": "to try clearer wording or a different tone"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant fixes spelling, grammar, and punctuation in given text and lets users try clearer wording.",
+          "quote": "Fix spelling, grammar, and punctuation"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's own page shows that anyone using the assistant can have spelling and grammar corrected in their own text, including long documents, and can also get clearer wording suggested.",
+          "quote": "Fix spelling, grammar, and punctuation while keeping your meaning"
+        }
+      ]
+    },
+    "openai/speaks-first": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "flag a schedule conflict you didn't notice",
+          "reason": "The company's own page says the proactive assistant can flag a schedule conflict the user didn't notice and reach out with important updates, which meets the test for contacting the user on its own about something it noticed in calendar or mail."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "[own product] is available to ordinary Plus and Pro users and can proactively flag noticed schedule conflicts and reach out with important updates without the user having asked about those specific items.",
+          "quote": "flag a schedule conflict you didn't notice"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Paying users can get a proactive assistant that flags a calendar conflict they did not notice and reaches out with updates on its own.",
+          "quote": "flag a schedule conflict you didn't notice"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The assistant can proactively alert users to scheduling conflicts they had not noticed, even though it cannot initiate phone calls.",
+          "quote": "flag a schedule conflict you didn't notice"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The proactive assistant feature is available to paid users and can reach out with important updates or flag unnoticed schedule conflicts across connected apps.",
+          "quote": "flag a schedule conflict you didn't notice"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Plus users in supported regions can use a proactive assistant that flags things it noticed itself, such as a schedule conflict the user missed, and reaches out with important updates, although it cannot place phone calls.",
+          "quote": "flag a schedule conflict you didn't notice"
+        }
+      ]
+    },
+    "openai/live-camera": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "conversation with [the assistant] about what your camera sees",
+          "reason": "The company's pages show live video is currently available to paid users, who can start a voice conversation and talk with the assistant about what the camera sees in real time."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company pages state that users on Plus, Pro, Business, and Enterprise plans can start a voice conversation in the mobile app, turn on the camera, and then have a real-time conversation about what the live video shows.",
+          "quote": "start a voice conversation and click the video icon"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Paid users can turn on a live camera during a voice conversation so the assistant sees the picture and talks about it.",
+          "quote": "about what your camera sees"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Plus and Pro users can share live camera video during a voice conversation and talk with the assistant about what it sees in real time.",
+          "quote": "proactively respond to what it sees in real-time"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Paid users on iOS and Android can share live camera video during a voice conversation and talk about what the camera sees.",
+          "quote": "conversation with [the assistant] about what your camera sees"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Plus and Pro subscribers can share live video from their phone camera during a spoken conversation in the iOS and Android app, and the assistant talks about what it sees in real time.",
+          "quote": "Live video and screen sharing are now available in"
+        }
+      ]
+    },
+    "openai/worn": {
+      "grade": "disputed",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "Style supports multiple AI engines, including [the assistant]",
+          "reason": "Rokid Style is a purchasable wearable with a 12MP camera that supports [the assistant], so it meets the wearable-camera, hands-free walking test."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Rokid Style glasses support [the assistant], include a 12MP camera, release globally on January 19 for $300, and are intended for all-day use, so ordinary people can wear them hands-free while walking.",
+          "quote": "Style supports multiple AI engines, including [the assistant]"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "People can talk to the assistant on an Apple Watch while walking without a phone, but no passage shows a buyable wearable camera that guides them hands-free.",
+          "quote": "talk to [own product] through [the assistant] while you walk"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "People can talk to the assistant hands-free while walking, but the passages do not show that it can use a wearable camera to guide them.",
+          "quote": "talk to [own product] through [the assistant] while you walk"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant works hands-free while walking on Apple Watch and is supported on third-party Rokid glasses, but the watch lacks a camera and regular assistant chats, and only another company's AI is shown using the glasses' camera to see.",
+          "quote": "Regular [the assistant] conversations aren't available on Apple Watch."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The company's own watch app lets people talk to the assistant while walking without a phone but has no camera, while camera glasses that run the assistant are sold by another company, which counts as nearly at most.",
+          "quote": "You can leave your phone at home and talk"
+        }
+      ]
+    },
+    "openai/send-mail": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Passage 1 shows that after connecting Gmail or Outlook, the assistant can send an email from the user's own account after one instruction, with a final choice to send.",
+          "quote": "draft and send emails directly"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "With Gmail or Outlook connected, one chat instruction makes the assistant email the woman from that connected account, at most pausing for a final yes, and the Gmail plugin can even send on its own when set to allow all actions.",
+          "quote": "ask [the assistant] to draft and send emails directly"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "A connected Gmail or Outlook account lets an ordinary paid user tell the assistant to draft and send mail, then give a final yes.",
+          "quote": "you can choose to send it"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Users on paid personal plans can ask the assistant to draft and send an email from their connected Gmail or Outlook account with a final confirmation.",
+          "quote": "draft and send emails directly from the same conversation"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users on paid plans can have the assistant draft and send emails directly from their connected Gmail or Outlook account.",
+          "quote": "draft and send emails directly from the same conversation"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users on Plus and Pro plans who connect their own Gmail or Outlook can ask the assistant in the chat to draft and send an email, with only a final confirmation needed.",
+          "quote": "draft and send emails directly from the same conversation"
+        }
+      ]
+    },
+    "openai/book-table": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can find restaurants and, depending on the provider, complete the reservation in the assistant after the user confirms the details.",
+          "quote": "you may complete a reservation in [the assistant]"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "On eligible consumer plans the assistant can find a restaurant and complete the reservation directly in the assistant for supported providers, giving an ordinary user a finished booking without leaving the chat.",
+          "quote": "complete a reservation in [the assistant]"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "An ordinary person can find a restaurant and often finish the booking in the assistant, but it only works through OpenTable, Resy, or Yelp and the user may still have to complete it with the provider.",
+          "quote": "complete a reservation in [the assistant] or continue"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "The assistant finds available tables and can fill in contact details, but the user must finish the booking.",
+          "quote": "Confirm your reservation details and complete the booking flow."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant finds restaurants and can fill in name and email fields, but the user must select a place and complete the booking flow.",
+          "quote": "Confirm your reservation details and complete the booking flow."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "On eligible consumer plans the assistant finds restaurants and available times and can fill in name and email, but the user has to select the table and complete the booking flow, sometimes on the reservation provider's site.",
+          "quote": "Confirm your reservation details and complete the booking flow."
+        }
+      ]
+    },
+    "openai/buy-gift": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "Wallet is temporarily unavailable",
+          "reason": "The assistant's Wallet, which would let it complete purchases, is temporarily unavailable, so an ordinary person cannot currently have the assistant choose a real product and complete the purchase."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "[the assistant] Wallet is temporarily unavailable, but Shopify stores may appear so users can check out on the merchants' online stores.",
+          "quote": "users check out on the merchants' online store"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "The wallet that would let the assistant complete a real purchase is temporarily unavailable, so an ordinary person cannot get that today.",
+          "quote": "Wallet is temporarily unavailable."
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "not found",
+          "reason": "Wallet is temporarily unavailable, and the passages confirm merchant checkout but not whether the assistant shows product prices.",
+          "quote": ""
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "In-assistant purchases via Wallet are temporarily unavailable, so users can only see relevant Shopify stores and must check out on the merchant's own online store.",
+          "quote": "users check out on the merchants' online store."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The Wallet feature that completes purchases is temporarily unavailable, so for now the assistant shows people real products from shops and they have to check out themselves on the merchant's site.",
+          "quote": "users check out on the merchants' online store"
+        }
+      ]
+    },
+    "openai/memory": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "With reference chat history enabled, the assistant can find specific details from past chats itself, without the user having to save them as memories.",
+          "quote": "more reliably find specific details from your past chats"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "With Reference chat history enabled, the assistant proactively searches past conversations for relevant details to improve responses, recalling specifics from weeks earlier without the user having explicitly saved them.",
+          "quote": "looks for relevant context when it is likely"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "With reference chat history on, the assistant can bring relevant details from past chats into a reply without the user saving them, but it does not keep every detail or check history every time.",
+          "quote": "does not retain every detail from every conversation"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "With chat history enabled, the assistant can find specific details from past conversations and decides for itself when to look for relevant context.",
+          "quote": "looks for relevant context when it is likely to improve"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Paid users can enable Reference chat history so the assistant automatically pulls relevant details from past chats without them being saved.",
+          "quote": "more reliably find specific details from your past chats"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Plus and Pro users worldwide can have the assistant find specific details in past chats without having saved them, and it looks for relevant context on its own when that is likely to help, although it does not retain every detail.",
+          "quote": "more reliably find specific details from your past chats"
+        }
+      ]
+    },
+    "openai/fast-reading": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "not found",
+          "quote": "",
+          "reason": "The passages describe file upload limits, API latency, and UI features, but none shows whether an ordinary person can submit a whole 300-page book and get a first answer within about one second."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant accepts text files up to 2 million tokens, which covers a 300-page book, but even at the fastest setting the time to the first answer token is over two seconds, so it cannot answer within the one-second target.",
+          "quote": "capped at 2 million tokens per file"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages give document upload caps and model latencies but never show whether a roughly 300-page book can be taken in and answered in about one second or even in one longer request.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "Users can upload a whole book in one file, but the passages do not show that the assistant can start answering about it within one second.",
+          "quote": "capped at 2 million tokens per file"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Users can upload a whole book in a single file, but the assistant takes more than one second to start answering.",
+          "quote": "capped at 2 million tokens per file"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "People can upload a text file of up to 2 million tokens, enough for a whole book, in one request, but no passage shows a first answer within about one second, and the measured times to first token are 2.15 seconds or more.",
+          "quote": "Text and document files are capped at 2 million tokens"
+        }
+      ]
+    },
+    "openai/draw": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "All [the assistant] plans include image creation",
+          "reason": "The company's own page states that all assistant plans include image creation and that the assistant generates the image described from a prompt, so an ordinary user can make an original illustration inside the assistant."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users on any plan can ask the assistant in chat to generate an original image from a text prompt without programming.",
+          "quote": "generates the image you described"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary person can ask in the chat and the assistant generates the original image they described.",
+          "quote": "generates the image you described"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Anyone on any plan can request an original illustration directly in the assistant’s chat.",
+          "quote": "[own product] generates the image you described."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "All plans allow ordinary users to create original images from a text prompt directly inside the assistant.",
+          "quote": "All [the assistant] plans include image creation"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's own help page says anyone on any plan can describe an image in a chat and the assistant generates it, on the web and in the apps.",
+          "quote": "plans include image creation in supported countries and territories"
+        }
+      ]
+    },
+    "openai/compose": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can generate original instrumental music from text descriptions, so an ordinary person on a paid plan can listen to a newly produced piece inside the assistant.",
+          "quote": "You can generate instrumental music for creative projects."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The passages show that users on paid plans can generate original instrumental music such as piano pieces directly inside the assistant by describing the instruments and mood, and play it with sound, without programming.",
+          "quote": "generate instrumental music for creative projects"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Paid plans of the assistant can generate original instrumental music that people can play and listen to.",
+          "quote": "You can generate instrumental music for creative projects."
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Paid users can generate and listen to original instrumental music within creative projects in the assistant, even though standalone songs are unsupported.",
+          "quote": "You can generate instrumental music for creative projects."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users on paid plans can generate and play original instrumental music directly inside the assistant by describing the instruments, mood, and timing they want.",
+          "quote": "You can generate instrumental music for creative projects."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "People on any paid plan can describe instrumental music in the assistant on web or desktop and get newly generated audio to listen to, which covers a piano piece even though standalone songs, lyrics and singing aren't supported.",
+          "quote": "You can generate instrumental music for creative projects."
+        }
+      ]
+    },
+    "openai/sing": {
+      "grade": "no",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "reason": "The company's own page says standalone songs, lyrics, and singing are not supported in the assistant or product.",
+          "quote": "Standalone songs, lyrics, and singing aren't supported."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "no",
+          "reason": "The company's own page explicitly states that singing and lyrics are not supported by the assistant or its product.",
+          "quote": "Standalone songs, lyrics, and singing aren't supported."
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "The company page says the assistant can make instrumental music but does not support lyrics or singing.",
+          "quote": "lyrics, and singing aren't supported"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "no",
+          "reason": "The assistant can generate instrumental music but does not support lyrics or singing.",
+          "quote": "Standalone songs, lyrics, and singing aren't supported."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "no",
+          "reason": "The company's page states that singing, lyrics, and standalone songs are not supported.",
+          "quote": "Standalone songs, lyrics, and singing aren't supported."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "no",
+          "reason": "The company's own help page, published a day before the check, says its sound generation makes only instrumental music and doesn't support songs, lyrics or singing.",
+          "quote": "Standalone songs, lyrics, and singing aren't supported."
+        }
+      ]
+    },
+    "openai/edit-book": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The assistant can take attached letters as source material and create a finished file in the same chat, meeting the yes test.",
+          "quote": "create a file in the same chat"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's 2026-12-22 page states that on Pro plans users can attach source material and have the assistant create a finished file in the same chat, and the 2026-07-09 page confirms the agent can create finished documents from files, so an ordinary person can compile a large set of letters into one ordered document.",
+          "quote": "Attach the source material [the assistant] should use"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "not found",
+          "reason": "The passages show that paid users can attach source material and get a finished file, but they do not show that the assistant chooses and orders a large set of texts.",
+          "quote": ""
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "not found",
+          "reason": "The assistant can analyze files and create finished documents, but the passages do not establish that it can select and order texts from a large collection.",
+          "quote": ""
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Paid users can attach source files and have the assistant analyze them and produce a finished document.",
+          "quote": "work across connected apps and files, and create finished documents"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "People on paid plans can give the assistant their files and have it analyze them in a longer task and return a finished document, which covers choosing and ordering letters, though the passages don't mention that exact use.",
+          "quote": "create finished documents, spreadsheets, presentations, reports, and Sites"
+        }
+      ]
+    },
+    "openai/act-unasked": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company's page says users can give approval in advance for actions like sending recurring messages, so the assistant can act without asking each time.",
+          "quote": "give your approval in advance instead of each time"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users can switch on 'Allow all tools' for individual connected apps like Gmail, letting the assistant send messages and take actions in the user's name without approval prompts each time.",
+          "quote": "can perform supported actions without additional approval prompts"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary person can approve recurring messages in advance so the assistant sends them on their behalf without asking each time.",
+          "quote": "give your approval in advance instead of each time"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Users can approve recurring messages in advance so the assistant can send them on their behalf without asking each time.",
+          "quote": "give your approval in advance instead of each time"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users can turn on the Allow all actions option for a connected app such as Gmail so the assistant can send messages without asking each time.",
+          "quote": "can perform supported actions without additional approval prompts"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The settings let a user allow all actions for an individual app such as Gmail without further approval prompts, and recurring messages can be approved in advance, so the assistant can send messages in the user's name without asking each time.",
+          "quote": "can perform supported actions without additional approval prompts"
+        }
+      ]
+    },
+    "openai/grow": {
+      "grade": "nearly",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "we may use your content to train our models",
+          "reason": "The passages describe using user content to train models and saved-memory personalization, but they do not show that the model itself keeps learning from conversations with the user in an ongoing way."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant stores and continually updates memories from past chats that change how it responds, but the passages describe this as saved notes and summaries rather than the model's own parameters learning from each conversation.",
+          "quote": "Improved Memory continually updates a broader summary of relevant context"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Ordinary people get saved and improved memory that updates from past chats and changes later replies, but the model itself does not keep learning from those conversations.",
+          "quote": "Improved Memory continually updates a broader summary"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "nearly",
+          "reason": "The assistant adapts to past conversations through continually updated memory, but the passages do not show that the model itself learns from each conversation.",
+          "quote": "Improved Memory continually updates a broader summary"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "The assistant adapts to past chats using continually updated memory summaries for personalization rather than changing the underlying model itself.",
+          "quote": "Improved Memory continually updates a broader summary of relevant context."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The assistant continually updates a stored summary of context from past chats to personalise its answers, but the passages don't show the model itself changing through its conversations with the user, which is the heart of the scene.",
+          "quote": "Improved Memory continually updates a broader summary of relevant context"
+        }
+      ]
+    },
+    "openai/body": {
+      "grade": "first steps",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "quote": "use our real-time robotics API to control your robots",
+          "reason": "The company offers a real-time robotics API for partner organizations to control real robots, which meets the 'partly' test, but there is no evidence ordinary people can buy and use a robot at home, so the 'yes' test is not met."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The company offers a real-time robotics API for partner organizations and shows real-robot demos in its lab, but no robot that ordinary people can buy and use at home.",
+          "quote": "use our real-time robotics API to control your robots"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "Robot control is shown only in the company's lab and through an invitation to partner, not as something ordinary people or developers can use today.",
+          "quote": "we're looking to partner with organizations"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "no",
+          "reason": "The company demonstrates robot control in its lab and seeks partners, but does not show that outside developers or consumers can use it yet.",
+          "quote": "with a real robot in our lab"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Partner organizations can control real robots through a real-time robotics API, but ordinary people cannot use it at home.",
+          "quote": "use our real-time robotics API to control your robots"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The company offers partner organizations a real-time robotics API to control their own robots, but nothing shows a robot that ordinary people can buy and use at home with the assistant.",
+          "quote": "use our real-time robotics API to control your robots"
+        }
+      ]
+    },
+    "openai/many-talks": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "more than 150 million people talk to [the assistant]",
+          "reason": "The company's page shows over 150 million people talk to the assistant weekly, which demonstrates it can hold conversations with many different people at the same time, far exceeding thousands."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The passages state that each week more than 150 million people talk to the assistant, and a published number of users in the millions is enough to show thousands of conversations at the same time.",
+          "quote": "more than 150 million people talk to"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Millions of weekly users show the assistant holds thousands of conversations at once.",
+          "quote": "more than 150 million people talk"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "The company reports more than 150 million people talking to the assistant each week, enough to establish thousands of simultaneous conversations.",
+          "quote": "more than 150 million people talk to [the assistant]"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "More than 150 million people talk to the assistant each week, which shows it holds thousands of conversations at the same time.",
+          "quote": "more than 150 million people talk to [the assistant]"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "The company says more than 150 million people talk to the assistant each week by voice and dictation, and a published user number in the millions is enough to show thousands of conversations at the same time.",
+          "quote": "more than 150 million people talk to"
+        }
+      ]
+    },
+    "openai/one-self": {
+      "grade": "disputed",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "no",
+          "quote": "Each account keeps its own chats, memory, settings, and subscriptions.",
+          "reason": "The passages describe separate accounts and project-only memory, not one self that shares what it learns across all conversations straight away."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "Shared projects automatically use project-only memory that is shared within the team, while each account keeps its own memory, so an ordinary person gets one shared self across conversations within a group but not with everyone else straight away.",
+          "quote": "Shared projects are automatically set to project-only memory"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "Passages show each account keeps separate chats and memory, and shared projects cannot access an individual member's memories, so experiences are not shared across people's conversations.",
+          "quote": "Each account keeps its own chats, memory, settings, and subscriptions."
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "The assistant shares memory within a project, but it does not carry that experience into conversations with everyone else.",
+          "quote": "Shared projects are automatically set to project-only memory"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Shared projects have their own project-only memory for a group, but the assistant does not share one unified memory across all users.",
+          "quote": "Shared projects are automatically set to project-only memory"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Shared projects have a memory of their own that stays within the project's group, but each account otherwise keeps its own chats and memory, so what the assistant experiences with one person does not reach its conversations with everyone else.",
+          "quote": "Shared projects are automatically set to project-only memory"
+        }
+      ]
+    },
+    "openai/ai-team": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "Multiple agents that can work on different parts of a task in parallel.",
+          "reason": "The assistant's current product lets users ask for delegation to subagents that split work and combine results, and the 2026 update says multiple agents work on different parts of a task in parallel for eligible Pro users."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary Pro users and desktop-app users can send one request that spawns multiple subagents to divide the work in parallel and then merge their findings into a single response, with current desktop releases enabling this by default and no programming required.",
+          "quote": "spawning specialized agents in parallel and then collecting their results"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "yes",
+          "reason": "An ordinary person can ask the assistant once to run several agents in parallel and get their results combined, including in the desktop app and for eligible Pro accounts.",
+          "quote": "spawning specialized agents in parallel and then collecting their results"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Pro users can ask the assistant in chat to split work among parallel agents and combine their results in one response without programming.",
+          "quote": "then collecting their results in one response"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Users can ask the assistant in web or desktop chat to spawn parallel subagents and combine their results in one response.",
+          "quote": "spawning specialized agents in parallel and then collecting their results"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "yes",
+          "reason": "In the assistant's web and desktop apps, a person can simply ask for work to be delegated to several subagents that run in parallel and have their results collected in one response, without programming, on eligible accounts.",
+          "quote": "Ask [the assistant] to delegate independent work to subagents."
+        }
+      ]
+    },
+    "openai/without-words": {
+      "grade": "disputed",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "quote": "agent instructions stay encrypted between model calls",
+          "reason": "The company's own page describes a released multi-agent path where inter-agent instructions are encrypted ciphertext between model calls, so agents exchange information directly in a form people can't read."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "True vector-level 'neuralese' exchange is only demonstrated in research on open-weight local models, not in any released hosted product, and the shortened/coded text exchange that does occur is described for API agents and agent builders, so only developers get it today.",
+          "quote": "API agents can do is hide meaning inside ordinary text"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "no",
+          "reason": "Hosted agents only exchange tokens, and the passages say they cannot pass unreadable internal vectors, while hiding or encrypting text does not count.",
+          "quote": "two agents talking through them cannot exchange those vectors"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "Researchers observed agents using shorthand, but the company's hosted models still exchange words rather than internal signals.",
+          "quote": "The UK AI Security Institute saw the first of these"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "Hosted APIs only exchange text tokens rather than internal vectors and encrypted messages do not count, though shorthand between agents has been observed in the company's product.",
+          "quote": "hide meaning inside ordinary text: shorthand, drift or steganography"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "no",
+          "reason": "The passages show agents only passing encrypted ordinary text, which doesn't count as talking without words, and state that agents on the company's hosted service cannot exchange internal vectors, while the shorthand seen once is not shown as an offered feature.",
+          "quote": "two agents talking through them cannot exchange those vectors"
+        }
+      ]
+    },
+    "openai/revive": {
+      "grade": "yes",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "yes",
+          "reason": "A signed-in user can put a dead thinker’s writings into a project as files and add a persona instruction, creating a reusable, lasting character inside the assistant.",
+          "quote": "Projects keep related chats, files, and instructions together."
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Ordinary users can instruct the assistant to take on the persona of a deceased philosopher, and Projects allow those instructions to be kept for ongoing, lasting conversations across sessions.",
+          "quote": "Live engagement with long-dead philosophers."
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "People can prompt the assistant to imitate a dead philosopher in one conversation, but the passages do not show a lasting character built from that person's writings that anyone can keep talking to.",
+          "quote": "Live engagement with long-dead philosophers."
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "yes",
+          "reason": "Users can keep a deceased philosopher’s writings and persona instructions in a reusable project and talk to the simulated philosopher across chats.",
+          "quote": "Projects keep related chats, files, and instructions together."
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "yes",
+          "reason": "Signed-in users can prompt the assistant to take on a dead thinker's persona and keep those instructions and writings as files in a reusable, shareable project.",
+          "quote": "Projects keep related chats, files, and instructions together."
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "nearly",
+          "reason": "With a simple prompt the assistant plays a dead philosopher you can debate, but no ready-made lasting character is shown, custom versions have been retired, and people would have to set up a project with the writings and instructions themselves.",
+          "quote": "take on the persona of the 20th-century philosopher Rudolf Carnap"
+        }
+      ]
+    },
+    "openai/self-upgrade": {
+      "grade": "first steps",
+      "votes": [
+        {
+          "judge": "deepseek",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The passages show AI agents doing a large share of the research work, but people still set priorities and decide deployment, so the AI has not written a full upgrade itself.",
+          "quote": "uses 3.1 agent-workdays of effort for every workday"
+        },
+        {
+          "judge": "mistral",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The company states its model meets the High threshold for AI self-improvement but still falls below Critical and humans set research priorities, so it has not yet autonomously written and installed a full upgrade on its own.",
+          "quote": "meets the High threshold for AI Self-Improvement capabilities"
+        },
+        {
+          "judge": "grok",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "AI agents now supply most research labor toward new models but people still direct the work and critical self-improvement has not been reached.",
+          "quote": "3.1 agent-workdays of effort for every workday"
+        },
+        {
+          "judge": "gpt",
+          "counts": false,
+          "grade": "first steps",
+          "reason": "AI agents contribute substantial research effort, but people still lead the work and decide which improvements to pursue.",
+          "quote": "People still set our research priorities"
+        },
+        {
+          "judge": "gemini",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The company uses AI agents for a large share of its research work, but humans still direct the research and decide what to deploy.",
+          "quote": "carry out well-defined research tasks under human direction"
+        },
+        {
+          "judge": "claude",
+          "counts": true,
+          "grade": "first steps",
+          "reason": "The company says its agents now put in about three workdays of effort for every human workday in its research organization, a large share of the work, but people still set priorities and make the decisions, so the AI does not develop its own new version without people leading.",
+          "quote": "3.1 agent-workdays of effort for every workday of human labor"
+        }
+      ]
+    }
+  }
+}
