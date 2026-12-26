@@ -119,10 +119,10 @@ for (const judge of judges) {
   if (rows.length === 0) continue;
   uploads.push({
     experiment_name: `${round} ${judge.id}`,
-    experiment_description:
-      `${judge.model} on the round of ${round}. Its votes on ${
-        judge.home ?? "no company"
-      } don't count.`,
+    experiment_description: `${judge.model} on the round of ${round}. ` +
+      (judge.home
+        ? `Its votes on ${judge.home}, its own company, don't count.`
+        : "All its votes count."),
     dataset_name: dataset,
     dataset_description:
       "What Samantha does in the film Her, and what Claude, Gemini and ChatGPT can do. A copy; the repository is the record.",
