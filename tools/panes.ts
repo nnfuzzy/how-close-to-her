@@ -4,7 +4,7 @@
 // count, the further it is down. A pane without a majority says so.
 //   deno task panes <date> <out.png>
 
-import { font, icon, render } from "./draw.ts";
+import { font, icon, render, SKY } from "./draw.ts";
 import { read } from "./cases.ts";
 import { PROVIDERS } from "./mask.ts";
 import { loadRound, NAMES } from "./result.ts";
@@ -44,8 +44,8 @@ const LOOK: Record<string, { name: string; fill: string; edge: string }> = {
   "nearly": { name: "Nearly", fill: "url(#nearly)", edge: "#fff0b0" },
   "first steps": { name: "First steps", fill: "url(#first)", edge: "#ffc794" },
   "no": { name: "Not yet", fill: "#8c2233", edge: "#d4505c" },
-  "disputed": { name: "Judges split", fill: "url(#split)", edge: "#d9ccff" },
-  "not found": { name: "Nothing found", fill: "none", edge: "#7a6a99" },
+  "disputed": { name: "Judges split", fill: "url(#split)", edge: "#d3e0ea" },
+  "not found": { name: "Nothing found", fill: "none", edge: "#7b8894" },
 };
 
 const W = 1080, H = 1350, COLUMNS = 5, FLOORS = 5;
@@ -63,7 +63,7 @@ const pane = (grade: string, open: number | null, w: number, h: number) => {
     (_, i) =>
       `<rect y="${
         i * 7
-      }" width="${w}" height="4.6" fill="#241038" opacity=".62"/>`,
+      }" width="${w}" height="4.6" fill="#14181d" opacity=".62"/>`,
   ).join("");
   return `<clipPath id="${id}"><rect width="${w}" height="${down}" rx="3"/></clipPath>
     <rect width="${w}" height="${h}" rx="4" fill="${fill}" stroke="${edge}" stroke-width="2"${
@@ -79,16 +79,16 @@ const windows = (await Promise.all(abilities.map(async (a, i) => {
   const when = result.forecasts?.forecasts[a.id]?.when;
   const date = grades.includes("yes") || !when ? "" : when;
   return `<g transform="translate(${x} ${y})">
-    <rect width="${frame.w}" height="${frame.h}" rx="6" fill="#2b1d4a" stroke="#4d3a78" stroke-width="1.5"/>
+    <rect width="${frame.w}" height="${frame.h}" rx="6" fill="#181d23" stroke="#46515c" stroke-width="1.5"/>
     <g transform="translate(10 9) scale(${
     36 / 24
-  })" fill="none" stroke="#fff1df" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${await icon(
+  })" fill="none" stroke="#f5f2ea" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${await icon(
     a.icon,
   )}</g>
     <text x="${
     frame.w - 11
-  }" y="35" text-anchor="end" font-size="22" font-weight="600" fill="#cdbde6">${date}</text>
-    <text x="10" y="71" font-size="23.5" font-weight="600" fill="#fff1df">${a.short}</text>
+  }" y="35" text-anchor="end" font-size="22" font-weight="600" fill="#bcc5cd">${date}</text>
+    <text x="10" y="71" font-size="23.5" font-weight="600" fill="#f5f2ea">${a.short}</text>
     ${
     PROVIDERS.map((p, j) =>
       `<g transform="translate(${10 + j * (w + gap)} ${top})">${
@@ -107,7 +107,7 @@ const key = PROVIDERS.map((p, i) => {
     <rect width="106" height="112" rx="5" fill="url(#yes)" stroke="#d9ffe0" stroke-width="2"/>
     <text x="53" y="62" text-anchor="middle" font-size="50" font-weight="800" fill="#0d3320">${green}</text>
     <text x="53" y="92" text-anchor="middle" font-size="21" font-weight="600" fill="#0d3320">of ${abilities.length}</text>
-    <text x="53" y="146" text-anchor="middle" font-size="26" font-weight="700" fill="#fff1df">${
+    <text x="53" y="146" text-anchor="middle" font-size="26" font-weight="700" fill="#f5f2ea">${
     NAMES[p]
   }</text></g>`;
 }).join("");
@@ -126,7 +126,7 @@ let legendX = house.x;
 const legend = Object.entries(LOOK).map(([grade, { name }]) => {
   const item = `<g transform="translate(${legendX} 1200)">${
     pane(grade, SAMPLE[grade] ?? null, 26, 34)
-  }<text x="35" y="25" font-size="22" font-weight="600" fill="#fff1df">${name}</text></g>`;
+  }<text x="35" y="25" font-size="22" font-weight="600" fill="#f5f2ea">${name}</text></g>`;
   legendX += 35 + WIDTH[grade] + 40;
   return item;
 }).join("");
@@ -144,31 +144,30 @@ html, body { margin: 0; } svg { display: block; font-family: Sign; }
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#1d1538"/><stop offset=".3" stop-color="#4a2a5e"/>
-    <stop offset=".62" stop-color="#b9566a"/><stop offset=".9" stop-color="#f0a071"/>
+    ${SKY}
   </linearGradient>
   <linearGradient id="yes" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9f5c4"/><stop offset="1" stop-color="#5fd488"/></linearGradient>
   <linearGradient id="nearly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffec9c"/><stop offset="1" stop-color="#f6cb41"/></linearGradient>
   <linearGradient id="first" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb877"/><stop offset="1" stop-color="#e67c32"/></linearGradient>
-  <linearGradient id="split" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbb8ff"/><stop offset="1" stop-color="#9c82e8"/></linearGradient>
-  <filter id="neon" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#ff9a6b" flood-opacity=".7"/></filter>
+  <linearGradient id="split" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3c6d6"/><stop offset="1" stop-color="#7f99ae"/></linearGradient>
+  <filter id="neon" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#f5f2ea" flood-opacity=".16"/></filter>
 </defs>
 <rect width="${W}" height="${H}" fill="url(#sky)"/>
-<text x="${house.x}" y="86" font-size="34" font-weight="500" fill="#f3dff0">Three panes in every window:</text>
+<text x="${house.x}" y="86" font-size="34" font-weight="500" fill="#e3e7ea">Three panes in every window:</text>
 <text x="${
   house.x - 5
-}" y="205" font-size="112" font-weight="800" letter-spacing="-2" fill="#fff1df" filter="url(#neon)" textLength="600" lengthAdjust="spacingAndGlyphs">Look closer.</text>
+}" y="205" font-size="112" font-weight="800" letter-spacing="-2" fill="#f5f2ea" filter="url(#neon)" textLength="600" lengthAdjust="spacingAndGlyphs">Look closer.</text>
 ${key}
 <rect x="${house.x - 12}" y="${house.y - 14}" width="${
   house.w + 24
-}" height="14" fill="#0f0a1c"/>
+}" height="14" fill="#46515c"/>
 <rect x="${house.x}" y="${house.y}" width="${house.w}" height="${
   H - house.y
-}" fill="#1a1230"/>
-<rect x="0" y="1180" width="${W}" height="${H - 1180}" fill="#0f0a1c"/>
+}" fill="#29313a"/>
+<rect x="0" y="1180" width="${W}" height="${H - 1180}" fill="#0c0f13"/>
 ${windows}
 ${legend}
-<g font-size="24" font-weight="500" fill="#cdbde6">
+<g font-size="24" font-weight="500" fill="#bcc5cd">
   <text x="${house.x}" y="1268">Colour: the grade most judges gave. Blind: the lower the votes, the further down.</text>
   <text x="${house.x}" y="1299">Graded by six AI models in ${month}, none on its own company.</text>
   <text x="${house.x}" y="1330">${

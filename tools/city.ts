@@ -54,7 +54,9 @@ const TOWERS: Record<string, Box> = {
   Biology: { x: 377, y: 408, w: 326 },
   Medicine: { x: 720, y: 376, w: 326 },
 };
-const INK = "#3a2410";
+import { SKY } from "./draw.ts";
+
+const INK = "#1b2026";
 
 const window_ = (r: Result, x: number, y: number) =>
   `<g transform="translate(${x} ${y})" filter="url(#glow)">
@@ -86,20 +88,20 @@ const window_ = (r: Result, x: number, y: number) =>
   </g>`;
 
 const sign = (text: string, x: number, y: number, size: number) =>
-  `<text x="${x}" y="${y}" font-size="${size}" font-weight="800" letter-spacing="-1" fill="#fff1df" filter="url(#neon)">${text}</text>`;
+  `<text x="${x}" y="${y}" font-size="${size}" font-weight="800" letter-spacing="-1" fill="#f5f2ea" filter="url(#neon)">${text}</text>`;
 
 const towers = fields.map((field) => {
   const t = TOWERS[field];
   const own = results.filter((r) => r.field === field);
   return `<path d="M${t.x + 30} ${t.y - 14}V${t.y}M${t.x + t.w - 30} ${
     t.y - 14
-  }V${t.y}" stroke="#0f0a1c" stroke-width="6"/>
+  }V${t.y}" stroke="#46515c" stroke-width="6"/>
     <rect x="${t.x}" y="${t.y}" width="${t.w}" height="${
     GROUND - t.y
-  }" fill="#1a1230"/>
+  }" fill="#29313a"/>
     <rect x="${t.x - 7}" y="${t.y - 6}" width="${
     t.w + 14
-  }" height="11" fill="#0f0a1c"/>
+  }" height="11" fill="#46515c"/>
     ${sign(field, t.x + 12, t.y - 24, 56)}
     ${
     own.map((r, i) => window_(r, t.x + 11, t.y + 19 + i * (pane.h + pane.gap)))
@@ -119,15 +121,15 @@ const home = { x: 58, y: 1012, w: 278, h: GROUND - 1012 };
 const cell = { x: (home.w - 14) / 5, y: (home.h - 12) / 6 };
 const house = `<path d="M${home.x + 24} ${home.y - 12}V${home.y}M${
   home.x + home.w - 24
-} ${home.y - 12}V${home.y}" stroke="#0f0a1c" stroke-width="5"/>
-  <rect x="${home.x}" y="${home.y}" width="${home.w}" height="${home.h}" fill="#2a1c46"/>
+} ${home.y - 12}V${home.y}" stroke="#46515c" stroke-width="5"/>
+  <rect x="${home.x}" y="${home.y}" width="${home.w}" height="${home.h}" fill="#181d23"/>
   <rect x="${home.x - 6}" y="${home.y - 5}" width="${
   home.w + 12
-}" height="9" fill="#0f0a1c"/>
+}" height="9" fill="#46515c"/>
   ${sign("Her", home.x + 10, home.y - 20, 56)}
   <text x="${home.x + 112}" y="${
   home.y - 20
-}" font-size="27" font-weight="600" fill="#ffd9b8">the film</text>
+}" font-size="27" font-weight="600" fill="#cfd6da">the film</text>
   ${
   abilities.map((a, i) => {
     const kind = a.scored ? input.lights[a.id] : "open";
@@ -137,7 +139,7 @@ const house = `<path d="M${home.x + 24} ${home.y - 12}V${home.y}M${
     return `<rect x="${x}" y="${y}" width="${cell.x - 8}" height="${
       cell.y - 8
     }" rx="2" fill="${SMALL[kind]}"${
-      kind === "open" ? ' stroke="#7a6a99" stroke-width="1.5"' : ""
+      kind === "open" ? ' stroke="#7b8894" stroke-width="1.5"' : ""
     }/>`;
   }).join("")
 }`;
@@ -156,20 +158,19 @@ html, body { margin: 0; } svg { display: block; font-family: Sign; }
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#1d1538"/><stop offset=".3" stop-color="#4a2a5e"/>
-    <stop offset=".62" stop-color="#b9566a"/><stop offset=".9" stop-color="#f0a071"/>
+    ${SKY}
   </linearGradient>
   <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c4"/><stop offset="1" stop-color="#ffcf86"/></linearGradient>
-  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="9" flood-color="#ffc26b" flood-opacity=".45"/></filter>
-  <filter id="neon" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="0" stdDeviation="11" flood-color="#ff9a6b" flood-opacity=".75"/></filter>
+  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="9" flood-color="#ffc26b" flood-opacity=".2"/></filter>
+  <filter id="neon" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="0" stdDeviation="11" flood-color="#f5f2ea" flood-opacity=".16"/></filter>
 </defs>
 <rect width="${W}" height="${H}" fill="url(#sky)"/>
-<text x="42" y="76" font-size="37" font-weight="500" fill="#f3dff0">What AI has done, and Samantha never did:</text>
-<text x="38" y="212" font-size="134" font-weight="800" letter-spacing="-3" fill="#fff1df" filter="url(#neon)" textLength="1000" lengthAdjust="spacingAndGlyphs">Not in the script.</text>
+<text x="42" y="76" font-size="37" font-weight="500" fill="#e3e7ea">What AI has done, and Samantha never did:</text>
+<text x="38" y="212" font-size="134" font-weight="800" letter-spacing="-3" fill="#f5f2ea" filter="url(#neon)" textLength="1000" lengthAdjust="spacingAndGlyphs">Not in the script.</text>
 ${towers}
 ${house}
-<rect x="0" y="${GROUND}" width="${W}" height="${H - GROUND}" fill="#0f0a1c"/>
-<g font-size="26" font-weight="500" fill="#cdbde6">
+<rect x="0" y="${GROUND}" width="${W}" height="${H - GROUND}" fill="#0c0f13"/>
+<g font-size="26" font-weight="500" fill="#bcc5cd">
   <text x="42" y="1286">In the screenplay, no AI does any of this. Work of many labs, not of one assistant.</text>
   <text x="42" y="1322">Each window has a source, opened on ${day}.</text>
 </g>

@@ -1,6 +1,6 @@
 // Writes the traffic-light table of the newest graded round into the README,
-// between the two markers. Every vote that counts is one dot, so a close grade
-// looks different from a clear one.
+// between the two markers. Where the judges did not agree, a small line says how
+// they voted.
 //   deno task table          rewrites the section
 //   deno task table --check  exits 1 if the section is out of date
 
@@ -36,26 +36,27 @@ const abilities = await scored();
 
 type Vote = { grade: string; counts: boolean };
 const cell = (id: string) => {
-  const dots = (cells[id].votes as Vote[]).filter((v) => v.counts)
-    .map((v) => v.grade)
-    .sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b))
-    .map((g) => DOT[g]).join("");
+  const votes = (cells[id].votes as Vote[]).filter((v) => v.counts);
+  const tally = ORDER.map((g) => [votes.filter((v) => v.grade === g).length, g])
+    .filter(([n]) => n);
   const grade = result.cells[id];
   const head = grade === "disputed"
-    ? "🟣 split"
+    ? "🔵 split"
     : `${DOT[grade]} ${grade}${
       cells[id].grade === "disputed" ? ", decided by a person" : ""
     }`;
-  return `${head}<br><sub>${dots}</sub>`;
+  return tally.length === 1
+    ? head
+    : `${head}<br><sub>${tally.map(([n, g]) => `${n} ${g}`).join(", ")}</sub>`;
 };
 const green = (p: string) =>
   abilities.filter((a) => result.cells[`${p}/${a.id}`] === "yes").length;
 
 const section = `${START}
 
-Round of ${round}. The first line of a cell is the grade. The small dots below it are the five votes that count, so you can see how close it was.
+Round of ${round}. The light is the grade of five judges. A small line below it shows how they voted. No small line means that all five agreed.
 
-🟢 yes, 🟡 nearly, 🟠 first steps, 🔴 no, ⚪ not found, 🟣 the judges are split
+🟢 yes, 🟡 nearly, 🟠 first steps, 🔴 no, ⚪ not found, 🔵 the judges are split
 
 | What Samantha does | ${PROVIDERS.map((p) => NAMES[p]).join(" | ")} |
 |---|---|---|---|

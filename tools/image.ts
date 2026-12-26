@@ -6,7 +6,7 @@
 // lights.json comes from `deno task lights`, or by hand for a draft: { "who": "…", "when": "…", "draft": true or "a note", "lights": { "talk": "nearly", … },
 //                "dates": { "talk": "Q2 ’27", … } }
 
-import { font, icon, render } from "./draw.ts";
+import { font, icon, render, SKY } from "./draw.ts";
 
 type Light = "yes" | "nearly" | "first steps" | "no" | "open";
 const KINDS: Light[] = ["yes", "nearly", "first steps", "no", "open"];
@@ -56,7 +56,7 @@ const LOOK: Record<Light, { fill: string; edge: string; ink: string }> = {
   nearly: { fill: "url(#nearly)", edge: "#fff0b0", ink: "#40300a" },
   "first steps": { fill: "url(#first)", edge: "#ffc794", ink: "#3f1c06" },
   no: { fill: "#7a1d2b", edge: "#d4505c", ink: "#ffc9c4" },
-  open: { fill: "none", edge: "#7a6a99", ink: "#c3b5de" },
+  open: { fill: "none", edge: "#7b8894", ink: "#b4bec7" },
 };
 
 const pane_ = (kind: Light, w: number, h: number) => {
@@ -114,14 +114,14 @@ let legendX = house.x;
 const legend = KINDS.map((kind) => {
   const label = `${NAMES[kind]} ${count(kind)}`;
   const item = `<g transform="translate(${legendX} 1235)">${pane_(kind, 38, 28)}
-    <text x="48" y="23" font-size="26" font-weight="600" fill="#fff1df">${label}</text></g>`;
+    <text x="48" y="23" font-size="26" font-weight="600" fill="#f5f2ea">${label}</text></g>`;
   legendX += 48 + label.length * 12.6 + 28;
   return item;
 }).join("");
 
 const struts = Array.from({ length: 12 }, (_, i) => house.x + 40 + i * 82).map((
   x,
-) => `<path d="M${x} 391V${house.y}" stroke="#0f0a1c" stroke-width="6"/>`).join(
+) => `<path d="M${x} 391V${house.y}" stroke="#46515c" stroke-width="6"/>`).join(
   "",
 );
 
@@ -132,19 +132,18 @@ html, body { margin: 0; } svg { display: block; font-family: Sign; }
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#1d1538"/><stop offset=".3" stop-color="#4a2a5e"/>
-    <stop offset=".62" stop-color="#b9566a"/><stop offset=".9" stop-color="#f0a071"/>
+    ${SKY}
   </linearGradient>
   <linearGradient id="yes" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9f5c4"/><stop offset="1" stop-color="#5fd488"/></linearGradient>
   <linearGradient id="nearly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffec9c"/><stop offset="1" stop-color="#f6cb41"/></linearGradient>
   <linearGradient id="first" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb877"/><stop offset="1" stop-color="#e67c32"/></linearGradient>
-  <filter id="glow" x="-30%" y="-40%" width="160%" height="180%"><feDropShadow dx="0" dy="0" stdDeviation="11" flood-color="#7df0a4" flood-opacity=".55"/></filter>
-  <filter id="neon" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#ff9a6b" flood-opacity=".7"/></filter>
+  <filter id="glow" x="-30%" y="-40%" width="160%" height="180%"><feDropShadow dx="0" dy="0" stdDeviation="11" flood-color="#7df0a4" flood-opacity=".25"/></filter>
+  <filter id="neon" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#f5f2ea" flood-opacity=".16"/></filter>
 </defs>
 <rect width="${W}" height="${H}" fill="url(#sky)"/>
-<text x="${house.x}" y="86" font-size="37" font-weight="500" fill="#f3dff0">Around 2015 a friend told me: you have to watch <tspan font-weight="700">Her</tspan>.</text>
+<text x="${house.x}" y="86" font-size="37" font-weight="500" fill="#e3e7ea">Around 2015 a friend told me: you have to watch <tspan font-weight="700">Her</tspan>.</text>
 ${struts}
-<g filter="url(#neon)" fill="#fff1df" font-weight="800" letter-spacing="-3">
+<g filter="url(#neon)" fill="#f5f2ea" font-weight="800" letter-spacing="-3">
   <text x="${
   house.x - 6
 }" y="244" font-size="158" textLength="652" lengthAdjust="spacingAndGlyphs">And now</text>
@@ -154,14 +153,14 @@ ${struts}
 </g>
 <rect x="${house.x - 12}" y="${house.y - 8}" width="${
   house.w + 24
-}" height="14" fill="#0f0a1c"/>
+}" height="14" fill="#46515c"/>
 <rect x="${house.x}" y="${house.y}" width="${house.w}" height="${
   H - house.y
-}" fill="#1a1230"/>
-<rect x="0" y="1214" width="${W}" height="${H - 1214}" fill="#0f0a1c"/>
+}" fill="#29313a"/>
+<rect x="0" y="1214" width="${W}" height="${H - 1214}" fill="#0c0f13"/>
 ${windows}
 ${legend}
-<g font-size="24" font-weight="500" fill="#cdbde6">
+<g font-size="24" font-weight="500" fill="#bcc5cd">
   <text x="${house.x}" y="1301">${caption[0]}</text>
   <text x="${house.x}" y="1331">${caption[1]}</text>
 </g>

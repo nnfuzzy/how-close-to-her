@@ -8,37 +8,37 @@ In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes mus
 
 <!-- table:start, written by `deno task table` -->
 
-Round of 2026-12-26. The first line of a cell is the grade. The small dots below it are the five votes that count, so you can see how close it was.
+Round of 2026-12-26. The light is the grade of five judges. A small line below it shows how they voted. No small line means that all five agreed.
 
-🟢 yes, 🟡 nearly, 🟠 first steps, 🔴 no, ⚪ not found, 🟣 the judges are split
+🟢 yes, 🟡 nearly, 🟠 first steps, 🔴 no, ⚪ not found, 🔵 the judges are split
 
 | What Samantha does | Claude | Gemini | ChatGPT |
 |---|---|---|---|
-| Talks like a person | 🟡 nearly<br><sub>🟡🟡🟡🟠🟠</sub> | 🟡 nearly<br><sub>🟡🟡🟡🟠🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Hears that something is wrong | ⚪ not found<br><sub>🔴⚪⚪⚪⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟠 first steps<br><sub>🟢🟠🟠🟠⚪</sub> |
-| Tidies thousands of emails | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Proofreads his letters | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Speaks first | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Sees what he sees | 🟠 first steps<br><sub>🟡🟠🟠🟠🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Goes everywhere with him | 🟠 first steps<br><sub>🟡🟠🟠🟠🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟣 split<br><sub>🟢🟢🟡🟠🟠</sub> |
-| Writes to someone for him | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Books a table | 🟡 nearly<br><sub>🟢🟡🟡🟡🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟡</sub> | 🟡 nearly<br><sub>🟢🟢🟡🟡🟡</sub> |
-| Gets a present | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟡 nearly<br><sub>🟡🟡🟡🔴🔴</sub> |
-| Remembers their life together | 🟡 nearly<br><sub>🟢🟢🟡🟡🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟡</sub> |
-| Reads a book in an instant | 🟡 nearly<br><sub>🟢🟡🟡🟡🟡</sub> | 🟡 nearly<br><sub>🟡🟡🟡🟡🟡</sub> | 🟡 nearly<br><sub>🟡🟡🟡⚪⚪</sub> |
-| Draws a picture | 🟡 nearly<br><sub>🟡🟡🟡🟡🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Composes music | 🟡 nearly<br><sub>🟡🟡🟡🟡🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Sings | 🟡 nearly<br><sub>🟡🟡🟡🟡⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🔴 no<br><sub>🔴🔴🔴🔴🔴</sub> |
-| Makes a book of his letters | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> |
-| Acts in his name without asking | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Grows with every experience | 🟣 split<br><sub>🟡🟡🟠🟠🔴</sub> | 🟣 split<br><sub>🟢🟡🟡🟠🟠</sub> | 🟡 nearly<br><sub>🟡🟡🟡🟠🔴</sub> |
-| Borrows a body | 🟠 first steps<br><sub>🟠🟠🟠🟠🔴</sub> | 🟠 first steps<br><sub>🟠🟠🟠🟠🟠</sub> | 🟠 first steps<br><sub>🟠🟠🟠🟠🔴</sub> |
-| Talks to thousands at once | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Is one self in all those talks | 🟠 first steps<br><sub>🟡🟠🟠🟠🟠</sub> | 🔴 no<br><sub>🔴🔴🔴🔴🔴</sub> | 🟣 split<br><sub>🟡🟠🟠🔴🔴</sub> |
-| Works with other AIs | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
-| Talks to other AIs without words | 🔴 no<br><sub>🟠🔴🔴🔴⚪</sub> | ⚪ not found<br><sub>🟠🟠⚪⚪⚪</sub> | 🟣 split<br><sub>🟢🟠🟠🔴🔴</sub> |
-| Brings a dead thinker back | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟡 nearly<br><sub>🟡🟡🟡🟠🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟡🟠</sub> |
-| Writes her own upgrade | 🟠 first steps<br><sub>🟡🟡🟠🟠🟠</sub> | 🔴 no<br><sub>🟠🟠🔴🔴🔴</sub> | 🟠 first steps<br><sub>🟠🟠🟠🟠🟠</sub> |
+| Talks like a person | 🟡 nearly<br><sub>3 nearly, 2 first steps</sub> | 🟡 nearly<br><sub>3 nearly, 2 first steps</sub> | 🟢 yes |
+| Hears that something is wrong | ⚪ not found<br><sub>1 no, 4 not found</sub> | 🟢 yes | 🟠 first steps<br><sub>1 yes, 3 first steps, 1 not found</sub> |
+| Tidies thousands of emails | 🟢 yes | 🟢 yes | 🟢 yes |
+| Proofreads his letters | 🟢 yes | 🟢 yes | 🟢 yes |
+| Speaks first | 🟢 yes | 🟢 yes | 🟢 yes |
+| Sees what he sees | 🟠 first steps<br><sub>1 nearly, 4 first steps</sub> | 🟢 yes | 🟢 yes |
+| Goes everywhere with him | 🟠 first steps<br><sub>1 nearly, 4 first steps</sub> | 🟢 yes | 🔵 split<br><sub>2 yes, 1 nearly, 2 first steps</sub> |
+| Writes to someone for him | 🟢 yes | 🟢 yes | 🟢 yes |
+| Books a table | 🟡 nearly<br><sub>1 yes, 4 nearly</sub> | 🟢 yes<br><sub>4 yes, 1 nearly</sub> | 🟡 nearly<br><sub>2 yes, 3 nearly</sub> |
+| Gets a present | 🟢 yes | 🟢 yes | 🟡 nearly<br><sub>3 nearly, 2 no</sub> |
+| Remembers their life together | 🟡 nearly<br><sub>2 yes, 3 nearly</sub> | 🟢 yes<br><sub>4 yes, 1 nearly</sub> | 🟢 yes<br><sub>4 yes, 1 nearly</sub> |
+| Reads a book in an instant | 🟡 nearly<br><sub>1 yes, 4 nearly</sub> | 🟡 nearly | 🟡 nearly<br><sub>3 nearly, 2 not found</sub> |
+| Draws a picture | 🟡 nearly | 🟢 yes | 🟢 yes |
+| Composes music | 🟡 nearly | 🟢 yes | 🟢 yes |
+| Sings | 🟡 nearly<br><sub>4 nearly, 1 not found</sub> | 🟢 yes | 🔴 no |
+| Makes a book of his letters | 🟢 yes<br><sub>4 yes, 1 not found</sub> | 🟢 yes<br><sub>4 yes, 1 not found</sub> | 🟢 yes<br><sub>4 yes, 1 not found</sub> |
+| Acts in his name without asking | 🟢 yes | 🟢 yes<br><sub>4 yes, 1 first steps</sub> | 🟢 yes |
+| Grows with every experience | 🔵 split<br><sub>2 nearly, 2 first steps, 1 no</sub> | 🔵 split<br><sub>1 yes, 2 nearly, 2 first steps</sub> | 🟡 nearly<br><sub>3 nearly, 1 first steps, 1 no</sub> |
+| Borrows a body | 🟠 first steps<br><sub>4 first steps, 1 no</sub> | 🟠 first steps | 🟠 first steps<br><sub>4 first steps, 1 no</sub> |
+| Talks to thousands at once | 🟢 yes<br><sub>4 yes, 1 not found</sub> | 🟢 yes<br><sub>4 yes, 1 not found</sub> | 🟢 yes |
+| Is one self in all those talks | 🟠 first steps<br><sub>1 nearly, 4 first steps</sub> | 🔴 no | 🔵 split<br><sub>1 nearly, 2 first steps, 2 no</sub> |
+| Works with other AIs | 🟢 yes | 🟢 yes | 🟢 yes |
+| Talks to other AIs without words | 🔴 no<br><sub>1 first steps, 3 no, 1 not found</sub> | ⚪ not found<br><sub>2 first steps, 3 not found</sub> | 🔵 split<br><sub>1 yes, 2 first steps, 2 no</sub> |
+| Brings a dead thinker back | 🟢 yes | 🟡 nearly<br><sub>3 nearly, 2 first steps</sub> | 🟢 yes<br><sub>3 yes, 1 nearly, 1 first steps</sub> |
+| Writes her own upgrade | 🟠 first steps<br><sub>2 nearly, 3 first steps</sub> | 🔴 no<br><sub>2 first steps, 3 no</sub> | 🟠 first steps |
 | **Green, of 25** | **10** | **17** | **14** |
 
 <!-- table:end -->

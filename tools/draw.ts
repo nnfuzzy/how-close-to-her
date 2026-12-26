@@ -1,5 +1,9 @@
 // What every picture needs: the icons, the font, and Chrome to turn the page into a PNG.
 
+/** The sky behind all pictures: plain anthracite, so that only the windows have colour. */
+export const SKY = `<stop offset="0" stop-color="#12161b"/>
+    <stop offset="1" stop-color="#1f262d"/>`;
+
 /** The inside of a Lucide icon, so that the picture sets size and colour itself. */
 export async function icon(name: string): Promise<string> {
   const svg = await Deno.readTextFile(`assets/icons/${name}.svg`);
