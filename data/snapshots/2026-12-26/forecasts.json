@@ -5,7 +5,7 @@
   "forecasts": {
     "fast-reading": {
       "when": "2027",
-      "why": "A whole book already fits into one request, and the fastest setting we found needs a little over two seconds for its first answer. One second is a small step from there."
+      "why": "A whole book already fits into one request. The quickest first answer we found took a little over two seconds, in a test without a whole book, and longer inputs take longer. So the step is bigger than one second."
     },
     "grow": {
       "when": "2029",
