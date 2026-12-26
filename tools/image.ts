@@ -3,7 +3,7 @@
 // "Leaves". A window is lit when an assistant can do it today; the further the
 // blind is down, the more is missing. The date says when it is expected.
 //   deno task image <lights.json> <out.png>
-// lights.json: { "who": "…", "when": "…", "draft": true, "lights": { "talk": "nearly", … },
+// lights.json comes from `deno task lights`, or by hand for a draft: { "who": "…", "when": "…", "draft": true, "lights": { "talk": "nearly", … },
 //                "dates": { "talk": "Q2 ’27", … } }
 
 type Light = "yes" | "nearly" | "first steps" | "no" | "open";
@@ -33,6 +33,12 @@ const date = (a: Ability): string => {
   if (!input.dates[a.id]) throw new Error(`${a.id}: no date`);
   return input.dates[a.id];
 };
+
+// From a graded round the caption comes ready-made (deno task lights).
+const caption: string[] = input.caption ?? [
+  `30 things Samantha does in the film, and what ${input.who} can do. ${input.when}.`,
+  `The dates are ${input.who}’s own guesses.`,
+];
 
 const icons = new Map<string, string>();
 for (const a of abilities) {
@@ -170,8 +176,8 @@ ${struts}
 ${windows}
 ${legend}
 <g font-size="24" font-weight="500" fill="#cdbde6">
-  <text x="${house.x}" y="1301">30 things Samantha does in the film, and what ${input.who} can do. ${input.when}.</text>
-  <text x="${house.x}" y="1331">The dates are ${input.who}’s own guesses.</text>
+  <text x="${house.x}" y="1301">${caption[0]}</text>
+  <text x="${house.x}" y="1331">${caption[1]}</text>
 </g>
 ${
   input.draft

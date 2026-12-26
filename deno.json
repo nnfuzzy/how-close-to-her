@@ -6,6 +6,9 @@
     "image": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/image.ts",
     "city": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/city.ts",
     "sources": "deno run --allow-read=data,README.md --allow-write=README.md tools/sources.ts",
+    "masked": "deno run --allow-read=data,cache --allow-write=cache tools/masked.ts",
+    "lights": "deno run --allow-read=data --allow-write=data tools/lights.ts",
+    "compare": "deno run --allow-read=data tools/compare.ts",
     "langsmith": "deno run --allow-read=data,cache --allow-write=cache --allow-env=LANGSMITH_API_KEY,LANGSMITH_ENDPOINT --allow-net=aws.api.smith.langchain.com,api.smith.langchain.com,eu.api.smith.langchain.com tools/langsmith.ts"
   },
   "fmt": {

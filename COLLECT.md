@@ -20,6 +20,10 @@ For each of the 25 abilities with `"scored": true` in `data/abilities.json`, fin
 4. Keep at most three findings per ability, the ones that decide the test. Prefer the newest.
 5. Nothing published after the closing date counts.
 
+## From the second round on
+
+Start from the file of your company in the last round. Open every source again: does the phrase still stand there, and does the claim still hold? Then search for what has changed since the last closing date, at least one search per ability and two where nothing had been found. Write a complete new file. Never copy a finding whose page you haven't opened again.
+
 ## What counts as read
 
 - Only cite a page you opened and whose text you saw. A search result or a summary is a hint, never a source.

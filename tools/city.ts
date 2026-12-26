@@ -21,7 +21,11 @@ if (!lightsPath || !outPath) {
   console.error("usage: deno task city <lights.json> <out.png>");
   Deno.exit(2);
 }
-const { fields, results }: { fields: string[]; results: Result[] } = JSON.parse(
+const { read, fields, results }: {
+  read: string;
+  fields: string[];
+  results: Result[];
+} = JSON.parse(
   await Deno.readTextFile("data/not-in-the-script.json"),
 );
 const { abilities }: { abilities: { id: string; scored: boolean }[] } = JSON
@@ -37,6 +41,11 @@ const icon = async (name: string) => {
 };
 const icons = new Map<string, string>();
 for (const r of results) icons.set(r.icon, await icon(r.icon));
+
+const day = new Intl.DateTimeFormat("en-GB", {
+  dateStyle: "long",
+  timeZone: "UTC",
+}).format(new Date(read));
 
 const W = 1080, H = 1350, GROUND = 1240;
 const pane = { w: 304, h: 256, gap: 14 };
@@ -162,7 +171,7 @@ ${house}
 <rect x="0" y="${GROUND}" width="${W}" height="${H - GROUND}" fill="#0f0a1c"/>
 <g font-size="26" font-weight="500" fill="#cdbde6">
   <text x="42" y="1286">In the screenplay, no AI does any of this. Work of many labs, not of one assistant.</text>
-  <text x="42" y="1322">Each window has a source, opened on 26 December 2026.</text>
+  <text x="42" y="1322">Each window has a source, opened on ${day}.</text>
 </g>
 ${
   input.draft

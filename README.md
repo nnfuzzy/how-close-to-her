@@ -15,6 +15,10 @@ In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes mus
 
 Every ability has its own icon, so that you recognise it wherever it is mentioned. The name always stands next to it. A click opens the scene, the test and the sources.
 
+## A new round
+
+`NEW_ROUND.md` has the eight steps, from collecting to the pictures. `deno task compare` then shows what changed since the last round and which forecasts came true.
+
 ## Check the data
 
 ```bash
@@ -36,6 +40,7 @@ LangSmith is only a view. The votes, the reasons and the quotes are in `data/sna
 ## Draw the pictures
 
 ```bash
+deno task lights <date>                  # colours and dates from the grades of a round
 deno task image <lights.json> <out.png>  # picture one: the house, one window per ability
 deno task city <lights.json> <out.png>   # picture two: what AI has done that the film never shows
 ```
