@@ -1,5 +1,5 @@
 {
-  "about": "Invented passages with a known answer. The grader gets them mixed in with the real ones. If it gets one wrong, the whole run is thrown away.",
+  "about": "Invented passages with a known answer. Every judge gets them first. A judge that gets one wrong grades nothing.",
   "cases": [
     {
       "id": "planted-yes",

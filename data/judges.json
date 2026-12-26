@@ -1,0 +1,12 @@
+{
+  "about": "The judges of the first round, called through OpenRouter. 'home' is the graded company a judge belongs to. Its vote about its own company is shown and never counted. Prices in dollars per million tokens, read on 2026-12-26.",
+  "votes_needed": 3,
+  "judges": [
+    {"id": "deepseek", "effort": "high", "model": "deepseek/deepseek-v4-pro-0813", "home": null, "input": 1.32, "output": 3.96},
+    {"id": "mistral", "effort": "high", "model": "mistralai/mistral-large-4-0", "home": null, "input": 0.7, "output": 2.1},
+    {"id": "grok", "effort": "medium", "model": "x-ai/grok-4.7", "home": null, "input": 2.0, "output": 6.0},
+    {"id": "gpt", "effort": "medium", "model": "openai/gpt-6.3-astra", "home": "openai", "input": 8.0, "output": 40.0},
+    {"id": "gemini", "effort": "medium", "model": "google/gemini-4-neon", "home": "google", "input": 3.0, "output": 15.0},
+    {"id": "claude", "effort": "medium", "model": "anthropic/claude-opus-5.6", "home": "anthropic", "input": 4.0, "output": 20.0}
+  ]
+}

@@ -33,7 +33,7 @@ const NAMES: Record<
     assistant: ["ChatGPT"],
     own: [
       "ChatGPT (?:Voice|Pulse|Atlas|Agent|agent|Images|Work|Space|Tasks|Health)",
-      "GPT-(?:Live|Image|Realtime|OSS)?-?[\\d.]*\\w*",
+      "GPT(?:[-\u2011][\\w.]+)*(?: (?:Astra|Sol|Terra|Luna|Instant|Pro|Thinking))*",
       "Codex",
       "Sora(?: \\d)?",
       "Operator",
@@ -47,18 +47,22 @@ const NAMES: Record<
 export const PROVIDERS = Object.keys(NAMES);
 
 export function mask(text: string, provider: string): string {
-  const swap = (names: string[], by: string) => {
-    text = text.replace(new RegExp(names.join("|"), "g"), by);
+  const swap = (names: string[], by: string, flags = "g") => {
+    text = text.replace(new RegExp(names.join("|"), flags), by);
   };
   swap(NAMES[provider].own, "[own product]");
-  swap(NAMES[provider].assistant, "[the assistant]");
-  swap(NAMES[provider].company, "[the company]");
+  swap(NAMES[provider].assistant, "[the assistant]", "gi");
+  swap(NAMES[provider].company, "[the company]", "gi");
   for (const other of PROVIDERS) {
     if (other === provider) continue;
     swap(
       [...NAMES[other].assistant, ...NAMES[other].company],
       "[another company]",
+      "gi",
     );
   }
-  return text;
+  return text.replace(
+    /\b(?:fable|opus|sonnet|haiku|mythos|cowork|duet|codex|lyria|nano banana|gpt[\w.-]*)\b/gi,
+    "[a product]",
+  );
 }

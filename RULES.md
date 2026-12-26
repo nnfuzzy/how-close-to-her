@@ -1,4 +1,4 @@
-# Rules, version 2
+# Rules, version 3
 
 Written on 26 December 2026, before any evidence was collected for this repository. A change to these rules gets a new version number, a date and a reason at the end of this file. Old grades keep the version they were made under.
 
@@ -25,6 +25,9 @@ Each ability has its own test for "yes" and "partly" in `data/abilities.json`. I
 - A waitlist, an invitation, a stage demo or a paper doesn't count.
 - Something only developers can use through an API is "partly" at most.
 - Something that works only through another company's product connected to the assistant is "partly" at most.
+- Connecting your own mailbox, calendar or shop account is normal use, not another company's product.
+- An option that people can switch on counts, even if it is off by default. A feature that is switched off for now doesn't count.
+- A published number of users in the millions is enough to show thousands of conversations at the same time. Hiding or encrypting text is not talking without words.
 - One large market is enough for "yes". Whether it works in the EU is recorded separately, because the answer is often different there.
 
 ## What counts as evidence
@@ -46,12 +49,11 @@ Five things Samantha does have no test that anyone could check: her humour and c
 ## Who grades
 
 1. One pass collects the evidence and gives no grades.
-2. The main grader is a model from a company that isn't being graded. It sees the test and the original passage from the source. Company and product names are masked.
-3. Claude writes down its own grades before it sees the grader's answers.
-4. The grader also gets a few planted cases with a known answer. If it gets one wrong, the whole run is thrown away.
-5. Where the two disagree, a person decides from the sources, and the reason is written down.
-
-A model's grade for its own company is shown but never decides anything.
+2. Six models grade, all with the same words: three from companies that aren't graded (DeepSeek, Mistral, xAI) and one each from OpenAI, Google and Anthropic. `data/judges.json` names them. They see the test and the original passages. Company and product names are masked.
+3. A model's vote on its own company is shown and never counted. So five votes count for each company.
+4. A grade needs three equal votes. Without three, a person decides from the sources, and the reason is written down.
+5. Every judge first gets six planted cases with a known answer. A judge that gets one wrong is out and grades nothing. At least two of the three neutral judges have to pass, or the run doesn't count.
+6. Every vote needs a quote that really stands in the passages. A vote without one is asked again, and after three tries it is missing. A run with missing votes doesn't count.
 
 ## Over time
 
@@ -60,7 +62,7 @@ A model's grade for its own company is shown but never decides anything.
 
 ## What you should know
 
-- Claude, one of the three assistants graded here, built this repository and wrote these rules. That is why it doesn't decide the grades.
+- Claude, one of the three assistants graded here, built this repository and wrote these rules. That is why no Claude vote counts for Claude. It is one of five votes on the other two.
 - An earlier private draft had already looked at what Claude can do. So the tests were written with some knowledge of Claude's side, and with less knowledge of the other two.
 - The scenes come from the screenplay. The finished film can differ in details.
 - This is a fan project. It has no connection to the makers of the film or to Anthropic, Google or OpenAI.
@@ -68,3 +70,4 @@ A model's grade for its own company is shown but never decides anything.
 ## Changes
 
 - **Version 2, 26 December 2026, before any grade was given.** The first evidence file arrived while this change was being written; nobody had read it. "Partly" is now split into "nearly" and "first steps". The tests for "yes" and "partly" are unchanged. Reason: a first draft of the picture, with provisional lights for Claude only, had thirteen yellow windows that meant very different things. The split applies to all three companies, and the grader makes it, not Claude.
+- **Version 3, 26 December 2026, before any grade was given.** Six judges and a majority replace the single grader, because one model can be wrong in its own way. A failed planted case now removes that judge, not the whole run. Claude no longer writes separate grades; it is one of the six judges. The three new lines under "What counts as available" answer questions the evidence collectors raised about unclear tests. Claude wrote them after reading the collectors' reports on Claude and ChatGPT, so with some knowledge of what they would mean. They apply to all three companies. The tests are unchanged.
