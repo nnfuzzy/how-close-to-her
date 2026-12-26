@@ -52,10 +52,6 @@ Round of 2026-12-26. The light is the grade of five judges. A small line below i
 3. `COLLECT.md` is the same brief for all three companies. `data/snapshots/<date>/` holds the evidence of one round, one file per company, each claim with its source.
 4. Six models vote on every ability, and no model's vote counts for its own company (`data/judges.json`). `data/planted.json` holds the control cases each of them has to get right first. Where there is no majority, a person decides.
 
-## The page (planned)
-
-Every ability has its own icon, so that you recognise it wherever it is mentioned. The name always stands next to it. A click opens the scene, the test and the sources.
-
 ## A new round
 
 `NEW_ROUND.md` has the eight steps, from collecting to the pictures. `deno task compare` then shows what changed since the last round and which forecasts came true.
