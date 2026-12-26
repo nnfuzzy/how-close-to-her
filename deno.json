@@ -4,6 +4,7 @@
     "page": "deno run --allow-net --allow-write=cache tools/page.ts",
     "grade": "deno run --allow-read=data,cache --allow-write=data,cache --allow-env=OPENROUTER_API_KEY --allow-net=openrouter.ai tools/grade.ts",
     "image": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/image.ts",
+    "city": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/city.ts",
     "langsmith": "deno run --allow-read=data,cache --allow-write=cache --allow-env=LANGSMITH_API_KEY,LANGSMITH_ENDPOINT --allow-net=aws.api.smith.langchain.com,api.smith.langchain.com,eu.api.smith.langchain.com tools/langsmith.ts"
   },
   "fmt": {

@@ -1,0 +1,140 @@
+{
+  "read": "2026-12-26",
+  "note": "Things AI has done that no AI does in the screenplay of Her. These are results of AI in general, not of the three assistants compared in this project, and they are not graded. Every entry has a source that was opened on the reading date; `find` is text that stands in it.",
+  "fields": ["Maths", "Biology", "Medicine"],
+  "results": [
+    {
+      "id": "riemann",
+      "field": "Maths",
+      "icon": "sigma",
+      "date": "Nov ’26",
+      "title": "Riemann hypothesis",
+      "lines": ["open for 167 years,", "now there is a proof"],
+      "status": "checked by machine",
+      "maker": "Levent Alpöge (Anthropic) with Claude",
+      "claim": "A proof of the Riemann hypothesis was published on 20 November 2026 as Lean code. The Lean and Mathlib communities certified the statement and the proof. The Clay Mathematics Institute says that a rigorous human understanding is still to come.",
+      "source": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "find": "We hereby certify that both the statement and the proof",
+      "also": [
+        "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+        "https://www.science.org/content/article/breakthrough-2026"
+      ]
+    },
+    {
+      "id": "unit-distance",
+      "field": "Maths",
+      "icon": "waypoints",
+      "date": "May ’26",
+      "title": "Points in the plane",
+      "lines": ["a belief held since", "1946, proved wrong"],
+      "status": "checked by experts",
+      "maker": "OpenAI",
+      "claim": "An internal OpenAI model disproved the conjecture on the planar unit distance problem, posed by Paul Erdős in 1946. A group of outside mathematicians checked the proof and wrote a companion paper.",
+      "source": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "find": "The proof has been checked by a group of external mathematicians",
+      "also": []
+    },
+    {
+      "id": "genomes",
+      "field": "Biology",
+      "icon": "flask-conical",
+      "date": "Aug ’26",
+      "title": "AI-written genomes",
+      "lines": ["16 of 285 made viruses", "that attack bacteria"],
+      "status": "works in the lab",
+      "maker": "Arc Institute and Stanford University (Evo)",
+      "claim": "Of 285 virus genomes written by a genome language model and tested in the lab, 16 gave working viruses that infect E. coli. Published in Science on 6 August 2026.",
+      "source": "https://arcinstitute.org/news/hie-king-first-synthetic-phage",
+      "find": "This protocol enabled rapid testing of 285 designs",
+      "also": ["https://doi.org/10.1126/science.aec2657"]
+    },
+    {
+      "id": "dna-atlas",
+      "field": "Biology",
+      "icon": "dna",
+      "date": "Sep ’26",
+      "title": "Our whole DNA",
+      "lines": ["what each of 9 billion", "one-letter edits does"],
+      "status": "predicted, not tested",
+      "maker": "Google DeepMind (AlphaGenome)",
+      "claim": "AlphaGenome Atlas holds predictions for the effects of all 9 billion possible single-letter changes in the human genome. They are predictions of a model, not measurements.",
+      "source": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+      "find": "every single-letter change possible",
+      "also": ["https://www.nature.com/articles/d41586-026-02835-4"]
+    },
+    {
+      "id": "proteins",
+      "field": "Biology",
+      "icon": "puzzle",
+      "date": "Oct ’24",
+      "title": "Protein shapes",
+      "lines": ["200 million predicted,", "a Nobel Prize for it"],
+      "status": "2 million users",
+      "maker": "Google DeepMind (AlphaFold2)",
+      "claim": "AlphaFold2 has predicted the structure of virtually all of the 200 million known proteins and has been used by more than two million people. Its makers shared the 2024 Nobel Prize in Chemistry.",
+      "source": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+      "find": "virtually all the 200 million proteins",
+      "also": []
+    },
+    {
+      "id": "screening",
+      "field": "Medicine",
+      "icon": "scan-search",
+      "date": "Jan ’26",
+      "title": "Breast screening",
+      "lines": ["finds 81% of cancers,", "74% without AI"],
+      "status": "trial of 100,000 women",
+      "maker": "Lund University (MASAI trial)",
+      "claim": "In a randomised trial with over 100,000 women in Sweden, 81% of the cancers were found at screening with AI support and 74% without. False positives were similar. The fall in cancers between two screenings (1.55 against 1.76 per 1,000 women) is not used here: the trial was built to show that AI is not worse on that count.",
+      "source": "https://www.eurekalert.org/news-releases/1114399",
+      "find": "81% of cancer cases (338/420) were detected at screening",
+      "also": ["https://www.lunduniversity.lu.se/article/ai-support-breast-cancer-screening-fewer-missed-cancer-cases"]
+    },
+    {
+      "id": "antibiotics",
+      "field": "Medicine",
+      "icon": "shield-plus",
+      "date": "Aug ’25",
+      "title": "New antibiotics",
+      "lines": ["two drugs against", "resistant bacteria"],
+      "status": "so far only in mice",
+      "maker": "MIT",
+      "claim": "Two compounds designed with generative AI worked in mice, one against drug-resistant gonorrhoea and one against an MRSA skin infection. Neither has been tested in people.",
+      "source": "https://news.mit.edu/2025/using-generative-ai-researchers-design-compounds-kill-drug-resistant-bacteria-0814",
+      "find": "was able to clear a methicillin-resistant S. aureus (MRSA) skin infection in a mouse model",
+      "also": []
+    },
+    {
+      "id": "drug",
+      "field": "Medicine",
+      "icon": "pill",
+      "date": "Sep ’26",
+      "title": "A drug found by AI",
+      "lines": ["for a lung disease,", "first patient treated"],
+      "status": "in phase 3 of testing",
+      "maker": "Insilico Medicine (rentosertib)",
+      "claim": "The first patient received rentosertib in a phase 3 trial for idiopathic pulmonary fibrosis in September 2026. The company says that both the target and the molecule were found with generative AI. The drug is not approved.",
+      "source": "https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3",
+      "find": "it has dosed the first patient with Rentosertib",
+      "also": ["https://www.nature.com/articles/s41591-025-03743-2"]
+    }
+  ],
+  "left_out": [
+    {
+      "what": "Navier-Stokes equations (OpenAI, September 2026; Buckmaster and Alpöge, November 2026)",
+      "why": "Proofs exist, but experts call the first one a loophole and there is a dispute about who was first. That does not fit in one window."
+    },
+    {
+      "what": "Birch and Swinnerton-Dyer conjecture (19 December 2026)",
+      "why": "One week old on the reading date."
+    },
+    {
+      "what": "Weather forecasts by AI (ECMWF, in operation since 25 February 2025)",
+      "why": "The weather does come up in the screenplay."
+    },
+    {
+      "what": "The Herculaneum scrolls (Vesuvius Challenge, June 2026)",
+      "why": "Not one of the three fields shown."
+    }
+  ]
+}
