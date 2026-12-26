@@ -67,6 +67,18 @@ The other 66 grades were not checked. The first round stays as it was published.
 
 You can run it yourself. You need Deno, Chrome (set `CHROME` to its path if you are not on a Mac) and a key for OpenRouter (`OPENROUTER_API_KEY`); the six judges cost 7.80 dollars in the first round. The passages the judges read are not in the repository, because they belong to the sites they come from. So a new round collects its own.
 
+## Search with three models
+
+In the first round only Claude searched. These tools let GPT, Gemini and Claude search in the same way, and they were used for the test above. They are not part of `NEW_ROUND.md` yet.
+
+```bash
+deno task collect 2026-12-26 --abilities mood,grow --out cache/search                  # what it would do, asks nobody
+deno task collect 2026-12-26 --abilities mood,grow --out cache/search --pay --max 5    # needs OPENROUTER_API_KEY and TAVILY_API_KEY
+deno task codex 2026-12-26 --abilities mood,grow --out cache/codex                     # the same brief for Codex; needs `codex login` and TAVILY_API_KEY
+```
+
+Every model in `data/searchers.json` searches for every company, with four queries and five pages for each ability. The program, not the model, checks that a cited phrase stands on the page. One search cost about 16 cents in the test. `--max` limits what the models cost; the search service comes on top, about 4 of those 16 cents. With `LANGSMITH_API_KEY` set, every step also shows up in LangSmith.
+
 ## Check the data
 
 ```bash

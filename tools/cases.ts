@@ -33,7 +33,7 @@ export type Ability = {
 export const read = async (path: string) =>
   JSON.parse(await Deno.readTextFile(path));
 
-const label = (kind: string, published: string | null) =>
+export const label = (kind: string, published: string | null) =>
   `${kind === "official" ? "the company's own page" : "press"}, ${
     published ? `published ${published}` : "no date given"
   }`;

@@ -1,0 +1,20 @@
+{
+  "about": "The models that look for evidence, called through OpenRouter. Every one of them looks at every company.",
+  "searchers": [
+    {
+      "id": "gpt",
+      "model": "openai/gpt-6.3-astra",
+      "effort": "medium"
+    },
+    {
+      "id": "gemini",
+      "model": "google/gemini-4-neon",
+      "effort": "medium"
+    },
+    {
+      "id": "claude",
+      "model": "anthropic/claude-opus-5.6",
+      "effort": "medium"
+    }
+  ]
+}
