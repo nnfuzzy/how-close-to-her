@@ -1,0 +1,25 @@
+# How close to *Her*?
+
+In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes music, falls in love and finally leaves. This project checks, one ability at a time, what Claude, Gemini and ChatGPT can do of that today, and repeats the check every few months.
+
+**Status: private draft.** The rules and the list of abilities are fixed. The evidence is being collected. There are no grades yet.
+
+## How it works
+
+1. `data/abilities.json` lists 30 things Samantha does in the screenplay. 25 of them have a test for "yes" and "partly".
+2. `RULES.md` says what counts as available, what counts as evidence and who grades.
+3. `data/snapshots/<date>/` holds the evidence of one round, one file per company, each claim with its source.
+4. A model from a company that isn't graded gives the grades. A person settles the disagreements.
+
+## The page (planned)
+
+Every ability has its own icon, so that you recognise it wherever it is mentioned. The name always stands next to it. A click opens the scene, the test and the sources.
+
+## Check the data
+
+```bash
+deno task check          # are all files complete and well-formed?
+deno task check --links  # also opens every source and looks for the passage it is cited for
+```
+
+This is a fan project. It has no connection to the makers of the film or to Anthropic, Google or OpenAI.

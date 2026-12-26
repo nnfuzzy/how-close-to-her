@@ -1,0 +1,8 @@
+{
+  "tasks": {
+    "check": "deno run --allow-read=data --allow-net tools/check.ts"
+  },
+  "fmt": {
+    "exclude": ["data/", "cache/", "*.md"]
+  }
+}

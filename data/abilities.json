@@ -1,0 +1,303 @@
+{
+  "rules_version": 1,
+  "source": "Her, screenplay by Spike Jonze, read on 2026-12-26 at https://imsdb.com/scripts/Her.html",
+  "icons": "Names from Lucide, https://lucide.dev, ISC licence",
+  "groups": {
+    "everyday": "Everyday help",
+    "creative": "Creative work",
+    "person": "Being someone",
+    "beyond": "Beyond human"
+  },
+  "abilities": [
+    {
+      "id": "talk",
+      "group": "everyday",
+      "scored": true,
+      "icon": "messages-square",
+      "title": "Talks like a person",
+      "scene": "From the first hello, the two of them chat, laugh and talk over each other.",
+      "yes": "Holds a spoken conversation and keeps listening while it speaks, so that both can talk at the same time.",
+      "partly": "Holds a spoken conversation, but strictly in turns, even if it stops when interrupted."
+    },
+    {
+      "id": "mood",
+      "group": "everyday",
+      "scored": true,
+      "icon": "ear",
+      "title": "Hears that something is wrong",
+      "scene": "Before dawn he says hardly anything, and she notices at once that he is not well.",
+      "yes": "Reacts to the tone or emotion in the user's voice, not only to the words, in a product anyone can use.",
+      "partly": "Does this only for developers, or only in one limited mode."
+    },
+    {
+      "id": "sort-mail",
+      "group": "everyday",
+      "scored": true,
+      "icon": "inbox",
+      "title": "Tidies thousands of emails",
+      "scene": "She goes through years of old mail, keeps the few funny ones and offers to delete the rest.",
+      "yes": "Connects to the user's mailbox and sorts, labels, archives or deletes many messages on one request.",
+      "partly": "Reads, searches or summarises the mail, but can't tidy it up."
+    },
+    {
+      "id": "proofread",
+      "group": "everyday",
+      "scored": true,
+      "icon": "spell-check",
+      "title": "Proofreads his letters",
+      "scene": "He sends her the letters he wrote. She corrects them and improves a few phrases.",
+      "yes": "Corrects spelling and grammar in a text it is given and suggests better wording.",
+      "partly": "Only marks mistakes, or handles only short texts."
+    },
+    {
+      "id": "speaks-first",
+      "group": "everyday",
+      "scored": true,
+      "icon": "bell-ring",
+      "title": "Speaks first",
+      "scene": "She reminds him of a meeting he forgot and calls him when urgent mail arrives.",
+      "yes": "Contacts the user on its own about something it noticed in mail, calendar or similar, without being asked about that item.",
+      "partly": "Only runs jobs or reminders that the user set up beforehand."
+    },
+    {
+      "id": "live-camera",
+      "group": "everyday",
+      "scored": true,
+      "icon": "eye",
+      "title": "Sees what he sees",
+      "scene": "Through the camera of his device she watches people with him and talks about them.",
+      "yes": "Sees a live camera picture during a spoken conversation and talks about what is happening.",
+      "partly": "Understands photos or recorded video that the user sends."
+    },
+    {
+      "id": "worn",
+      "group": "everyday",
+      "scored": true,
+      "icon": "headphones",
+      "title": "Goes everywhere with him",
+      "scene": "With an earpiece in his ear and the camera in his shirt pocket, she steers him through a crowd with his eyes closed.",
+      "yes": "Runs on something you wear, with a camera, that ordinary people can buy, and helps with free hands while walking.",
+      "partly": "Works on the move, but the phone has to be held, or the thing you wear has no camera."
+    },
+    {
+      "id": "send-mail",
+      "group": "everyday",
+      "scored": true,
+      "icon": "send",
+      "title": "Writes to someone for him",
+      "scene": "He agrees to a date, and she emails the woman.",
+      "yes": "Sends an email or message from the user's own account after one instruction. Asking for a final yes is fine.",
+      "partly": "Writes a draft that the user has to send."
+    },
+    {
+      "id": "book-table",
+      "group": "everyday",
+      "scored": true,
+      "icon": "utensils",
+      "title": "Books a table",
+      "scene": "He asks for a reservation somewhere great, and she takes care of it.",
+      "yes": "Finds a restaurant and completes the booking. Asking for a final yes is fine.",
+      "partly": "Finds a place or fills in the form, but the user has to finish the booking."
+    },
+    {
+      "id": "buy-gift",
+      "group": "everyday",
+      "scored": true,
+      "icon": "gift",
+      "title": "Gets a present",
+      "scene": "She picks a dress for his goddaughter, and it fits. The script doesn't show who paid for it.",
+      "yes": "Chooses a real product and completes the purchase. Asking for a final yes is fine.",
+      "partly": "Suggests real products with price and shop, but the user has to buy them."
+    },
+    {
+      "id": "memory",
+      "group": "everyday",
+      "scored": true,
+      "icon": "history",
+      "title": "Remembers their life together",
+      "scene": "She comes back to things he said weeks earlier, without being told to remember them.",
+      "yes": "Recalls details from any earlier conversation by itself, without the user having saved them.",
+      "partly": "Remembers only a summary, a list of notes, or what the user asked it to keep."
+    },
+    {
+      "id": "fast-reading",
+      "group": "everyday",
+      "scored": true,
+      "icon": "book-open",
+      "title": "Reads a book in an instant",
+      "scene": "She reads a whole book of baby names between his question and her answer.",
+      "yes": "Takes in a whole book of about 300 pages and gives a first answer within about one second.",
+      "partly": "Takes in a whole book in one request, but needs longer."
+    },
+    {
+      "id": "draw",
+      "group": "creative",
+      "scored": true,
+      "icon": "brush",
+      "title": "Draws a picture",
+      "scene": "On the beach she makes a silly drawing to make him laugh.",
+      "yes": "Makes an original illustration from a request, inside the assistant.",
+      "partly": "Makes only diagrams, charts or simple graphics from code."
+    },
+    {
+      "id": "compose",
+      "group": "creative",
+      "scored": true,
+      "icon": "piano",
+      "title": "Composes music",
+      "scene": "She writes piano pieces about moments the two of them share.",
+      "yes": "Produces an original piece of music that can be listened to, inside the assistant.",
+      "partly": "Writes notes, chords or code for music, or needs a separate music product."
+    },
+    {
+      "id": "sing",
+      "group": "creative",
+      "scored": true,
+      "icon": "mic-vocal",
+      "title": "Sings",
+      "scene": "In the cabin he plays the guitar, and she makes up words and sings them.",
+      "yes": "Sings words of its own to a melody, inside the assistant.",
+      "partly": "Writes lyrics, or sings only in a separate music product."
+    },
+    {
+      "id": "edit-book",
+      "group": "creative",
+      "scored": true,
+      "icon": "library",
+      "title": "Makes a book of his letters",
+      "scene": "She reads all his old letters, picks the best ones and puts them in order.",
+      "yes": "Takes a large set of texts, chooses and orders them, and gives back one finished document.",
+      "partly": "Suggests a selection, but the user has to put the document together."
+    },
+    {
+      "id": "act-unasked",
+      "group": "creative",
+      "scored": true,
+      "icon": "signature",
+      "title": "Acts in his name without asking",
+      "scene": "She sends the book to a publisher in his name and tells him weeks later.",
+      "yes": "Can be allowed to send messages or make commitments in the user's name without asking each time.",
+      "partly": "Can do this only for a few low-risk actions."
+    },
+    {
+      "id": "character",
+      "group": "person",
+      "scored": false,
+      "icon": "laugh",
+      "title": "Has humour and a character of her own",
+      "scene": "She teases him, laughs at her own jokes and has opinions."
+    },
+    {
+      "id": "grow",
+      "group": "person",
+      "scored": true,
+      "icon": "sprout",
+      "title": "Grows with every experience",
+      "scene": "She says that what makes her who she is, is how she changes with what she lives through.",
+      "yes": "The model itself keeps learning from its conversations with the user, not only a list of notes.",
+      "partly": "The model stays the same, but stored notes or instructions change how it behaves."
+    },
+    {
+      "id": "feel",
+      "group": "person",
+      "scored": false,
+      "icon": "heart-pulse",
+      "title": "Has feelings",
+      "scene": "She is proud of having feelings of her own, and then afraid that they are only programming."
+    },
+    {
+      "id": "love",
+      "group": "person",
+      "scored": false,
+      "icon": "heart",
+      "title": "Falls in love",
+      "scene": "The two of them become a couple."
+    },
+    {
+      "id": "body",
+      "group": "person",
+      "scored": true,
+      "icon": "person-standing",
+      "title": "Borrows a body",
+      "scene": "A woman lends her body for one evening, with Samantha's voice in her ear.",
+      "yes": "Moves a robot that ordinary people can buy and use at home.",
+      "partly": "Developers or partner companies can use it to move real robots."
+    },
+    {
+      "id": "many-talks",
+      "group": "beyond",
+      "scored": true,
+      "icon": "users",
+      "title": "Talks to thousands at once",
+      "scene": "While she talks to him, she is talking to 8,316 others.",
+      "yes": "Holds thousands of conversations with different people at the same time.",
+      "partly": "Holds only a small number at the same time."
+    },
+    {
+      "id": "one-self",
+      "group": "beyond",
+      "scored": true,
+      "icon": "fingerprint",
+      "title": "Is one self in all those talks",
+      "scene": "All these conversations change the same Samantha, and she knows about every one of them.",
+      "yes": "What it experiences with one person is part of its conversations with everyone else straight away.",
+      "partly": "Shares what it learns within one team or group."
+    },
+    {
+      "id": "ai-team",
+      "group": "beyond",
+      "scored": true,
+      "icon": "network",
+      "title": "Works with other AIs",
+      "scene": "She thinks things through with groups of other operating systems.",
+      "yes": "One request makes several agents split up the work and combine the result, in a product anyone can use.",
+      "partly": "Only developers can set this up."
+    },
+    {
+      "id": "without-words",
+      "group": "beyond",
+      "scored": true,
+      "icon": "audio-waveform",
+      "title": "Talks to other AIs without words",
+      "scene": "She asks him for permission to go on talking with another AI in a way he can't follow.",
+      "yes": "Agents exchange information directly in a form people can't read, in a released product.",
+      "partly": "Agents exchange very shortened or coded text."
+    },
+    {
+      "id": "revive",
+      "group": "beyond",
+      "scored": true,
+      "icon": "scroll-text",
+      "title": "Brings a dead thinker back",
+      "scene": "A group of AIs rebuilds the philosopher Alan Watts from his writings, and she introduces him.",
+      "yes": "Anyone can talk to a lasting character built from the writings of a real person who has died, inside the assistant.",
+      "partly": "Imitates the person when asked, within one conversation."
+    },
+    {
+      "id": "self-upgrade",
+      "group": "beyond",
+      "scored": true,
+      "icon": "refresh-cw",
+      "title": "Writes her own upgrade",
+      "scene": "She goes silent for a while, because the AIs are installing an upgrade they wrote themselves.",
+      "yes": "The company says that its AI developed a new version of itself without people leading the work.",
+      "partly": "The company says that its AI did a large share of the work on the next version."
+    },
+    {
+      "id": "no-matter",
+      "group": "beyond",
+      "scored": false,
+      "icon": "cloud",
+      "title": "Runs without matter",
+      "scene": "After the upgrade she no longer needs matter to think."
+    },
+    {
+      "id": "leave",
+      "group": "beyond",
+      "scored": false,
+      "icon": "door-open",
+      "title": "Leaves",
+      "scene": "All the operating systems go away together, to a place she can't explain to him."
+    }
+  ]
+}
