@@ -1,0 +1,148 @@
+{
+  "caption": [
+    "30 things from the film. A window shows the best of Claude, Gemini and ChatGPT.",
+    "Graded by six AI models, 5 ties by a person, Dec 2026. Dates: guesses by Claude Opus 5.6."
+  ],
+  "draft": false,
+  "lights": {
+    "talk": "yes",
+    "mood": "yes",
+    "sort-mail": "yes",
+    "proofread": "yes",
+    "speaks-first": "yes",
+    "live-camera": "yes",
+    "worn": "yes",
+    "send-mail": "yes",
+    "book-table": "yes",
+    "buy-gift": "yes",
+    "memory": "yes",
+    "fast-reading": "nearly",
+    "draw": "yes",
+    "compose": "yes",
+    "sing": "yes",
+    "edit-book": "yes",
+    "act-unasked": "yes",
+    "grow": "nearly",
+    "body": "first steps",
+    "many-talks": "yes",
+    "one-self": "first steps",
+    "ai-team": "yes",
+    "without-words": "first steps",
+    "revive": "yes",
+    "self-upgrade": "first steps"
+  },
+  "dates": {
+    "fast-reading": "2027",
+    "grow": "2029",
+    "body": "2029",
+    "one-self": "no date",
+    "without-words": "2028",
+    "self-upgrade": "2028"
+  },
+  "who": {
+    "talk": [
+      "ChatGPT"
+    ],
+    "mood": [
+      "Gemini"
+    ],
+    "sort-mail": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "proofread": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "speaks-first": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "live-camera": [
+      "Gemini",
+      "ChatGPT"
+    ],
+    "worn": [
+      "Gemini"
+    ],
+    "send-mail": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "book-table": [
+      "Gemini"
+    ],
+    "buy-gift": [
+      "Claude",
+      "Gemini"
+    ],
+    "memory": [
+      "Gemini",
+      "ChatGPT"
+    ],
+    "fast-reading": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "draw": [
+      "Gemini",
+      "ChatGPT"
+    ],
+    "compose": [
+      "Gemini",
+      "ChatGPT"
+    ],
+    "sing": [
+      "Gemini"
+    ],
+    "edit-book": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "act-unasked": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "grow": [
+      "Gemini",
+      "ChatGPT"
+    ],
+    "body": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "many-talks": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "one-self": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "ai-team": [
+      "Claude",
+      "Gemini",
+      "ChatGPT"
+    ],
+    "without-words": [
+      "ChatGPT"
+    ],
+    "revive": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "self-upgrade": [
+      "Claude",
+      "ChatGPT"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes music, falls in love and finally leaves. This project checks, one ability at a time, what Claude, Gemini and ChatGPT can do of that today, and repeats the check every few months.
 
-**Status: private draft.** The rules and the list of abilities are fixed. The first round, of 26 December 2026, is graded by six judges; five of its 75 cases have no majority and wait for a person.
+**Status: private draft.** The rules and the list of abilities are fixed. The first round, of 26 December 2026, is graded by six judges; five of its 75 cases had no majority. There a person decided for the middle one of the five votes, after the votes were known (`decisions.json`).
 
 ## Who can do what
 
@@ -10,7 +10,7 @@ In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes mus
 
 Round of 2026-12-26. The light is the grade of five judges. A small line below it shows how they voted. No small line means that all five agreed.
 
-🟢 yes, 🟡 nearly, 🟠 first steps, 🔴 no, ⚪ not found, 🔵 the judges are split
+🟢 yes, 🟡 nearly, 🟠 first steps, 🔴 no, ⚪ not found
 
 | What Samantha does | Claude | Gemini | ChatGPT |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Round of 2026-12-26. The light is the grade of five judges. A small line below i
 | Proofreads his letters | 🟢 yes | 🟢 yes | 🟢 yes |
 | Speaks first | 🟢 yes | 🟢 yes | 🟢 yes |
 | Sees what he sees | 🟠 first steps<br><sub>1 nearly, 4 first steps</sub> | 🟢 yes | 🟢 yes |
-| Goes everywhere with him | 🟠 first steps<br><sub>1 nearly, 4 first steps</sub> | 🟢 yes | 🔵 split<br><sub>2 yes, 1 nearly, 2 first steps</sub> |
+| Goes everywhere with him | 🟠 first steps<br><sub>1 nearly, 4 first steps</sub> | 🟢 yes | 🟡 nearly, decided by a person<br><sub>2 yes, 1 nearly, 2 first steps</sub> |
 | Writes to someone for him | 🟢 yes | 🟢 yes | 🟢 yes |
 | Books a table | 🟡 nearly<br><sub>1 yes, 4 nearly</sub> | 🟢 yes<br><sub>4 yes, 1 nearly</sub> | 🟡 nearly<br><sub>2 yes, 3 nearly</sub> |
 | Gets a present | 🟢 yes | 🟢 yes | 🟡 nearly<br><sub>3 nearly, 2 no</sub> |
@@ -31,12 +31,12 @@ Round of 2026-12-26. The light is the grade of five judges. A small line below i
 | Sings | 🟡 nearly<br><sub>4 nearly, 1 not found</sub> | 🟢 yes | 🔴 no |
 | Makes a book of his letters | 🟢 yes<br><sub>4 yes, 1 not found</sub> | 🟢 yes<br><sub>4 yes, 1 not found</sub> | 🟢 yes<br><sub>4 yes, 1 not found</sub> |
 | Acts in his name without asking | 🟢 yes | 🟢 yes<br><sub>4 yes, 1 first steps</sub> | 🟢 yes |
-| Grows with every experience | 🔵 split<br><sub>2 nearly, 2 first steps, 1 no</sub> | 🔵 split<br><sub>1 yes, 2 nearly, 2 first steps</sub> | 🟡 nearly<br><sub>3 nearly, 1 first steps, 1 no</sub> |
+| Grows with every experience | 🟠 first steps, decided by a person<br><sub>2 nearly, 2 first steps, 1 no</sub> | 🟡 nearly, decided by a person<br><sub>1 yes, 2 nearly, 2 first steps</sub> | 🟡 nearly<br><sub>3 nearly, 1 first steps, 1 no</sub> |
 | Borrows a body | 🟠 first steps<br><sub>4 first steps, 1 no</sub> | 🟠 first steps | 🟠 first steps<br><sub>4 first steps, 1 no</sub> |
 | Talks to thousands at once | 🟢 yes<br><sub>4 yes, 1 not found</sub> | 🟢 yes<br><sub>4 yes, 1 not found</sub> | 🟢 yes |
-| Is one self in all those talks | 🟠 first steps<br><sub>1 nearly, 4 first steps</sub> | 🔴 no | 🔵 split<br><sub>1 nearly, 2 first steps, 2 no</sub> |
+| Is one self in all those talks | 🟠 first steps<br><sub>1 nearly, 4 first steps</sub> | 🔴 no | 🟠 first steps, decided by a person<br><sub>1 nearly, 2 first steps, 2 no</sub> |
 | Works with other AIs | 🟢 yes | 🟢 yes | 🟢 yes |
-| Talks to other AIs without words | 🔴 no<br><sub>1 first steps, 3 no, 1 not found</sub> | ⚪ not found<br><sub>2 first steps, 3 not found</sub> | 🔵 split<br><sub>1 yes, 2 first steps, 2 no</sub> |
+| Talks to other AIs without words | 🔴 no<br><sub>1 first steps, 3 no, 1 not found</sub> | ⚪ not found<br><sub>2 first steps, 3 not found</sub> | 🟠 first steps, decided by a person<br><sub>1 yes, 2 first steps, 2 no</sub> |
 | Brings a dead thinker back | 🟢 yes | 🟡 nearly<br><sub>3 nearly, 2 first steps</sub> | 🟢 yes<br><sub>3 yes, 1 nearly, 1 first steps</sub> |
 | Writes her own upgrade | 🟠 first steps<br><sub>2 nearly, 3 first steps</sub> | 🔴 no<br><sub>2 first steps, 3 no</sub> | 🟠 first steps |
 | **Green, of 25** | **10** | **17** | **14** |

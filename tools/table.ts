@@ -56,7 +56,9 @@ const section = `${START}
 
 Round of ${round}. The light is the grade of five judges. A small line below it shows how they voted. No small line means that all five agreed.
 
-🟢 yes, 🟡 nearly, 🟠 first steps, 🔴 no, ⚪ not found, 🔵 the judges are split
+🟢 yes, 🟡 nearly, 🟠 first steps, 🔴 no, ⚪ not found${
+  result.open.length ? ", 🔵 the judges are split" : ""
+}
 
 | What Samantha does | ${PROVIDERS.map((p) => NAMES[p]).join(" | ")} |
 |---|---|---|---|

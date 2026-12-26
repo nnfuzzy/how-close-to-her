@@ -1,0 +1,27 @@
+{
+  "anthropic/grow": {
+    "grade": "first steps",
+    "by": "the person behind this project",
+    "why": "The middle one of the five votes (nearly, nearly, first steps, first steps, no). The same rule for all five ties of this round, chosen after the votes were known."
+  },
+  "google/grow": {
+    "grade": "nearly",
+    "by": "the person behind this project",
+    "why": "The middle one of the five votes (yes, nearly, nearly, first steps, first steps). The same rule for all five ties of this round, chosen after the votes were known."
+  },
+  "openai/worn": {
+    "grade": "nearly",
+    "by": "the person behind this project",
+    "why": "The middle one of the five votes (yes, yes, nearly, first steps, first steps). The same rule for all five ties of this round, chosen after the votes were known."
+  },
+  "openai/one-self": {
+    "grade": "first steps",
+    "by": "the person behind this project",
+    "why": "The middle one of the five votes (nearly, first steps, first steps, no, no). The same rule for all five ties of this round, chosen after the votes were known."
+  },
+  "openai/without-words": {
+    "grade": "first steps",
+    "by": "the person behind this project",
+    "why": "The middle one of the five votes (yes, first steps, first steps, no, no). The same rule for all five ties of this round, chosen after the votes were known."
+  }
+}

@@ -123,14 +123,20 @@ const WIDTH: Record<string, number> = {
   "not found": 136,
 };
 let legendX = house.x;
-const legend = Object.entries(LOOK).map(([grade, { name }]) => {
-  const item = `<g transform="translate(${legendX} 1200)">${
-    pane(grade, SAMPLE[grade] ?? null, 26, 34)
-  }<text x="35" y="25" font-size="22" font-weight="600" fill="#f5f2ea">${name}</text></g>`;
-  legendX += 35 + WIDTH[grade] + 40;
-  return item;
-}).join("");
+const shown = new Set(Object.values(result.cells));
+const legend = Object.entries(LOOK).filter(([grade]) => shown.has(grade)).map(
+  ([grade, { name }]) => {
+    const item = `<g transform="translate(${legendX} 1200)">${
+      pane(grade, SAMPLE[grade] ?? null, 26, 34)
+    }<text x="35" y="25" font-size="22" font-weight="600" fill="#f5f2ea">${name}</text></g>`;
+    legendX += 35 + WIDTH[grade] + 40;
+    return item;
+  },
+).join("");
 
+const ties = result.decided
+  ? `, ${result.decided} ${result.decided === 1 ? "tie" : "ties"} by a person`
+  : "";
 const month = new Intl.DateTimeFormat("en-GB", {
   month: "long",
   year: "numeric",
@@ -169,7 +175,7 @@ ${windows}
 ${legend}
 <g font-size="24" font-weight="500" fill="#bcc5cd">
   <text x="${house.x}" y="1268">Colour: the grade most judges gave. Blind: the lower the votes, the further down.</text>
-  <text x="${house.x}" y="1299">Graded by six AI models in ${month}, none on its own company.</text>
+  <text x="${house.x}" y="1299">Graded by six AI models, none on its own company${ties}, ${month}.</text>
   <text x="${house.x}" y="1330">${
   result.forecasts
     ? `A year: when ${result.forecasts.by} expects the first green pane.`
