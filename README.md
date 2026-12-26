@@ -28,10 +28,17 @@ deno task check --links  # also opens every source and looks for the phrase it i
 deno task grade 2026-12-26                  # what it would cost, asks nobody
 deno task grade 2026-12-26 --pay --max 15   # 15 dollars for all starts together; needs OPENROUTER_API_KEY
 deno task langsmith 2026-12-26 --send       # copies the votes to LangSmith, one experiment per judge; needs LANGSMITH_API_KEY
-deno task image <lights.json> <out.png>        # picture one: the house, one window per ability
-deno task city <lights.json> <out.png>         # picture two: what AI has done that the film never shows (data/not-in-the-script.json)
 ```
 
 LangSmith is only a view. The votes, the reasons and the quotes are in `data/snapshots/<date>/grades.json`.
+
+## Draw the pictures
+
+```bash
+deno task image <lights.json> <out.png>  # picture one: the house, one window per ability
+deno task city <lights.json> <out.png>   # picture two: what AI has done that the film never shows
+```
+
+The windows of picture two come from `data/not-in-the-script.json`, each with its source and the phrase it is cited for. They are results of AI in general and are not graded.
 
 This is a fan project. It has no connection to the makers of the film or to Anthropic, Google or OpenAI.
