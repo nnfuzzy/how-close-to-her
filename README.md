@@ -2,6 +2,8 @@
 
 In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes music, falls in love and finally leaves. This project checks, one ability at a time, what Claude, Gemini and ChatGPT can do of that today, and repeats the check every few months.
 
+**Made by talking, in one evening.** Nobody had planned this project. It came out of a voice call with Claude Code on 26 December 2026, and the first round was collected, graded and drawn the same evening. The person behind it talked and made the decisions, and typed almost nothing. Claude Opus 5.6 searched for the sources and wrote the rules, the code and the texts. So one of the three assistants compared here also did the work. That is why six models from six companies vote, none of them counts for its own company, and every finding has a link you can check.
+
 **Status: private draft.** The rules and the list of abilities are fixed. The first round, of 26 December 2026, is graded by six judges; five of its 75 cases had no majority. There a person decided for the middle one of the five votes, after the votes were known (`decisions.json`).
 
 ## Who can do what
