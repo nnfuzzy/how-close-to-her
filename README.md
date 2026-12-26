@@ -62,7 +62,7 @@ Three rows of DeepSeek from the round of 26 December 2026:
 | Talks to other AIs without words (ChatGPT) | disputed | yes | 1 | – | – |
 
 - **Row one** tests the judge. The passage is made up and the right answer is known. DeepSeek found it.
-- **Row two** is a real case. DeepSeek said "yes", the majority said "nearly", so it stands alone here.
+- **Row two** is a real case. DeepSeek said "yes", but three of the five votes that count said "nearly". So the grade is "nearly", and DeepSeek gets a 0 for this row.
 - **Row three** is a real case without a majority: one "yes", two "first steps" and two "no". The 1 in `how_far` is only DeepSeek's opinion. It is not the result, and there is nothing to compare it with.
 
 Two things the numbers don't say:
