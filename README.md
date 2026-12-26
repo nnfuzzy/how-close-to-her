@@ -125,6 +125,8 @@ deno task panes <date> <out.png>         # the closer look: three panes per wind
 deno task city <lights.json> <out.png>   # picture two: what AI has done that the film never shows
 ```
 
+The finished pictures of a round are in `pictures/<date>/`.
+
 The windows of picture two come from `data/not-in-the-script.json`, each with its source and the phrase it is cited for. They are results of AI in general and are not graded.
 
 ## Sources

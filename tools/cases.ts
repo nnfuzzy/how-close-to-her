@@ -38,6 +38,20 @@ const label = (kind: string, published: string | null) =>
     published ? `published ${published}` : "no date given"
   }`;
 
+// The passages stay on the machine that collected them: they belong to the sites
+// they come from. A fresh copy of the repository has none.
+async function passage(path: string): Promise<string> {
+  try {
+    return await Deno.readTextFile(path);
+  } catch (e) {
+    if (!(e instanceof Deno.errors.NotFound)) throw e;
+    console.error(
+      `${path} is missing. The passages of a round are not in the repository. To grade, collect a round of your own: NEW_ROUND.md.`,
+    );
+    Deno.exit(1);
+  }
+}
+
 export async function loadCases(
   round: string,
 ): Promise<{ cases: Case[]; silent: string[] }> {
@@ -69,9 +83,7 @@ export async function loadCases(
       }
       const passages = await Promise.all(
         findings.map((_: unknown, i: number) =>
-          Deno.readTextFile(
-            `cache/${round}/${provider}/${ability}-${i + 1}.txt`,
-          )
+          passage(`cache/${round}/${provider}/${ability}-${i + 1}.txt`)
         ),
       );
       cases.push({

@@ -59,10 +59,10 @@ Go through `data/not-in-the-script.json`: does every status still hold (a drug m
 
 ```bash
 deno task lights <date>
-mkdir -p cache/final-<date>   # only finished pictures end in -final
-deno task image data/snapshots/<date>/lights.json cache/final-<date>/1-and-now-here-we-are-final.png
-deno task city data/snapshots/<date>/lights.json cache/final-<date>/3-not-in-the-script-final.png
-deno task panes <date> cache/final-<date>/2-look-closer-final.png
+mkdir -p pictures/<date>   # only finished pictures end in -final
+deno task image data/snapshots/<date>/lights.json pictures/<date>/1-and-now-here-we-are-final.png
+deno task city data/snapshots/<date>/lights.json pictures/<date>/3-not-in-the-script-final.png
+deno task panes <date> pictures/<date>/2-look-closer-final.png
 deno task table      # the traffic lights in the README
 deno task sources    # the list in the README
 deno task compare    # what changed since the last round, and which forecasts came true
