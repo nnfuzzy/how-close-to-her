@@ -37,6 +37,41 @@ deno task langsmith 2026-12-26 --send       # copies the votes to LangSmith, one
 
 LangSmith is only a view. The votes, the reasons and the quotes are in `data/snapshots/<date>/grades.json`.
 
+### How to read the table in LangSmith
+
+One table is one judge. One row is one case: an ability for one company, or an invented passage that tests the judge. So the same ability can appear up to four times; `company` in the inputs says which one it is.
+
+| Column | What it says |
+| --- | --- |
+| Inputs | The ability, the scene, the test and the passages the judge read. |
+| Reference Outputs | What the vote is compared with: the grade of the majority, or the known answer of an invented passage. `disputed` means that no grade got three votes. |
+| Outputs | The grade this judge gave, with its reason and the quote it rests on. |
+| `how_far` | The same grade as a number, so that it can be sorted and averaged: yes 1, nearly 0.67, first steps 0.33, no 0. "Not found" has no number. |
+| `right_on_planted` | Only for the six invented passages: 1 if the judge gave the known answer. A judge with a 0 here is out. |
+| `with_majority` | Only for real cases with a majority: 1 if the judge gave the same grade, otherwise 0. |
+| `cost_dollars` | What this one answer cost. |
+
+"No feedback" is not an error. It means that the column doesn't apply to the row.
+
+Three rows of DeepSeek from the round of 26 December 2026:
+
+| Row | Reference | Output | `how_far` | `right_on_planted` | `with_majority` |
+| --- | --- | --- | --- | --- | --- |
+| Talks like a person (invented passage) | yes | yes | 1 | 1 | – |
+| Remembers their life together (Claude) | nearly | yes | 1 | – | 0 |
+| Talks to other AIs without words (ChatGPT) | disputed | yes | 1 | – | – |
+
+- **Row one** tests the judge. The passage is made up and the right answer is known. DeepSeek found it.
+- **Row two** is a real case. DeepSeek said "yes", the majority said "nearly", so it stands alone here.
+- **Row three** is a real case without a majority: one "yes", two "first steps" and two "no". The 1 in `how_far` is only DeepSeek's opinion. It is not the result, and there is nothing to compare it with.
+
+Two things the numbers don't say:
+
+- `how_far` is one judge's view of the assistants, not a mark for the judge. Its average mixes all three companies and the invented passages.
+- `with_majority` shows how often a judge agrees with the others, not how often it is right. The majority can be wrong, and the judge's own vote is usually part of it.
+
+The final grades, with what a person decided, are in the repository. The copy in LangSmith keeps showing `disputed`.
+
 ## Draw the pictures
 
 ```bash
