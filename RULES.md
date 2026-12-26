@@ -49,10 +49,10 @@ Five things Samantha does have no test that anyone could check: her humour and c
 ## Who grades
 
 1. One pass collects the evidence and gives no grades.
-2. Six models grade, all with the same words: three from companies that aren't graded (DeepSeek, Mistral, xAI) and one each from OpenAI, Google and Anthropic. `data/judges.json` names them. They see the test and the original passages. Company and product names are masked.
+2. Six models grade, all with the same words: three from companies that aren't graded (DeepSeek, Mistral, xAI) and one each from OpenAI, Google and Anthropic. `data/judges.json` names them. They see the test, the original passages, their dates and whether each comes from the company or the press. Company and product names are masked; a company's website for developers is marked as that.
 3. A model's vote on its own company is shown and never counted. So five votes count for each company.
 4. A grade needs three equal votes. Without three, a person decides from the sources, and the reason is written down.
-5. Every judge first gets six planted cases with a known answer. A judge that gets one wrong is out and grades nothing. At least two of the three neutral judges have to pass, or the run doesn't count.
+5. Every judge first gets six planted cases with a known answer. A judge that gets one wrong is out and grades nothing. At least two of the three neutral judges have to pass, and at least three votes have to count for every company, or the run stops.
 6. Every vote needs a quote that really stands in the passages. A vote without one is asked again, and after three tries it is missing. A run with missing votes doesn't count.
 
 ## Over time
@@ -70,4 +70,4 @@ Five things Samantha does have no test that anyone could check: her humour and c
 ## Changes
 
 - **Version 2, 26 December 2026, before any grade was given.** The first evidence file arrived while this change was being written; nobody had read it. "Partly" is now split into "nearly" and "first steps". The tests for "yes" and "partly" are unchanged. Reason: a first draft of the picture, with provisional lights for Claude only, had thirteen yellow windows that meant very different things. The split applies to all three companies, and the grader makes it, not Claude.
-- **Version 3, 26 December 2026, before any grade was given.** Six judges and a majority replace the single grader, because one model can be wrong in its own way. A failed planted case now removes that judge, not the whole run. Claude no longer writes separate grades; it is one of the six judges. The three new lines under "What counts as available" answer questions the evidence collectors raised about unclear tests. Claude wrote them after reading the collectors' reports on Claude and ChatGPT, so with some knowledge of what they would mean. They apply to all three companies. The tests are unchanged.
+- **Version 3, 26 December 2026, before any grade was given.** Six judges and a majority replace the single grader, because one model can be wrong in its own way. A failed planted case now removes that judge, not the whole run. Claude no longer writes separate grades; it is one of the six judges. The three new lines under "What counts as available" answer questions the evidence collectors raised about unclear tests. Claude wrote them after reading the collectors' reports on Claude and ChatGPT, so with some knowledge of what they would mean. Two of them currently touch only ChatGPT: its Wallet was switched off for the time being, and its coding agents encrypt what they send each other. They apply to all three companies. The tests are unchanged.

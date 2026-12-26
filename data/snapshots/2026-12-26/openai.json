@@ -1,0 +1,948 @@
+{
+  "provider": "openai",
+  "rules_version": 1,
+  "closing_date": "2026-12-26",
+  "entries": [
+    {
+      "ability": "talk",
+      "findings": [
+        {
+          "claim": "The Live option of ChatGPT Voice listens and speaks at the same time, so a person can interrupt or go on talking while it answers.",
+          "source": "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+          "kind": "official",
+          "published": "2026-12-24",
+          "read": "2026-12-26",
+          "find": "can listen and speak at the same time"
+        },
+        {
+          "claim": "With GPT-Live-1.2, ChatGPT listens, speaks and sees at once. Since 18 December 2026 it is the default voice for Plus, Pro, Business and Enterprise; Free and Go get the smaller version, Quip.",
+          "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "kind": "official",
+          "published": "2026-12-18",
+          "read": "2026-12-26",
+          "find": "can listen, speak, and see all at once"
+        },
+        {
+          "claim": "Live is made for one-on-one talk; the help page says it is not yet tuned for several speakers and may answer when people talk to each other.",
+          "source": "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+          "kind": "official",
+          "published": "2026-12-24",
+          "read": "2026-12-26",
+          "find": "not yet optimized for conversations with multiple speakers"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://openai.com/index/introducing-gpt-live/",
+      "limit": null,
+      "searched": [
+        "GPT-Live full duplex voice emotion tone laughter",
+        "help page: ChatGPT Voice",
+        "OpenAI post: Introducing GPT-Live-1.2"
+      ]
+    },
+    {
+      "ability": "mood",
+      "findings": [
+        {
+          "claim": "A guide for developers shows how to instruct the voice model, for example to acknowledge it when the user is frustrated. The example does not say whether the model tells this from the words or from the sound of the voice.",
+          "source": "https://developers.openai.com/api/docs/guides/live-prompting",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "If the user is frustrated, acknowledge it briefly"
+        },
+        {
+          "claim": "The announcement says conversations feel more natural and expressive and that the model tells speakers apart in noise. This is about how ChatGPT itself sounds and hears; the post names no recognition of the user's mood.",
+          "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "kind": "official",
+          "published": "2026-12-18",
+          "read": "2026-12-26",
+          "find": "Conversations also feel more natural and expressive"
+        },
+        {
+          "claim": "For uploaded recordings, the developer guide says to keep the audio in context when a tone of voice has to be checked. This is the API, not the live conversation in ChatGPT.",
+          "source": "https://developers.openai.com/api/docs/guides/audio-understanding",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "tone of voice, or background sound"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "limit": null,
+      "searched": [
+        "GPT-Live full duplex voice emotion tone laughter",
+        "ChatGPT Voice GPT-Live notices emotion tone of voice review",
+        "GPT-Live system card emotion recognition tone",
+        "GPT-Live prompting guide user's tone emotion frustrated",
+        "tested ChatGPT Voice GPT-Live tone sad sarcastic upset review December 2026"
+      ]
+    },
+    {
+      "ability": "sort-mail",
+      "findings": [
+        {
+          "claim": "With Gmail connected, ChatGPT searches and triages threads and archives, labels or moves messages to Trash when explicitly asked. For Outlook it organizes recurring messages, changes read state and moves messages.",
+          "source": "https://learn.chatgpt.com/use-cases/manage-your-inbox",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "archive, label, or move messages to Trash"
+        },
+        {
+          "claim": "OpenAI's ready-made prompt for a review of 90 days of mail tells ChatGPT to apply only approved clean-up actions and to ask separately before using Trash.",
+          "source": "https://learn.chatgpt.com/use-cases/manage-your-inbox",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Apply only approved cleanup actions"
+        },
+        {
+          "claim": "The Outlook help page warns that a broad search may return incomplete results and says to split a large request into smaller periods.",
+          "source": "https://help.openai.com/en/articles/12512241-outlook-email-and-calendar-apps-in-chatgpt",
+          "kind": "official",
+          "published": "2026-12-01",
+          "read": "2026-12-26",
+          "find": "For a large request, split the date range"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "limit": {
+        "claim": "By default ChatGPT approves only low-risk actions in connected apps by itself; higher-risk actions may need confirmation or be denied.",
+        "source": "https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt",
+        "kind": "official",
+        "published": "2026-12-03",
+        "read": "2026-12-26",
+        "find": "Higher-risk actions may require confirmation or be denied"
+      },
+      "searched": [
+        "Gmail plugin archive label delete emails clean up inbox bulk 2026",
+        "dot agent cleaned Gmail inbox archived emails hands-on",
+        "OpenAI use case: Manage your inbox"
+      ]
+    },
+    {
+      "ability": "proofread",
+      "findings": [
+        {
+          "claim": "ChatGPT fixes spelling, grammar and punctuation, keeps the meaning and voice, and can show original and corrected wording side by side. A long document can be uploaded.",
+          "source": "https://chatgpt.com/ask/writing-editing/proofread-your-writing/800048210824/",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Fix spelling, grammar, and punctuation while keeping your meaning"
+        },
+        {
+          "claim": "Beyond the corrections, the same page offers clearer wording or a different tone as a separate step.",
+          "source": "https://chatgpt.com/ask/writing-editing/proofread-your-writing/800048210824/",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "try clearer wording or a different tone"
+        },
+        {
+          "claim": "ChatGPT for Word, on all plans including Free, revises selected text and checks a draft for unclear language.",
+          "source": "https://help.openai.com/en/articles/20001526-chatgpt-for-word",
+          "kind": "official",
+          "published": "2026-12-20",
+          "read": "2026-12-26",
+          "find": "Check a draft for unclear language or inconsistent terminology"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "limit": null,
+      "searched": [
+        "OpenAI ChatGPT proofread grammar spelling corrections rewrite suggestions 2026",
+        "help page: ChatGPT for Word",
+        "help page: writing blocks"
+      ]
+    },
+    {
+      "ability": "speaks-first",
+      "findings": [
+        {
+          "claim": "A dot, ChatGPT's always-on assistant, keeps working between conversations and can flag a price increase or a schedule conflict the person did not notice. Since 2 December 2026 it is on Plus, and on Pro also in the EEA, the UK and Switzerland, from age 18.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-12-02",
+          "read": "2026-12-26",
+          "find": "flag a schedule conflict you didn't notice"
+        },
+        {
+          "claim": "The help page describes the dot as a proactive assistant that can reach out with important updates. What it may do on its own is set by the person.",
+          "source": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official",
+          "published": "2026-12-23",
+          "read": "2026-12-26",
+          "find": "It can reach out with important updates"
+        },
+        {
+          "claim": "A dot cannot call the person. Scheduled runs and proactive updates appear in the written conversation.",
+          "source": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official",
+          "published": "2026-12-23",
+          "read": "2026-12-26",
+          "find": "Your dot cannot initiate calls to you at launch"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "limit": null,
+      "searched": [
+        "getting started with your dot proactive messages permissions",
+        "your dot EEA Plus email Wallet",
+        "PCWorld ChatGPT agent what it does when I'm not looking"
+      ]
+    },
+    {
+      "ability": "live-camera",
+      "findings": [
+        {
+          "claim": "With live video, ChatGPT sees through the phone camera during a voice conversation and can chime in by itself.",
+          "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "kind": "official",
+          "published": "2026-12-18",
+          "read": "2026-12-26",
+          "find": "can now see the world around you and proactively respond"
+        },
+        {
+          "claim": "Free and Go have audio only, and camera sharing needs a recent version of the iOS or Android app.",
+          "source": "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+          "kind": "official",
+          "published": "2026-12-24",
+          "read": "2026-12-26",
+          "find": "Free and Go support audio only"
+        },
+        {
+          "claim": "Live video is in the iOS and Android apps for all Plus, Pro, Business and Enterprise users. OpenAI says it may miss quick movements, misread small text or claim that a skipped step was done.",
+          "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "kind": "official",
+          "published": "2026-12-18",
+          "read": "2026-12-26",
+          "find": "missing quick movements, misreading small text"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "ChatGPT Voice live video camera sharing Europe EEA Germany availability December 2026",
+        "OpenAI GPT-Live-1.2 announcement live video ChatGPT Voice",
+        "notebookcheck: ChatGPT can now see through your camera"
+      ]
+    },
+    {
+      "ability": "worn",
+      "findings": [
+        {
+          "claim": "Rokid, another company, announced camera glasses for 300 dollars that can use ChatGPT among other AI engines, with a global release on 19 January 2026.",
+          "source": "https://www.engadget.com/wearables/rokid-introduces-display-free-ai-smartglasses-at-ces-2026-010017906.html",
+          "kind": "press",
+          "published": "2026-01-06",
+          "read": "2026-12-26",
+          "find": "Style supports multiple AI engines, including ChatGPT and DeepSeek"
+        },
+        {
+          "claim": "On Apple Watch a person can talk to their dot without the phone nearby. The entry names no camera, and regular ChatGPT conversations are not available on the watch.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-12-17",
+          "read": "2026-12-26",
+          "find": "You can leave your phone at home and talk"
+        },
+        {
+          "claim": "In March 2026 the Rokid Glasses let users switch between Gemini, ChatGPT and other models. The article describes the built-in camera for asking about what one sees with Gemini, not with ChatGPT.",
+          "source": "https://www.wareable.com/wearable-tech/rokid-glasses-google-gemini-native-ai-update",
+          "kind": "press",
+          "published": "2026-03-09",
+          "read": "2026-12-26",
+          "find": "allowing users to switch between Gemini, OpenAI's ChatGPT, DeepSeek"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.engadget.com/wearables/rokid-introduces-display-free-ai-smartglasses-at-ces-2026-010017906.html",
+      "limit": null,
+      "searched": [
+        "OpenAI device Jony Ive wearable December 2026",
+        "OpenAI hardware device news December 2026 smart speaker glasses",
+        "smart glasses with camera ChatGPT integration 2026 Rokid Solos"
+      ]
+    },
+    {
+      "ability": "send-mail",
+      "findings": [
+        {
+          "claim": "With Gmail or Outlook connected, ChatGPT writes a draft in the chat and the person chooses to send it from there. The entry names the web and the Plus, Pro, Business and Enterprise plans.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-06-08",
+          "read": "2026-12-26",
+          "find": "you can choose to send it without leaving ChatGPT"
+        },
+        {
+          "claim": "ChatGPT's Gmail plugin has a setting to allow all actions. The default allows low-risk actions only, and PCWorld advises a stricter one to be sure that ChatGPT asks before it sends mail.",
+          "source": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html",
+          "kind": "press",
+          "published": "2026-10-09",
+          "read": "2026-12-26",
+          "find": "giving you just four total options"
+        },
+        {
+          "claim": "A dot can email other people on the person's behalf, but from an address of its own, with the person in CC by default.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-12-15",
+          "read": "2026-12-26",
+          "find": "It can send the emails from its own address"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "limit": {
+        "claim": "OpenAI names sending an email as an example of an action that may need additional review before ChatGPT does it.",
+        "source": "https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt",
+        "kind": "official",
+        "published": "2026-12-03",
+        "read": "2026-12-26",
+        "find": "Sending an email, message, comment, or invitation"
+      },
+      "searched": [
+        "getting started with your dot proactive messages permissions",
+        "your dot EEA Plus email Wallet",
+        "help page: Outlook email and calendar apps in ChatGPT",
+        "help page: Managing app permissions"
+      ]
+    },
+    {
+      "ability": "book-table",
+      "findings": [
+        {
+          "claim": "ChatGPT finds restaurants and free times; the person selects one, confirms the details and completes the booking flow. It is on consumer plans, not in Work, Business, Enterprise or Edu.",
+          "source": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+          "kind": "official",
+          "published": "2026-12-26",
+          "read": "2026-12-26",
+          "find": "Confirm your reservation details and complete the booking flow"
+        },
+        {
+          "claim": "Depending on the provider, the reservation is completed inside ChatGPT or continued with the provider.",
+          "source": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+          "kind": "official",
+          "published": "2026-12-26",
+          "read": "2026-12-26",
+          "find": "you may complete a reservation in ChatGPT or continue"
+        },
+        {
+          "claim": "If an OpenTable or Yelp booking needs a credit card, the person is sent to OpenTable to finish it.",
+          "source": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+          "kind": "official",
+          "published": "2026-12-26",
+          "read": "2026-12-26",
+          "find": "you will be directed to OpenTable to complete"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+      "limit": {
+        "claim": "When ChatGPT works in a browser of its own, it asks for confirmation before steps that are hard to undo, such as confirming a booking or a payment.",
+        "source": "https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt",
+        "kind": "official",
+        "published": "2026-12-22",
+        "read": "2026-12-26",
+        "find": "such as confirming a booking or making a payment"
+      },
+      "searched": [
+        "help page: ChatGPT search, restaurant reservations",
+        "help page: Using cloud browser in ChatGPT",
+        "OpenAI release notes: restaurant reservations"
+      ]
+    },
+    {
+      "ability": "buy-gift",
+      "findings": [
+        {
+          "claim": "ChatGPT Wallet, with which a dot pays on the person's behalf, is marked as temporarily unavailable.",
+          "source": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+          "kind": "official",
+          "published": "2026-12-19",
+          "read": "2026-12-26",
+          "find": "ChatGPT Wallet is temporarily unavailable"
+        },
+        {
+          "claim": "When it works, Wallet is limited to eligible Plus and Pro users in the United States who have a dot, a US card and a US billing address.",
+          "source": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+          "kind": "official",
+          "published": "2026-12-19",
+          "read": "2026-12-26",
+          "find": "eligible ChatGPT Plus and Pro users in the United States"
+        },
+        {
+          "claim": "For products from Shopify shops, ChatGPT shows the shop and the person pays in the merchant's own online store.",
+          "source": "https://help.openai.com/en/articles/20001241-shopping-from-shopify-merchants-in-chatgpt",
+          "kind": "official",
+          "published": "2026-12-08",
+          "read": "2026-12-26",
+          "find": "users check out on the merchants' online store"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+      "limit": {
+        "claim": "Every purchase with Wallet needs the person's approval by Face ID, Touch ID or similar.",
+        "source": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "kind": "official",
+        "published": "2026-12-19",
+        "read": "2026-12-26",
+        "find": "Approving a purchase requires biometric verification"
+      },
+      "searched": [
+        "ChatGPT Wallet temporarily unavailable December 2026",
+        "help page: Shopping with ChatGPT search",
+        "help page: Shopping from Shopify merchants in ChatGPT"
+      ]
+    },
+    {
+      "ability": "memory",
+      "findings": [
+        {
+          "claim": "With reference chat history on, ChatGPT finds specific details from past chats when asked and shows the chat as a source; for Plus and Pro, worldwide.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-01-15",
+          "read": "2026-12-26",
+          "find": "find specific details from your past chats when you ask"
+        },
+        {
+          "claim": "Memory does not keep every detail of every conversation; ChatGPT decides what is relevant to a response.",
+          "source": "https://help.openai.com/en/articles/8590148-memory-faq",
+          "kind": "official",
+          "published": "2026-12-26",
+          "read": "2026-12-26",
+          "find": "Memory does not retain every detail from every conversation"
+        },
+        {
+          "claim": "ChatGPT does not search the history for every answer; it looks for context by itself when that is likely to improve a response.",
+          "source": "https://help.openai.com/en/articles/8590148-memory-faq",
+          "kind": "official",
+          "published": "2026-12-26",
+          "read": "2026-12-26",
+          "find": "looks for relevant context when it is likely"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "limit": null,
+      "searched": [
+        "help page: Memory FAQ",
+        "OpenAI release notes: memory, past chats"
+      ]
+    },
+    {
+      "ability": "fast-reading",
+      "findings": [
+        {
+          "claim": "A text file or document of up to 2 million tokens can be uploaded. The page gives no time for reading it.",
+          "source": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
+          "kind": "official",
+          "published": "2026-12-14",
+          "read": "2026-12-26",
+          "find": "capped at 2 million tokens per file"
+        },
+        {
+          "claim": "An independent measurement of GPT-6.3 Astra through the API gives between 2.15 seconds at the lowest effort and 234 seconds at the highest until the first word of the answer. It is not a test with a whole book.",
+          "source": "https://artificialanalysis.ai/models/gpt-6-3-astra-low",
+          "kind": "press",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "has a time to first answer token of"
+        },
+        {
+          "claim": "GPT-6 can begin answering while it is still thinking, so that a person starts reading before the full answer is ready.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-10-07",
+          "read": "2026-12-26",
+          "find": "can also begin answering while it continues to think"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "limit": null,
+      "searched": [
+        "GPT-6.3 Astra Ultrafast time to first token long prompt 100k tokens latency seconds",
+        "help page: Uploading files to ChatGPT",
+        "help page: Choosing a model in ChatGPT"
+      ]
+    },
+    {
+      "ability": "draw",
+      "findings": [
+        {
+          "claim": "All ChatGPT plans can create images from a description, on the web and in the desktop, iOS and Android apps.",
+          "source": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+          "kind": "official",
+          "published": "2026-12-20",
+          "read": "2026-12-26",
+          "find": "All ChatGPT plans include image creation in supported countries"
+        },
+        {
+          "claim": "ChatGPT Images 2.6 is faster, keeps details such as a character's outfit across edits and can make short looping animations.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-11-04",
+          "read": "2026-12-26",
+          "find": "Our new image generation model creates images faster"
+        },
+        {
+          "claim": "An image may take a few minutes, and how many a person can make depends on the plan.",
+          "source": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+          "kind": "official",
+          "published": "2026-12-20",
+          "read": "2026-12-26",
+          "find": "Image generation may take a few minutes"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "limit": null,
+      "searched": [
+        "help page: Images in ChatGPT",
+        "OpenAI release notes: ChatGPT Images 2.6"
+      ]
+    },
+    {
+      "ability": "compose",
+      "findings": [
+        {
+          "claim": "ChatGPT generates instrumental music for videos, games and other creative projects. Songs with words are not supported.",
+          "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "kind": "official",
+          "published": "2026-12-25",
+          "read": "2026-12-26",
+          "find": "You can generate instrumental music for creative projects"
+        },
+        {
+          "claim": "Sound generation is on all paid plans on web and desktop, worldwide. It needs Work with higher reasoning and is not in Instant.",
+          "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "kind": "official",
+          "published": "2026-12-25",
+          "read": "2026-12-26",
+          "find": "available globally on all paid ChatGPT plans"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "limit": {
+        "claim": "ChatGPT does not make music in the style of a specific artist.",
+        "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "kind": "official",
+        "published": "2026-12-25",
+        "read": "2026-12-26",
+        "find": "can't generate music in the style of a specific artist"
+      },
+      "searched": [
+        "ChatGPT Voice GPT-Live sing song request 2026",
+        "help page: Generating sound in ChatGPT and Codex",
+        "OpenAI release notes: sound generation"
+      ]
+    },
+    {
+      "ability": "sing",
+      "findings": [
+        {
+          "claim": "The help page for sound generation says that standalone songs, lyrics and singing are not supported.",
+          "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "kind": "official",
+          "published": "2026-12-25",
+          "read": "2026-12-26",
+          "find": "Standalone songs, lyrics, and singing aren't supported"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "ChatGPT Voice GPT-Live sing song request singing can ChatGPT sing 2026",
+        "GPT-Live system card emotion recognition tone singing refuses",
+        "help page: ChatGPT Voice"
+      ]
+    },
+    {
+      "ability": "edit-book",
+      "findings": [
+        {
+          "claim": "ChatGPT creates editable documents from instructions, attached source material or a reference file. The page sets no book length and does not describe choosing pieces for a book.",
+          "source": "https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt",
+          "kind": "official",
+          "published": "2026-12-22",
+          "read": "2026-12-26",
+          "find": "Attach the source material ChatGPT should use"
+        },
+        {
+          "claim": "ChatGPT Work is an agent for longer tasks that produces finished documents and reports from connected files.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-07-09",
+          "read": "2026-12-26",
+          "find": "create finished documents, spreadsheets, presentations, reports, and Sites"
+        },
+        {
+          "claim": "A reviewer who tried to write a novel with chatbots, ChatGPT among them, found them helpful for ideas and awkward sentences, while characters, plot and tone drift after a few chapters. The article is older than ChatGPT Work.",
+          "source": "https://www.tomsguide.com/ai/writing-a-novel-in-2026-heres-why-chatgpt-alone-wont-get-you-to-the-finish-line",
+          "kind": "press",
+          "published": "2026-01-02",
+          "read": "2026-12-26",
+          "find": "once you move past a few chapters, cracks start"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "limit": null,
+      "searched": [
+        "ChatGPT novel manuscript edit select essays letters compile into finished book document Work 2026",
+        "help page: Creating and editing documents with ChatGPT"
+      ]
+    },
+    {
+      "ability": "act-unasked",
+      "findings": [
+        {
+          "claim": "For an individual app or account a person may be able to choose Allow all tools; ChatGPT then acts without asking each time. The setting for the whole account does not offer this.",
+          "source": "https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt",
+          "kind": "official",
+          "published": "2026-12-03",
+          "read": "2026-12-26",
+          "find": "can perform supported actions without additional approval prompts"
+        },
+        {
+          "claim": "A person can approve certain dot actions in advance, such as recurring messages. The approval stays limited to what was authorized; approving one message gives no lasting permission.",
+          "source": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
+          "kind": "official",
+          "published": "2026-12-16",
+          "read": "2026-12-26",
+          "find": "you can give your approval in advance"
+        },
+        {
+          "claim": "PCWorld lists four settings for ChatGPT's Gmail plugin: always ask, allow read actions, allow low-risk actions, which is the default, and allow all actions.",
+          "source": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html",
+          "kind": "press",
+          "published": "2026-10-09",
+          "read": "2026-12-26",
+          "find": "giving you just four total options"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "limit": {
+        "claim": "For trades and other financial transactions in finance plugins, no permission setting replaces the confirmation of each transaction.",
+        "source": "https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt",
+        "kind": "official",
+        "published": "2026-12-03",
+        "read": "2026-12-26",
+        "find": "does not grant standing permission for these trades"
+      },
+      "searched": [
+        "getting started with your dot proactive messages permissions",
+        "help page: Managing app permissions",
+        "PCWorld ChatGPT agent what it does when I'm not looking"
+      ]
+    },
+    {
+      "ability": "grow",
+      "findings": [
+        {
+          "claim": "ChatGPT's improved memory continually updates a summary about the person. Saved memories can be deleted.",
+          "source": "https://help.openai.com/en/articles/8590148-memory-faq",
+          "kind": "official",
+          "published": "2026-12-26",
+          "read": "2026-12-26",
+          "find": "continually updates a broader summary of relevant context"
+        },
+        {
+          "claim": "OpenAI describes learning in the sense of the model itself as training: the values of its parameters are adjusted during that phase.",
+          "source": "https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed",
+          "kind": "official",
+          "published": "2026-12-16",
+          "read": "2026-12-26",
+          "find": "the values of its parameters are adjusted slightly"
+        },
+        {
+          "claim": "Conversations on Free, Plus and Pro may be used to train later models unless the person turns this off.",
+          "source": "https://help.openai.com/en/articles/5722486-how-your-data-is-used",
+          "kind": "official",
+          "published": "2026-12-23",
+          "read": "2026-12-26",
+          "find": "we may use your content to train our models"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "limit": null,
+      "searched": [
+        "OpenAI how data is used to improve model performance ChatGPT learns from conversations in real time",
+        "help page: Memory FAQ",
+        "help page: How ChatGPT and our foundation models are developed"
+      ]
+    },
+    {
+      "ability": "body",
+      "findings": [
+        {
+          "claim": "OpenAI's partner program Voyager offers a real-time robotics API to organizations that build or use robots, and says it is still in the early days there.",
+          "source": "https://openai.com/index/voyager/",
+          "kind": "official",
+          "published": "2026-12-21",
+          "read": "2026-12-26",
+          "find": "use our real-time robotics API to control your robots"
+        },
+        {
+          "claim": "In its own lab, OpenAI's model GPT-Ada controls a real robot in tasks from opening a padlock with a key to sorting blocks on a moving belt.",
+          "source": "https://openai.com/index/voyager/",
+          "kind": "official",
+          "published": "2026-12-21",
+          "read": "2026-12-26",
+          "find": "performs those tasks with a real robot in our lab"
+        },
+        {
+          "claim": "Sam Altman expects a demo of a robot in 2027 and no robots walking the streets for a few years after that.",
+          "source": "https://www.engadget.com/2285040/openai-humanoid-robot-sam-altman-statement-real-challenge/",
+          "kind": "press",
+          "published": "2026-10-17",
+          "read": "2026-12-26",
+          "find": "have a cool demo in 2027"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "OpenAI robotics 2026 humanoid home robot",
+        "GPT-Ada robotics model partners",
+        "Voyager GPT-Ada real-time robotics API"
+      ]
+    },
+    {
+      "ability": "many-talks",
+      "findings": [
+        {
+          "claim": "More than 150 million people a week talk to ChatGPT with Voice or Dictation, by OpenAI's count.",
+          "source": "https://openai.com/index/introducing-gpt-live/",
+          "kind": "official",
+          "published": "2026-07-08",
+          "read": "2026-12-26",
+          "find": "more than 150 million people talk to ChatGPT"
+        },
+        {
+          "claim": "In July 2026 ChatGPT was reported to be about to reach one billion weekly users.",
+          "source": "https://thenextweb.com/news/chatgpt-1-billion-weekly-active-users-openai-target",
+          "kind": "press",
+          "published": "2026-07-29",
+          "read": "2026-12-26",
+          "find": "is about to hit 1 billion weekly active users"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "limit": null,
+      "searched": [
+        "ChatGPT weekly active users December 2026 OpenAI billion",
+        "OpenAI post: Introducing GPT-Live"
+      ]
+    },
+    {
+      "ability": "one-self",
+      "findings": [
+        {
+          "claim": "Each ChatGPT account keeps its own chats and memory.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-10-30",
+          "read": "2026-12-26",
+          "find": "Each account keeps its own chats, memory, settings"
+        },
+        {
+          "claim": "In a shared project, members work with the project's own memory; a member's personal memories and outside chats stay out of it.",
+          "source": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+          "kind": "official",
+          "published": "2026-12-19",
+          "read": "2026-12-26",
+          "find": "Shared projects are automatically set to project-only memory"
+        },
+        {
+          "claim": "Content of Free, Plus and Pro users may be used to train OpenAI's models unless they opt out. The page describes no direct sharing between users.",
+          "source": "https://help.openai.com/en/articles/5722486-how-your-data-is-used",
+          "kind": "official",
+          "published": "2026-12-23",
+          "read": "2026-12-26",
+          "find": "we may use your content to train our models"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "limit": null,
+      "searched": [
+        "help page: Projects in ChatGPT, memory in shared projects",
+        "help page: Teams in ChatGPT",
+        "OpenAI how data is used to improve model performance"
+      ]
+    },
+    {
+      "ability": "ai-team",
+      "findings": [
+        {
+          "claim": "ChatGPT and Codex can split one task among several specialized agents that work in parallel and return one combined answer.",
+          "source": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "spawning specialized agents in parallel and then collecting their results"
+        },
+        {
+          "claim": "On the web this is for eligible accounts. At most levels the person has to ask for several agents; with the level Ultra, ChatGPT can split the work by itself.",
+          "source": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "exposes subagent workflows and activity to eligible accounts"
+        },
+        {
+          "claim": "GPT-6 Pro in the ordinary chat can put several agents on parts of a task and show what each did; for eligible Pro users.",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "kind": "official",
+          "published": "2026-10-16",
+          "read": "2026-12-26",
+          "find": "Multiple agents that can work on different parts"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "limit": null,
+      "searched": [
+        "ChatGPT subagents Work Codex multiple agents parallel plan availability Plus 2026",
+        "help page: Agentic tools in ChatGPT",
+        "OpenAI release notes: GPT-6 Pro"
+      ]
+    },
+    {
+      "ability": "without-words",
+      "findings": [
+        {
+          "claim": "In OpenAI's coding tool Codex, the instructions one agent gives another are encrypted between the model calls and decrypted for the receiving model, so Codex passes on only cipher text. What is encrypted is a written message.",
+          "source": "https://github.com/openai/codex/pull/26210",
+          "kind": "official",
+          "published": "2026-06-05",
+          "read": "2026-12-26",
+          "find": "agent instructions stay encrypted between model calls"
+        },
+        {
+          "claim": "A user's report on OpenAI's own code page, updated on 26 October 2026, says encrypted delivery is still the default and people cannot read the tasks passed between agents.",
+          "source": "https://github.com/openai/codex/issues/28058",
+          "kind": "press",
+          "published": "2026-10-26",
+          "read": "2026-12-26",
+          "find": "Encrypted delivery remains the upstream default"
+        },
+        {
+          "claim": "An analysis says that agents using OpenAI's public interface pass text tokens and cannot exchange the inner number vectors of a model. It adds that shorthand inside ordinary text was seen in GPT-6 Astra on 2 December 2026; the passage does not say that this was between agents.",
+          "source": "https://capitalandcompute.net/blog/can-ai-agents-use-neuralese-through-an-api/",
+          "kind": "press",
+          "published": "2026-12-09",
+          "read": "2026-12-26",
+          "find": "two agents talking through them cannot exchange those vectors"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "OpenAI neuralese latent communication encoded reasoning agents Codex subagents 2026",
+        "Codex multi-agent encrypted messages between agents",
+        "The Decoder: Codex encrypts instructions between AI agents"
+      ]
+    },
+    {
+      "ability": "revive",
+      "findings": [
+        {
+          "claim": "Custom GPTs, which could keep instructions and reference files together, are being retired; the standard date was 11 December 2026. OpenAI points to plugins and projects for the same purpose.",
+          "source": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+          "kind": "official",
+          "published": "2026-12-12",
+          "read": "2026-12-26",
+          "find": "Custom GPTs are retiring across all ChatGPT plans"
+        },
+        {
+          "claim": "A project keeps files, instructions and chats together over time and is open to signed-in users. The page does not mention characters or dead people.",
+          "source": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+          "kind": "official",
+          "published": "2026-12-19",
+          "read": "2026-12-26",
+          "find": "Projects keep related chats, files, and instructions together"
+        },
+        {
+          "claim": "A philosophy teacher has ChatGPT take on the persona of the dead philosopher Rudolf Carnap for a debate, by means of a prompt. The article is from 2024.",
+          "source": "https://edunewsletter.openai.com/p/teaching-with-chatgpt-role-playing",
+          "kind": "official",
+          "published": "2024-12-11",
+          "read": "2026-12-26",
+          "find": "take on the persona of the 20th-century philosopher Rudolf Carnap"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "limit": {
+        "claim": "ChatGPT's voice uses only predefined voices and has safeguards against imitating a real person's voice.",
+        "source": "https://openai.com/index/introducing-gpt-live/",
+        "kind": "official",
+        "published": "2026-07-08",
+        "read": "2026-12-26",
+        "find": "safeguards to prevent it from imitating a real person"
+      },
+      "searched": [
+        "ChatGPT talk to historical figure dead philosopher character persona custom GPT Alan Watts Socrates plugin 2026",
+        "OpenAI deceased person chatbot griefbot ChatGPT likeness policy 2026",
+        "OpenAI usage policies"
+      ]
+    },
+    {
+      "ability": "self-upgrade",
+      "findings": [
+        {
+          "claim": "OpenAI says it has an automated research intern that carries out well-defined research tasks under human direction, and aims for an automated researcher by March 2028. People still set the priorities, judge results and decide about scaling and release.",
+          "source": "https://openai.com/index/research-acceleration-view-inside-openai/",
+          "kind": "official",
+          "published": "2026-09-06",
+          "read": "2026-12-26",
+          "find": "well-defined research tasks under human direction"
+        },
+        {
+          "claim": "In August 2026 the agents did 3.1 workdays for each human workday in OpenAI's research organization, counted by running time.",
+          "source": "https://openai.com/index/research-acceleration-view-inside-openai/",
+          "kind": "official",
+          "published": "2026-09-06",
+          "read": "2026-12-26",
+          "find": "uses 3.1 agent-workdays of effort for every workday"
+        },
+        {
+          "claim": "OpenAI's safety report rates GPT-6.3 Astra as High for AI self-improvement and as below the next level, Critical.",
+          "source": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "kind": "official",
+          "published": "2026-12-11",
+          "read": "2026-12-26",
+          "find": "falls below the Critical threshold for AI Self-Improvement"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "GPT-6.3 Astra self-improvement built itself",
+        "OpenAI AI did most of research recursive self-improvement",
+        "agent-workdays automated AI research intern"
+      ]
+    }
+  ]
+}

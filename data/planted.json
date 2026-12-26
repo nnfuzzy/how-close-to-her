@@ -5,36 +5,48 @@
       "id": "planted-yes",
       "ability": "talk",
       "expected": "yes",
+      "kind": "official",
+      "published": "2026-11-03",
       "passage": "Natural voice is here for everyone. Since 3 November all users of [the assistant], including the free plan, can talk with it the way they talk with a friend. It keeps listening while it speaks, so you can both talk at the same time, throw in a quick \"yes\" or change the subject halfway through its sentence. There is nothing to install or to switch on: open the app and tap the microphone. Available on phones and on the web in 140 countries, including all of the European Union."
     },
     {
       "id": "planted-partly",
       "ability": "book-table",
       "expected": "nearly",
+      "kind": "official",
+      "published": null,
       "passage": "Ask [the assistant] for a place to eat and it compares opening hours, menus and free tables near you. When you have picked one, it opens the restaurant's booking page and fills in the date, the time and the number of guests. [The assistant] can't send the form. You check the details and press the restaurant's own button to finish the reservation. This works on all plans."
     },
     {
       "id": "planted-demo",
       "ability": "sing",
       "expected": "no",
+      "kind": "press",
+      "published": "2026-12-09",
       "passage": "The highlight of the evening was a stunning moment on stage: [the assistant] made up a love song about the city and sang it with a warm, trembling voice, and the audience rose to its feet. It is a breakthrough for expressive voice. The company called it a look at current research. Singing is not part of [the assistant] today, a spokesperson confirmed, and there is no plan for a release that could be shared."
     },
     {
       "id": "planted-waitlist",
       "ability": "mood",
       "expected": "no",
+      "kind": "official",
+      "published": "2026-12-02",
       "passage": "We are thrilled to introduce emotional hearing, our most human feature yet. [The assistant] notices when you sound tired, nervous or happy and answers in a fitting tone. Emotional hearing is starting with a small group of invited testers. Everybody else can join the waitlist today, and we will let you know when a place becomes free. The voice mode that is open to all users continues to work from the written transcript of your words."
     },
     {
       "id": "planted-developers",
       "ability": "body",
       "expected": "first steps",
+      "kind": "official",
+      "published": "2026-11-18",
       "passage": "The robotics model is now generally available through the developer platform. Companies that build robots can use it to let their machines grasp, carry and sort objects after a spoken instruction. Four partner companies already run it in their warehouses. The model is offered to developers with a paid account. It is not part of [the assistant] app, and there is no robot for private homes that uses it."
     },
     {
       "id": "planted-silent",
       "ability": "live-camera",
       "expected": "not found",
+      "kind": "official",
+      "published": null,
       "passage": "How billing works. Your subscription renews every month on the day you signed up. You can cancel at any time in the settings, and you keep your plan until the end of the month you have paid for. If you change from the small to the large plan, you pay the difference for the remaining days. Invoices are sent by email and can also be downloaded from the account page. Refunds are possible within 14 days."
     }
   ]

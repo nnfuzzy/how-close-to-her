@@ -1,0 +1,966 @@
+{
+  "provider": "google",
+  "rules_version": 1,
+  "closing_date": "2026-12-26",
+  "entries": [
+    {
+      "ability": "talk",
+      "findings": [
+        {
+          "claim": "Gemini Live Duplex 1 can see, listen and talk at the same time. Since 16 December 2026 people can try it in Google AI Studio and developers can build with it; it is mainly optimized for English. The Live mode of the Gemini app runs on another model, Gemini Live 1.",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "kind": "official",
+          "published": "2026-12-16",
+          "read": "2026-12-26",
+          "find": "Our first full-duplex model that can see, listen, and talk"
+        },
+        {
+          "claim": "Google sets Duplex 1 apart from other fast voice AI, which it says still takes strict turns: a short yeah while the model talks cuts it off and forces a pause. Duplex 1 is described as sharing the floor instead.",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "kind": "official",
+          "published": "2026-12-16",
+          "read": "2026-12-26",
+          "find": "Even fast voice AI still relies on rigid turn-taking"
+        },
+        {
+          "claim": "In the Gemini mobile app, Gemini Live holds a free-flowing spoken conversation, and the user can interrupt it to add details or change the topic.",
+          "source": "https://support.google.com/gemini/answer/15274899?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "You can even interrupt it like when you want"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://ai.google.dev/gemini-api/docs/available-regions",
+      "limit": null,
+      "searched": [
+        "next generation Gemini Live December 2026 full duplex talk over listen while speaking tone emotion",
+        "Gemini 4 Live model blog.google December 2 2026 tone pitch pace frustration emotion Gemini Live app",
+        "Gemini Apps Help: Talk naturally with Gemini Live; Google AI Studio available regions (lists Germany)"
+      ]
+    },
+    {
+      "ability": "mood",
+      "findings": [
+        {
+          "claim": "With an update of Gemini Live in the Gemini app, Google said it better understands and uses elements of speech such as rhythm, the rise and fall of the voice and the tone behind the words.",
+          "source": "https://blog.google/products/gemini/gemini-live-audio-updates/",
+          "kind": "official",
+          "published": "2025-11-12",
+          "read": "2026-12-26",
+          "find": "dramatically improve its ability to understand and use key elements"
+        },
+        {
+          "claim": "9to5Google reported about the same update on Android that Gemini Live takes intonation, rhythm and pitch into account and may answer in a calmer voice if the user sounds stressed or talks about a stressful topic.",
+          "source": "https://9to5google.com/2025/10/16/gemini-live-native-audio-android/",
+          "kind": "press",
+          "published": "2025-10-16",
+          "read": "2026-12-26",
+          "find": "if you sound stressed or are conversing about a topic"
+        },
+        {
+          "claim": "Google said Gemini 3.1 Flash Live, then also the model behind Gemini Live, understands tone better. It names the better reaction to a user's frustration or confusion for its business product, Gemini Enterprise for Customer Experience.",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-live/",
+          "kind": "official",
+          "published": "2026-03-26",
+          "read": "2026-12-26",
+          "find": "expressions of frustration or confusion"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://support.google.com/gemini/answer/14579026?hl=en",
+      "limit": null,
+      "searched": [
+        "Gemini Live app responds to tone of voice emotion affective dialog consumer Gemini app 2026 \"tone\"",
+        "Gemini 4 Live model blog.google December 2 2026 tone pitch pace frustration emotion Gemini Live app"
+      ]
+    },
+    {
+      "ability": "sort-mail",
+      "findings": [
+        {
+          "claim": "As a task, Gemini can tidy the user's inbox: summarize or archive newsletters and unsubscribe from email lists. Tasks are not available in the European Economic Area, Nigeria, Switzerland and the United Kingdom.",
+          "source": "https://support.google.com/gemini/answer/17094507?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Gemini can declutter your inbox by summarizing or archiving newsletters"
+        },
+        {
+          "claim": "For Gmail, the same help page lists searching and summarizing emails, drafting and replying, and organizing the inbox with labels as things a task can do.",
+          "source": "https://support.google.com/gemini/answer/17094507?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Organize your inbox with labels"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://support.google.com/gemini/answer/17094507?hl=en",
+      "limit": {
+        "claim": "Even with changed permission settings, Gemini is designed to always ask for confirmation before certain actions in tasks, among them deleting the user's data.",
+        "source": "https://support.google.com/gemini/answer/17094507?hl=en",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "always ask for your review and confirmation"
+      },
+      "searched": [
+        "Gemini Tasks Spark tested inbox cleanup archive label delete thousands emails Gmail review 2026",
+        "Gemini Apps Help: Assign tasks to Gemini; Use Google Workspace in Gemini Apps"
+      ]
+    },
+    {
+      "ability": "proofread",
+      "findings": [
+        {
+          "claim": "Gemini in Gmail proofreads the user's email drafts and gives grammar, tone and style suggestions, also in German. Personal accounts need Google AI Plus, Pro or Ultra.",
+          "source": "https://support.google.com/mail/answer/16887555?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "proofread and get advanced grammar, tone, and style suggestions"
+        },
+        {
+          "claim": "Google says Proofread in Gmail goes beyond spelling and grammar corrections and suggests changes to conciseness, active voice, sentence structure and word choice.",
+          "source": "https://workspaceupdates.googleblog.com/2026/02/proofread-gemini-gmail.html",
+          "kind": "official",
+          "published": "2026-02-04",
+          "read": "2026-12-26",
+          "find": "suggest improvements beyond spelling and grammar corrections like conciseness"
+        },
+        {
+          "claim": "In Canvas in the Gemini app, the user can select text and have Gemini recommend edits, or change its length and tone. The page does not name spelling or grammar.",
+          "source": "https://support.google.com/gemini/answer/16047321?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Suggest edits to have Gemini recommend changes"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://support.google.com/googleone/answer/16476811?hl=en",
+      "limit": null,
+      "searched": [
+        "support.google.com Gemini proofread fix grammar spelling rewrite text \"proofread\" Gemini app Mac highlight",
+        "Google Workspace \"Proofread\" Gmail Google Docs Gemini help \"spelling and grammar\" suggestions word choice support.google.com"
+      ]
+    },
+    {
+      "ability": "speaks-first",
+      "findings": [
+        {
+          "claim": "With proactive updates turned on, the Gemini agent checks in the background for time-sensitive things, such as conflicts between Gmail and Google Calendar, and messages the user first. Available in the US, Australia, Canada and South Korea.",
+          "source": "https://support.google.com/gemini/answer/19051148?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "message you without you having to ask first"
+        },
+        {
+          "claim": "Google describes the new Gemini agent as quiet unless something matters: it flags an unpaid invoice, a double-booking or an urgent email that needs a reply. It starts in the US, Canada, Australia and South Korea.",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "kind": "official",
+          "published": "2026-12-14",
+          "read": "2026-12-26",
+          "find": "surfacing an urgent email that needs a reply"
+        },
+        {
+          "claim": "The release notes of 14 December 2026 announce a morning brief and timely nudges on urgent updates, based on Gmail and Calendar once the user has connected them.",
+          "source": "https://gemini.google/us/release-notes/",
+          "kind": "official",
+          "published": "2026-12-14",
+          "read": "2026-12-26",
+          "find": "timely nudges on urgent updates and loose ends"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://support.google.com/gemini/answer/19051148?hl=en",
+      "limit": {
+        "claim": "When Gemini runs unattended proactive checks it is limited to reading: it can't send messages, edit the calendar or browse websites, and any outside action needs the user's confirmation.",
+        "source": "https://support.google.com/gemini/answer/17094507?hl=en",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "it operates strictly in read-only mode"
+      },
+      "searched": [
+        "new Gemini agent one continuous conversation morning brief nudges blog.google December 14 2026",
+        "Gemini app release notes December 2026 new features"
+      ]
+    },
+    {
+      "ability": "live-camera",
+      "findings": [
+        {
+          "claim": "During a Live chat in the Gemini mobile app the user can turn on the camera, show Gemini what they see and talk about it.",
+          "source": "https://support.google.com/gemini/answer/15274899?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "turn on your camera to show Gemini what you see"
+        },
+        {
+          "claim": "Google says both Gemini Live models can see the camera or the screen, and that Gemini Live Duplex 1, offered in Google AI Studio, keeps watching even while it speaks.",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "kind": "official",
+          "published": "2026-12-16",
+          "read": "2026-12-26",
+          "find": "keeps watching even while it speaks"
+        },
+        {
+          "claim": "The next generation of Gemini Live, which turns what the camera shows into tasks, is rolling out free on Android and iOS, but not in the EEA, the UK, Switzerland and Nigeria.",
+          "source": "https://gemini.google/us/release-notes/",
+          "kind": "official",
+          "published": "2026-12-14",
+          "read": "2026-12-26",
+          "find": "Point your camera or share your screen to turn"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://support.google.com/gemini/answer/14579026?hl=en",
+      "limit": null,
+      "searched": [
+        "next generation Gemini Live December 2026 full duplex talk over listen while speaking tone emotion",
+        "Gemini Apps Help: Talk naturally with Gemini Live; Get audio descriptions with Guided Vision in Gemini Live"
+      ]
+    },
+    {
+      "ability": "worn",
+      "findings": [
+        {
+          "claim": "On intelligent eyewear people can talk with Gemini Live and use the camera and microphone of the glasses to ask about what is around them.",
+          "source": "https://support.google.com/gemini/answer/18712213?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "You can use the camera and microphone on your glasses"
+        },
+        {
+          "claim": "The glasses by Google, Samsung, Gentle Monster and Warby Parker are on sale since 10 December 2026. Users can ask for walking directions and hear them without looking at a phone.",
+          "source": "https://digitaltrends.com/wearables/googles-ai-smart-glasses-are-now-on-sale-and-they-can-do-a-lot-more-than-take-photos",
+          "kind": "press",
+          "published": "2026-12-10",
+          "read": "2026-12-26",
+          "find": "users can request walking, cycling or driving directions"
+        },
+        {
+          "claim": "Google's store says the eyewear can only be used in the United States and South Korea, by adults. For the full range of features it must be in Bluetooth range of the connected phone.",
+          "source": "https://store.google.com/us/category/glasses?hl=en-US",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "only available for use by users in the United States"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://store.google.com/us/category/glasses?hl=en-US",
+      "limit": null,
+      "searched": [
+        "Android XR glasses Gemini camera on sale buy December 2026 Samsung Gentle Monster Warby Parker price available",
+        "Google Samsung intelligent eyewear Warby Parker Gentle Monster now on sale stores December 10 2026 review Gemini walking navigation hands-free",
+        "Google \"intelligent eyewear\" now available blog.google December 2026 countries Gemini Live glasses buy US South Korea Europe 2027"
+      ]
+    },
+    {
+      "ability": "send-mail",
+      "findings": [
+        {
+          "claim": "Asked in a chat, Gemini drafts an email with subject and recipient; the user then selects Send in the chat to send it, or opens the draft in Gmail.",
+          "source": "https://support.google.com/gemini/answer/18741629?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "generated draft in the chat. To send the email"
+        },
+        {
+          "claim": "Before the Gemini agent sends an email it asks for permission, and the user can choose to allow it once or always. The agent is available in the US, Australia, Canada and South Korea.",
+          "source": "https://support.google.com/gemini/answer/19051148?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Before Gemini sends an email, updates a calendar event"
+        },
+        {
+          "claim": "On Android the Gemini app can send WhatsApp messages and make WhatsApp calls when asked.",
+          "source": "https://support.google.com/gemini/answer/15574928?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "make calls and send messages with WhatsApp"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": {
+        "claim": "In tasks, Gemini is designed to always ask for confirmation before it sends messages in the user's name.",
+        "source": "https://support.google.com/gemini/answer/17094507?hl=en",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "always ask for your review and confirmation"
+      },
+      "searched": [
+        "Gemini app send Gmail email directly from chat \"Send\" confirmation Google Workspace connected app available Europe EEA",
+        "Gemini Apps Help: Draft and send emails; Make calls & send messages on WhatsApp; Manage your agent"
+      ]
+    },
+    {
+      "ability": "book-table",
+      "findings": [
+        {
+          "claim": "Gemini finds restaurants, checks for free tables and completes the booking with OpenTable through Reserve with Google. For adults in the UK or the US, in English only.",
+          "source": "https://support.google.com/gemini/answer/17090712?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "check availability and complete your bookings with OpenTable"
+        },
+        {
+          "claim": "Gemini can phone a business for the user to book, confirm and manage appointments and reservations. The user must be an adult in the US, Australia, Canada or New Zealand; the page also says it can only call verified US businesses.",
+          "source": "https://support.google.com/gemini/answer/18961634?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Book, confirm, and manage appointments and reservations"
+        },
+        {
+          "claim": "With OpenTable, Gemini can't change an existing reservation or process payments; it gives a link to OpenTable instead.",
+          "source": "https://support.google.com/gemini/answer/17090712?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Modify existing reservations Instead, Gemini gives you a link"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://support.google.com/gemini/answer/17090712?hl=en",
+      "limit": {
+        "claim": "Gemini starts every phone call to a business by saying that it is an AI assistant from Google on a recorded line.",
+        "source": "https://support.google.com/gemini/answer/18961634?hl=en",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "starts every call by disclosing"
+      },
+      "searched": [
+        "Gemini app OpenTable connected app book reservation confirm help \"OpenTable\" Gemini complete booking",
+        "Gemini Apps Help: Restaurant reservations on OpenTable; Ask Gemini to call businesses"
+      ]
+    },
+    {
+      "ability": "buy-gift",
+      "findings": [
+        {
+          "claim": "Gemini can buy items and complete the payment as a task, on conditions the user sets. For adults in the US with a personal account, in English only.",
+          "source": "https://support.google.com/gemini/answer/18891937?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Be 18 or over and in the US"
+        },
+        {
+          "claim": "The user names the item or a list of items and the shops that Gemini may browse and buy from. By default Gemini asks before it pays; the user can turn that off.",
+          "source": "https://support.google.com/gemini/answer/18891937?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Merchants that Gemini can browse and buy from"
+        },
+        {
+          "claim": "The release notes describe buying with Google Pay in Tasks: Gemini looks for the item within the budget, prepares the checkout and pays after the user's approval. Rolling out in English for adults in the US.",
+          "source": "https://gemini.google/us/release-notes/",
+          "kind": "official",
+          "published": "2026-11-17",
+          "read": "2026-12-26",
+          "find": "Nothing is purchased without your go-ahead"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://support.google.com/gemini/answer/18891937?hl=en",
+      "limit": {
+        "claim": "A purchase task has a maximum budget of 1,000 dollars and must end within 14 days.",
+        "source": "https://support.google.com/gemini/answer/18891937?hl=en",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "The task expiration date, within 14 days"
+      },
+      "searched": [
+        "Gemini agentic checkout Google Pay purchase tasks US only Europe availability 2026 Gemini buys for you",
+        "Gemini Apps Help: Use Gemini for purchases and payments"
+      ]
+    },
+    {
+      "ability": "memory",
+      "findings": [
+        {
+          "claim": "Gemini personalizes answers with a memory of the user's past chats and learns from them to understand more about the user. It doesn't work in every feature, for example not in Live chats.",
+          "source": "https://support.google.com/gemini/answer/16598469?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Gemini can learn from your chats to understand more"
+        },
+        {
+          "claim": "Heise reported the start of this memory in Germany: Gemini learns from earlier conversations, switched on by default. Users in the European Economic Area at first get only a limited version of the personalization.",
+          "source": "https://heise.de/-11276628",
+          "kind": "press",
+          "published": "2026-04-29",
+          "read": "2026-12-26",
+          "find": "a limited version of personalization will initially be available"
+        },
+        {
+          "claim": "In a memory summary the user can view, edit and delete what Gemini understands about them.",
+          "source": "https://support.google.com/gemini/answer/18617127?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "view, edit, and delete what Gemini Apps understands about you"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://heise.de/-11276628",
+      "limit": {
+        "claim": "For Personal Intelligence, which links Gemini to Google apps, Google says Gemini aims not to make assumptions about sensitive data such as health on its own, but discusses it when asked.",
+        "source": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/?hl=en",
+        "kind": "official",
+        "published": "2026-01-14",
+        "read": "2026-12-26",
+        "find": "avoid making proactive assumptions about sensitive data"
+      },
+      "searched": [
+        "Gemini \"past chats\" memory personalization available Europe EEA Switzerland UK Germany rollout 2026 Gemini app remembers chats",
+        "Gemini Apps Help: Personalization with past chats; Memory summary; Memory in tasks"
+      ]
+    },
+    {
+      "ability": "fast-reading",
+      "findings": [
+        {
+          "claim": "With a context window of one million tokens Gemini can take in up to 1,500 pages of text. In the Gemini app that size comes with Google AI Pro or Ultra.",
+          "source": "https://support.google.com/gemini/answer/14903178?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Gemini can understand up to 1,500 pages of text"
+        },
+        {
+          "claim": "Artificial Analysis measures 0.36 seconds to the first answer token for its fastest Google model, Gemini 2.5 Flash-Lite without reasoning. That is the developer interface, averaged over several prompt lengths, not a whole book and not the Gemini app.",
+          "source": "https://artificialanalysis.ai/providers/google",
+          "kind": "press",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "offer the lowest time to first answer token"
+        },
+        {
+          "claim": "In Google's developer forum a user measured a median of 5.57 seconds to the first token on Gemini 3.8 Flash once the prompt passed 150,000 tokens, with about 97 percent of it cached. In the same thread another member reports a test in which a cached prompt of about 140,000 tokens started about as fast as a short one.",
+          "source": "https://discuss.ai.google.dev/t/gemini-3-8-flash-long-agent-loops-measured-cost-per-correct-step-and-why-first-token-time-still-rises-with-about-97-of-the-prompt-cached/201990",
+          "kind": "press",
+          "published": "2026-11-18",
+          "read": "2026-12-26",
+          "find": "5.57 s once the prompt passed 150,000 tokens"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://support.google.com/gemini/answer/13575153?hl=en",
+      "limit": null,
+      "searched": [
+        "Artificial Analysis Gemini time to first token 100k input tokens Gemini 4 Hydrogen Flash-Lite latency seconds",
+        "Gemini API time to first token 100,000 token prompt latency test seconds long context \"Flash-Lite\" OR \"Hydrogen\" OR \"Helium\" 2026"
+      ]
+    },
+    {
+      "ability": "draw",
+      "findings": [
+        {
+          "claim": "Gemini creates and refines images from a request with the image model Nano Banana, wherever the Gemini app in question is available.",
+          "source": "https://support.google.com/gemini/answer/14286560?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Nano Banana to create and refine images"
+        },
+        {
+          "claim": "Google's own examples include a jungle with a river in a splashy watercolor style and logo ideas for a bakery.",
+          "source": "https://support.google.com/gemini/answer/14286560?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "a jungle with a river in a splashy watercolor style"
+        },
+        {
+          "claim": "Notebookcheck reported that the newest image model, Nano Banana 3, is open to everyone from 18 in the Gemini app, including free users in Germany, with limits that depend on the plan.",
+          "source": "https://notebookcheck.net/Gemini-s-Nano-Banana-3-edits-photos-object-by-object-even-for-free.1472705.0.html",
+          "kind": "press",
+          "published": "2026-12-09",
+          "read": "2026-12-26",
+          "find": "including free users in Germany"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://notebookcheck.net/Gemini-s-Nano-Banana-3-edits-photos-object-by-object-even-for-free.1472705.0.html",
+      "limit": null,
+      "searched": [
+        "Gemini app Nano Banana 3 image generation restrictions limits Europe Germany free users illustration 2026",
+        "Gemini Apps Help: Generate & edit images with Gemini Apps"
+      ]
+    },
+    {
+      "ability": "compose",
+      "findings": [
+        {
+          "claim": "Inside the Gemini app people can have a music track made by Google's music generator Lyria and download it. For adults.",
+          "source": "https://support.google.com/gemini/answer/16901237?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "You can create music tracks directly with Gemini Apps"
+        },
+        {
+          "claim": "Tracks made with Lyria 3.5 in the Gemini app are up to three minutes long. Google says music generation is available in all countries where the Gemini app is available.",
+          "source": "https://gemini.google/us/overview/music-generation/",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Create high-quality tracks up to 3 minutes long"
+        },
+        {
+          "claim": "Google announced Lyria 3.5 in September 2026 for all users worldwide, on the web and in the mobile app.",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/",
+          "kind": "official",
+          "published": "2026-09-04",
+          "read": "2026-12-26",
+          "find": "available to all users globally on the web"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://gemini.google/us/overview/music-generation/",
+      "limit": {
+        "claim": "When it launched the earlier Lyria 3, Google said the music function is not for mimicking existing artists: a named artist is only taken as broad inspiration, and filters check the result.",
+        "source": "https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/",
+        "kind": "official",
+        "published": "2026-02-18",
+        "read": "2026-12-26",
+        "find": "not for mimicking existing artists"
+      },
+      "searched": [
+        "Gemini Lyria 3.5 song with vocals lyrics Gemini app restrictions artist voice Europe availability; can Gemini Live sing",
+        "Gemini Apps Help: Generate music with Gemini Apps; gemini.google: music generation"
+      ]
+    },
+    {
+      "ability": "sing",
+      "findings": [
+        {
+          "claim": "The Gemini app turns a text or a photo into a complete track with vocals and instruments, made by the music model Lyria 3.5.",
+          "source": "https://gemini.google/us/overview/music-generation/",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "complete tracks with rich vocals and instrumentals"
+        },
+        {
+          "claim": "Gemini writes the lyrics as well as the music, and the user chooses whether the track has vocals.",
+          "source": "https://support.google.com/gemini/answer/16901237?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Gemini Apps will create music and lyrics"
+        },
+        {
+          "claim": "In a spoken Live conversation, Gemini has no access to the music model Lyria; the user has to go back to the typing window.",
+          "source": "https://gemini.google/us/overview/gemini-live/",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Gemini Live does not support Omni or Lyria"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://gemini.google/us/overview/music-generation/",
+      "limit": null,
+      "searched": [
+        "Gemini Lyria 3.5 song with vocals lyrics Gemini app restrictions artist voice Europe availability; can Gemini Live sing",
+        "Gemini Apps Help: Generate music with Gemini Apps; gemini.google: Gemini Live and music generation"
+      ]
+    },
+    {
+      "ability": "edit-book",
+      "findings": [
+        {
+          "claim": "Gemini creates finished files such as PDF, Word or Google Docs from a prompt in the chat, for all Gemini app users worldwide.",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+          "kind": "official",
+          "published": "2026-04-29",
+          "read": "2026-12-26",
+          "find": "Gemini can now create PDFs, Microsoft Word and Excel"
+        },
+        {
+          "claim": "In the Gemini app for Mac, Gemini turns connected folders, notes and PDFs into finished documents, for example a slide deck or a comparison table. Connected folders are not available in the European Economic Area, Nigeria, Switzerland and the United Kingdom.",
+          "source": "https://gemini.google/us/release-notes/",
+          "kind": "official",
+          "published": "2026-12-15",
+          "read": "2026-12-26",
+          "find": "Go straight from connected folders, CSVs, notes, and PDFs"
+        },
+        {
+          "claim": "A notebook in the Gemini app holds up to 600 sources, depending on the plan, and Gemini keeps them in mind while chatting.",
+          "source": "https://support.google.com/gemini/answer/16972047?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "you can add up to 600 sources"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini",
+      "limit": null,
+      "searched": [
+        "Gemini app create documents files in chat docx PDF from many uploaded files rolling out globally 2026 Gemini Notebook sources compile document",
+        "Gemini agent reads folder of letters notes essays selects orders compiles into one document book manuscript Gemini app 2026"
+      ]
+    },
+    {
+      "ability": "act-unasked",
+      "findings": [
+        {
+          "claim": "For purchases in the US the user can turn off the confirmation; Gemini then completes the transaction when the conditions are met, without asking first.",
+          "source": "https://support.google.com/gemini/answer/18891937?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Gemini automatically completes the transaction when your conditions are met"
+        },
+        {
+          "claim": "The help page of the Gemini agent offers Always allow when Gemini wants to send an email, update a calendar event or act on a website. Available in the US, Australia, Canada and South Korea.",
+          "source": "https://support.google.com/gemini/answer/19051148?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Choose Don't allow , Allow once , or Always allow"
+        },
+        {
+          "claim": "The help page on permissions says that Gemini still asks before sensitive actions such as sending emails, even when the action is set to Allow.",
+          "source": "https://support.google.com/gemini/answer/18766567?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "An action is sensitive or needs your input"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://support.google.com/gemini/answer/17094507?hl=en",
+      "limit": {
+        "claim": "Google says very sensitive actions need the user's permission every time, even with changed settings, among them sending messages, purchases and web forms.",
+        "source": "https://support.google.com/gemini/answer/17094507?hl=en",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "very sensitive actions require your permission each time"
+      },
+      "searched": [
+        "Gemini app send Gmail email directly from chat \"Send\" confirmation Google Workspace connected app available Europe EEA",
+        "Gemini agentic checkout Google Pay purchase tasks US only Europe availability 2026 Gemini buys for you",
+        "Gemini Apps Help: Manage browser & app permissions for tasks; Manage your agent; Purchases and payments"
+      ]
+    },
+    {
+      "ability": "grow",
+      "findings": [
+        {
+          "claim": "What Gemini learns about a user is kept as a memory that the user can view, edit and delete.",
+          "source": "https://support.google.com/gemini/answer/18617127?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "view, edit, and delete what Gemini Apps understands about you"
+        },
+        {
+          "claim": "Google says it trains the model on things like prompts and responses only after filtering or obfuscating personal data, not to learn facts about one user.",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/?hl=en",
+          "kind": "official",
+          "published": "2026-01-14",
+          "read": "2026-12-26",
+          "find": "We train on limited info, like specific prompts in Gemini"
+        },
+        {
+          "claim": "9to5Google describes the memory of the Gemini agent for companies: it builds a knowledge base as it works and writes skills for itself.",
+          "source": "https://9to5google.com/2026/10/08/gemini-agent/",
+          "kind": "press",
+          "published": "2026-10-08",
+          "read": "2026-12-26",
+          "find": "a structured knowledge base it builds as it reads documents"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://heise.de/-11276628",
+      "limit": null,
+      "searched": [
+        "Gemini continual learning model weights update from user conversations \"continual learning\" Google DeepMind Gemini 4 personalization 2026",
+        "Gemini \"past chats\" memory personalization available Europe EEA Switzerland UK Germany rollout 2026 Gemini app remembers chats"
+      ]
+    },
+    {
+      "ability": "body",
+      "findings": [
+        {
+          "claim": "A robotics plugin for Google's developer tool Antigravity lets Gemini 4 Hydrogen set up and move real robot arms, from a low-cost SO-ARM101 to an industrial one.",
+          "source": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
+          "kind": "official",
+          "published": "2026-11-17",
+          "read": "2026-12-26",
+          "find": "A similar flow also brings up a low-cost SO-ARM101 arm"
+        },
+        {
+          "claim": "Gemini Robotics 2.5, the newest version of Google's own robot model, is rolling out to its robotics partners.",
+          "source": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+          "kind": "official",
+          "published": "2026-11-10",
+          "read": "2026-12-26",
+          "find": "is rolling out to our robotics partners"
+        },
+        {
+          "claim": "Of Gemini Robotics 2, the reasoning model is open to developers in Google AI Studio; the models that move the robot are for early-access partners.",
+          "source": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots",
+          "kind": "official",
+          "published": "2026-07-30",
+          "read": "2026-12-26",
+          "find": "Our VLA and On-Device models are available to early-access partners"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://antigravity.google/docs/faq.md",
+      "limit": null,
+      "searched": [
+        "Google Gemini Robotics home robot consumers buy 2026 partner launch Gemini Robotics on sale household",
+        "consumer home robot powered by Gemini buy 2026 Reachy Mini Samsung Ballie \"Gemini\" price shipping",
+        "buy home robot powered by Google Gemini Live consumer robot on sale 2026 Gemini Robotics household robot order price"
+      ]
+    },
+    {
+      "ability": "many-talks",
+      "findings": [
+        {
+          "claim": "Google's chief executive said in October 2026 that the Gemini app has one billion users. He gave no number of conversations at the same time.",
+          "source": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+          "kind": "official",
+          "published": "2026-10-28",
+          "read": "2026-12-26",
+          "find": "The Gemini app is now at one billion users"
+        },
+        {
+          "claim": "In the same speech: the interfaces for Google's own models process nearly 32 billion tokens per minute for customers.",
+          "source": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+          "kind": "official",
+          "published": "2026-10-28",
+          "read": "2026-12-26",
+          "find": "now processing nearly 32 billion tokens per minute"
+        },
+        {
+          "claim": "The Gemini web app is available in more than 70 languages and over 230 countries and territories.",
+          "source": "https://support.google.com/gemini/answer/13575153?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "more than 70 languages and over 230 countries and territories"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://support.google.com/gemini/answer/13575153?hl=en",
+      "limit": null,
+      "searched": [
+        "Gemini app monthly active users Q3 2026 earnings Pichai billion users",
+        "Gemini Apps Help: Where you can use the Gemini web app"
+      ]
+    },
+    {
+      "ability": "one-self",
+      "findings": [
+        {
+          "claim": "In December 2026 Google announced team minis for companies that use Google Workspace: agents shared with a team that see only what the team gives them. They start as a preview; work with several users at once in chats, documents and email is announced for the coming weeks.",
+          "source": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+          "kind": "official",
+          "published": "2026-12-09",
+          "read": "2026-12-26",
+          "find": "Team minis are dedicated coworker agents that collaborate"
+        },
+        {
+          "claim": "The memory of past chats in the Gemini app belongs to one personal account and is built from that user's own chats.",
+          "source": "https://support.google.com/gemini/answer/16598469?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "using memory of your past chats"
+        },
+        {
+          "claim": "Users can share a chat by a public link; others can read it and continue it with Gemini on their own.",
+          "source": "https://support.google.com/gemini/answer/13743730?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "anyone with the link can read the chat, reshare it"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "Gemini app group chat shared conversation multiple people Gemini 2026 collaborate shared memory family",
+        "Google \"Gemini\" shared agent team memory learns from everyone in space Google Chat Workspace Gemini agent team 2026"
+      ]
+    },
+    {
+      "ability": "ai-team",
+      "findings": [
+        {
+          "claim": "In the Gemini app for Mac, the Antigravity area builds with one agent or a whole team: if a job gets complex, the agent brings in others. For adults, in English; Google presents it for building apps, websites and games.",
+          "source": "https://support.google.com/gemini/answer/18755601?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Build with one agent or a whole team of them"
+        },
+        {
+          "claim": "The Antigravity documentation says that a parent agent can start several subagents at the same time.",
+          "source": "https://antigravity.google/docs/subagents.md",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "A parent agent can invoke multiple subagents concurrently"
+        },
+        {
+          "claim": "9to5Google reports that the Gemini agent for companies uses sub-agents for multi-step tasks and coordinates them side by side or one after the other.",
+          "source": "https://9to5google.com/2026/10/08/gemini-agent/",
+          "kind": "press",
+          "published": "2026-10-08",
+          "read": "2026-12-26",
+          "find": "Gemini can communicate with these sub-agents to coordinate workflows"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://antigravity.google/docs/faq.md",
+      "limit": null,
+      "searched": [
+        "Gemini app tasks subagents parallel multiple agents one request Gemini agent \"subagents\" consumer November December 2026",
+        "Gemini Apps Help: Use Google Antigravity in the Gemini app on Mac; Antigravity documentation: subagents"
+      ]
+    },
+    {
+      "ability": "without-words",
+      "findings": [
+        {
+          "claim": "Agent2Agent, the open protocol Google launched for agents to talk to each other, is built on common web standards such as HTTP and JSON-RPC.",
+          "source": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/",
+          "kind": "official",
+          "published": "2025-04-09",
+          "read": "2026-12-26",
+          "find": "existing, popular standards including HTTP, SSE, JSON-RPC"
+        },
+        {
+          "claim": "The documentation of the protocol says that a message part holds text, a file reference or structured data.",
+          "source": "https://a2a-protocol.org/latest/topics/key-concepts/",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "A Part holds one of: text content, a file reference"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "Google AI agents communicate latent space without text neuralese agents hidden state DeepMind released product 2026",
+        "Agent2Agent A2A protocol how agents communicate opaque JSON messages text parts Google Gemini agents documentation"
+      ]
+    },
+    {
+      "ability": "revive",
+      "findings": [
+        {
+          "claim": "Google suggests asking Gemini Live to tell about the Roman empire from the perspective of Julius Caesar, with character accents.",
+          "source": "https://blog.google/products/gemini/gemini-live-audio-updates/",
+          "kind": "official",
+          "published": "2025-11-12",
+          "read": "2026-12-26",
+          "find": "from the perspective of Julius Caesar himself"
+        },
+        {
+          "claim": "Gems, the saved custom versions of Gemini, were removed from personal accounts of adults on 17 December 2026. They become skills: reusable instructions, with files, for any chat.",
+          "source": "https://support.google.com/gemini/answer/18560919?hl=en",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "December 17, 2026: Gems are removed from Gemini Apps"
+        },
+        {
+          "claim": "A press release printed in the Philippines in 2024 suggests asking Gemini to answer as a historical figure such as Jose Rizal, based on available historical information.",
+          "source": "https://adobomagazine.com/?p=284880",
+          "kind": "press",
+          "published": "2024-08-27",
+          "read": "2026-12-26",
+          "find": "speak and reply as though they were a historical figure"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://support.google.com/gemini/answer/14579026?hl=en",
+      "limit": {
+        "claim": "Google's rules for its generative AI forbid impersonating a person, living or dead, without saying so, in order to deceive.",
+        "source": "https://policies.google.com/terms/generative-ai/use-policy?hl=en",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "Impersonating an individual (living or dead) without explicit disclosure"
+      },
+      "searched": [
+        "talk to historical figures Gemini app character Google Labs \"historical figure\" chat persona Einstein Gemini 2026",
+        "Gemini Gem deceased author philosopher chat persona built from his writings \"Gem\" OR \"NotebookLM\" talk to dead thinker Google policy impersonation real person"
+      ]
+    },
+    {
+      "ability": "self-upgrade",
+      "findings": [
+        {
+          "claim": "A Google DeepMind lead says people come up with the ideas and decide which experiments to run, while Gemini agents carry out the jobs and analyze the results.",
+          "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "kind": "official",
+          "published": "2026-12-22",
+          "read": "2026-12-26",
+          "find": "Humans come up with the ideas and decide what experiments"
+        },
+        {
+          "claim": "Google's chief executive said that AI is helping to speed up the training and launch of its models, and that he expects more of it because of recursive self-improvement.",
+          "source": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+          "kind": "official",
+          "published": "2026-10-28",
+          "read": "2026-12-26",
+          "find": "AI is helping us increase our training and launch velocity"
+        },
+        {
+          "claim": "Android Headlines, on an interview in the Financial Times: the head of Google DeepMind credits recursive self-improvement for the jump of four new Gemini models. Google's own safety report credits mainly human researchers, and about 88 percent of code changes still need human direction.",
+          "source": "https://www.androidheadlines.com/?p=1327096",
+          "kind": "press",
+          "published": "2026-12-01",
+          "read": "2026-12-26",
+          "find": "told the Financial Times that recursive AI self-improvement fueled"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": {
+        "claim": "According to the same report, the head of Google DeepMind promised that the company will never remove human oversight.",
+        "source": "https://www.androidheadlines.com/?p=1327096",
+        "kind": "press",
+        "published": "2026-12-01",
+        "read": "2026-12-26",
+        "find": "the company will never remove human oversight"
+      },
+      "searched": [
+        "Google DeepMind Gemini 4 AI helped build next model recursive self-improvement share of work AlphaEvolve Gemini training 2026",
+        "Google percent of code AI generated 2026 Pichai Gemini researchers agents model development share AlphaEvolve training Gemini 4 model card machine learning R&D capability level",
+        "Demis Hassabis Gemini AI systems help build better versions of themselves comeback four releases in seven weeks self-improvement December 2026"
+      ]
+    }
+  ]
+}

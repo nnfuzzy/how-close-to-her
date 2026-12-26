@@ -1,0 +1,938 @@
+{
+  "provider": "anthropic",
+  "rules_version": 1,
+  "closing_date": "2026-12-26",
+  "entries": [
+    {
+      "ability": "talk",
+      "findings": [
+        {
+          "claim": "Anthropic describes Claude's voice mode as turn-based: Claude listens, pauses to think and then answers.",
+          "source": "https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode",
+          "kind": "official",
+          "published": "2026-07-23",
+          "read": "2026-12-26",
+          "find": "Voice mode takes turns, meaning Claude listens, pauses to think"
+        },
+        {
+          "claim": "Anthropic says the user can interrupt Claude in the middle of a sentence in voice mode.",
+          "source": "https://academy.claude.com/tutorials/how-to-choose-between-voice-mode-and-dictation",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "You can interrupt Claude mid-sentence when"
+        },
+        {
+          "claim": "Voice mode is on all plans, Free included, in the phone apps, the desktop app and on the web; languages other than English are in beta.",
+          "source": "https://support.claude.com/en/articles/11101966-using-voice-mode",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Languages other than English are in beta"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Claude Duet voice call \"call\" talk live camera screen share iPhone Anthropic Duet calls feature",
+        "Claude voice mode speech-to-text transcript tone of voice emotion native audio Anthropic full-duplex",
+        "Anthropic changelog, April to December 2026, entries on voice"
+      ]
+    },
+    {
+      "ability": "mood",
+      "findings": [
+        {
+          "claim": "What the user says to Claude in voice mode or dictation is converted to text, and the recording is deleted by default.",
+          "source": "https://support.claude.com/en/articles/17644704-share-your-voice-recordings-with-anthropic",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Your speech is converted to text, the recording is deleted"
+        },
+        {
+          "claim": "The developer documentation lists text and images as the input of all current Claude models and names no audio input.",
+          "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "All current models support text and image input"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Claude voice mode speech-to-text transcript tone of voice emotion \"Claude\" cannot hear tone native audio Anthropic full-duplex",
+        "Claude voice mode detects emotion or tone of voice, Anthropic audio model speech-to-speech, December 2026",
+        "Voice mode help article, read for tone, emotion and mood: nothing said about them"
+      ]
+    },
+    {
+      "ability": "sort-mail",
+      "findings": [
+        {
+          "claim": "With the Gmail connector, on every plan including Free, Claude can label email, move it to Trash or mark it as spam.",
+          "source": "https://claude.com/docs/connectors/google/gmail",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "move it to Trash, or mark it as spam"
+        },
+        {
+          "claim": "Anthropic's own example has Claude in Chrome, on paid plans, scan a Gmail inbox, list 847 promotional emails by sender and offer to delete them all.",
+          "source": "https://academy.claude.com/use-cases/clean-up-promotional-emails",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Ready to delete all 847"
+        },
+        {
+          "claim": "The Gmail connector's listing names tools for labelling and trashing whole threads and for creating filters; no tool called archive is among those shown.",
+          "source": "https://claude.com/marketplace/connectors/gmail",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "label_message label_thread list_drafts list_filters list_labels"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": {
+        "claim": "In Anthropic's inbox clean-up example, Claude is told to wait for the user's approval before it deletes the flagged emails.",
+        "source": "https://academy.claude.com/use-cases/clean-up-promotional-emails",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "wait for your approval before deleting them"
+      },
+      "searched": [
+        "support.claude.com Gmail connector Claude send email archive label delete messages actions",
+        "Claude Duet proactive agent Anthropic checks email calendar texts you countries availability help center",
+        "Claude Academy use cases on email"
+      ]
+    },
+    {
+      "ability": "proofread",
+      "findings": [
+        {
+          "claim": "The documentation of the Word add-in gives checking a document for spelling, grammar and punctuation as an example request.",
+          "source": "https://claude.com/docs/office-agents/word",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Proofread for spelling, grammar, and punctuation."
+        },
+        {
+          "claim": "In Word, on Pro, Max, Team and Enterprise plans, Claude's edits can come back as tracked changes that the user accepts or rejects one by one.",
+          "source": "https://claude.com/changelog/claude-for-word-redlining",
+          "kind": "official",
+          "published": "2026-12-16",
+          "read": "2026-12-26",
+          "find": "each edit Claude makes comes back as a tracked change"
+        },
+        {
+          "claim": "In Claude Docs, on all plans including Free, the user can ask for changes such as a tighter introduction, and Claude edits the document and says what it changed.",
+          "source": "https://support.claude.com/en/articles/16923645-get-started-with-claude-docs",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude edits the doc and tells you what changed"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Claude proofread edit text writing assistant Anthropic use case \"proofread\" claude.com Claude for Word tracked changes grammar",
+        "Claude for Word documentation, read for spelling, grammar and proofreading",
+        "Claude Academy use cases and tutorials on editing and writing"
+      ]
+    },
+    {
+      "ability": "speaks-first",
+      "findings": [
+        {
+          "claim": "Claude Duet, on Pro, Max, Ultra and Team plans outside the EEA, the UK and Switzerland, checks connected email and calendar and picks up tasks without being asked.",
+          "source": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "kind": "official",
+          "published": "2026-12-10",
+          "read": "2026-12-26",
+          "find": "picks up tasks without waiting to be asked"
+        },
+        {
+          "claim": "Anthropic says Claude Duet writes to the user first, in one continuous thread.",
+          "source": "https://claude.com/product/claude-duet",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude messages you first, in one continuous thread"
+        },
+        {
+          "claim": "Claude Duet looks at the connected apps every few hours during the day and follows up on threads that have gone quiet.",
+          "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "it checks your connected apps every few hours"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+      "limit": null,
+      "searched": [
+        "Claude Duet Anthropic voice what is it launch December 2026",
+        "Claude Duet proactive agent Anthropic checks email calendar texts you countries availability help center"
+      ]
+    },
+    {
+      "ability": "live-camera",
+      "findings": [
+        {
+          "claim": "The Claude phone apps take pictures from the camera, the photo library or files as attachments to a chat.",
+          "source": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "choose \"Camera,\" \"Photos,\" or \"Files"
+        },
+        {
+          "claim": "The developer documentation lists text and images as the input of all current Claude models and names no video input.",
+          "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "All current models support text and image input"
+        },
+        {
+          "claim": "A comparison by Krater, a company that sells a rival voice mode, found no camera or screen sharing in Anthropic's article on voice mode.",
+          "source": "https://krater.ai/blog/chatgpt-voice-vs-gemini-live-vs-claude-voice-vs-krater",
+          "kind": "press",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "voice mode article does not mention camera or screen"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Claude app live camera video during voice mode \"Claude\" sees through camera real time 2026",
+        "voice assistants compared December 2026 Claude voice mode lacks live video camera screen sharing ChatGPT Voice Gemini Live comparison",
+        "Claude app review \"live video\" OR \"live camera\" missing Claude voice mode photos only 2026"
+      ]
+    },
+    {
+      "ability": "worn",
+      "findings": [
+        {
+          "claim": "Claude has an app for Apple Watch, on all plans, for spoken conversations from the wrist; the article mentions no camera.",
+          "source": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Talk with Claude from your wrist"
+        },
+        {
+          "claim": "The watch app works without the iPhone nearby when the watch is on Wi-Fi or a cellular network.",
+          "source": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Your watch works without your iPhone nearby"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Claude smart glasses Anthropic app Meta Ray-Ban OR Even Realities OR Android XR Claude on glasses 2026",
+        "Claude app glasses Mentra OR Rokid OR \"Even G2\" OR Vuzix OR Brilliant smart glasses assistant",
+        "Anthropic changelog, April to December 2026, entries on devices"
+      ]
+    },
+    {
+      "ability": "send-mail",
+      "findings": [
+        {
+          "claim": "With the Google connectors, which an owner must enable on some Team and Enterprise plans, Claude can send, reply to and forward emails from the user's Gmail account.",
+          "source": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Send, reply to, and forward emails from Gmail"
+        },
+        {
+          "claim": "The Gmail connector's documentation lists drafting, sending, replying and forwarding on every plan, Free included.",
+          "source": "https://claude.com/docs/connectors/google/gmail",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "draft, send, reply to, forward, and label email"
+        },
+        {
+          "claim": "Claude Duet, not offered in the EEA, sends emails from connected accounts with the user's approval, but no text messages to other people.",
+          "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "send text messages to other people"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": {
+        "claim": "Outside Auto mode, Claude asks for approval by default before each email it sends, replies to or forwards.",
+        "source": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "Claude asks for your approval before each of these actions"
+      },
+      "searched": [
+        "support.claude.com Gmail connector Claude send email archive label delete messages actions",
+        "support.claude.com Claude Duet help center article availability approvals voice calls phone standing rule send email without asking"
+      ]
+    },
+    {
+      "ability": "book-table",
+      "findings": [
+        {
+          "claim": "In a PCWorld test in April 2026, Claude found free tables through the Resy connector but told the writer to finish the reservation on Resy.",
+          "source": "https://www.pcworld.com/article/3123989/i-asked-ai-to-book-dinner-it-made-me-want-to-use-the-app-instead.html",
+          "kind": "press",
+          "published": "2026-04-29",
+          "read": "2026-12-26",
+          "find": "not able to complete the booking on your behalf"
+        },
+        {
+          "claim": "Resy's listing in Claude's directory, for restaurants across the United States, promises that users can secure a table, without saying who completes the booking.",
+          "source": "https://claude.com/marketplace/connectors/resy",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "secure a table in seconds"
+        },
+        {
+          "claim": "For websites without a connector, Claude Duet, not offered in the EEA, uses its own cloud browser, where the user can take over a step; no restaurant example is given.",
+          "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude Duet uses its own browser in the cloud"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://claude.com/marketplace/connectors/resy",
+      "limit": {
+        "claim": "Anthropic says Claude is designed to check with the user before it books or buys something through a connector.",
+        "source": "https://claude.com/blog/connectors-for-everyday-life",
+        "kind": "official",
+        "published": "2026-04-23",
+        "read": "2026-12-26",
+        "find": "before it books or purchases something on your behalf"
+      },
+      "searched": [
+        "Claude Duet Link Stripe purchase buy restaurant reservation OpenTable Resy Claude connector book table",
+        "Claude Duet restaurant reservation booked browser review \"Duet\" book dinner hands-on December 2026",
+        "Claude connectors Resy OpenTable Booking.com everyday apps Claude completes reservation \"book\" confirm Anthropic blog 2026"
+      ]
+    },
+    {
+      "ability": "buy-gift",
+      "findings": [
+        {
+          "claim": "Claude Duet, on Pro, Max and Ultra plans in the US, Brazil, Canada, Japan, Mexico and Singapore, finds an item and pays with Stripe's Link once the user approves.",
+          "source": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude Duet finds the item and asks you to approve"
+        },
+        {
+          "claim": "Outside Claude Duet, the browser extension Claude in Chrome, on paid plans, is not allowed to make purchases, whatever permissions the user gives.",
+          "source": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Making purchases or financial transactions"
+        },
+        {
+          "claim": "An Anthropic guide has Claude suggest gifts for each person and look for specific products nearby; it also names Claude in Chrome for buying them, which the permissions guide rules out.",
+          "source": "https://academy.claude.com/use-cases/thoughtful-gift-giving-with-claude",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "use Claude in Chrome to buy, book pickup"
+        }
+      ],
+      "eu": "no",
+      "eu_source": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+      "limit": {
+        "claim": "Claude Duet is designed to ask before each purchase and pays with Link only after the user approves the maximum amount.",
+        "source": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "Claude Duet is designed to ask you before each purchase"
+      },
+      "searched": [
+        "Claude Duet Link Stripe purchase buy restaurant reservation OpenTable Resy Claude connector book table",
+        "Help articles on paying with Link and Shop Pay in Claude Duet and on permissions in Claude in Chrome",
+        "Claude Academy use cases on gifts and shopping"
+      ]
+    },
+    {
+      "ability": "memory",
+      "findings": [
+        {
+          "claim": "With memory on, Claude saves topics on its own while the user chats and does not need to be told to remember.",
+          "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude saves memory as a set of individual topics"
+        },
+        {
+          "claim": "Claude can bring up saved memory that fits a new message by itself; this is rolling out gradually on Pro, Max and Ultra plans.",
+          "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude can automatically find the saved memory"
+        },
+        {
+          "claim": "On paid plans Claude can also search the full earlier chats for details, and the help page describes this as something the user prompts.",
+          "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Simply ask Claude to find what you discussed before"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": {
+        "claim": "By default Claude does not store topics about sensitive matters such as health, religion or politics; the user can switch this on.",
+        "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "Claude does not store topics related to personal"
+      },
+      "searched": [
+        "Claude chat search and memory help article",
+        "Anthropic changelog, April to December 2026, entries on memory"
+      ]
+    },
+    {
+      "ability": "fast-reading",
+      "findings": [
+        {
+          "claim": "On paid plans the current Claude models take 500,000 to 1 million tokens in one chat, and older ones 200,000, which Anthropic puts at about 500 pages or more.",
+          "source": "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "about 500 pages of text or more"
+        },
+        {
+          "claim": "A PDF uploaded to a chat may have up to 1,000 pages; above 100 pages Claude reads only its text.",
+          "source": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude processes text only"
+        },
+        {
+          "claim": "Our own calculation from Epoch AI's fitted lines, measured through the API with reasoning off, gives about 2.2 seconds to the first token for the older Sonnet 5 and 4.4 for Opus 5 at 130,000 tokens, taken here as a book of 300 pages.",
+          "source": "https://epoch.ai/publications/long-context-latency-scaling-gpt-vs-claude",
+          "kind": "press",
+          "published": "2026-09-08",
+          "read": "2026-12-26",
+          "find": "Sonnet 0.4890 12.9376 0.3044"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Claude Opus 5.6 Sonnet 5.6 Haiku 5.5 time to first token latency 100k input tokens long prompt benchmark Artificial Analysis",
+        "Artificial Analysis page on Claude Haiku 5.5, read for time to first token",
+        "Help articles on context window and file upload"
+      ]
+    },
+    {
+      "ability": "draw",
+      "findings": [
+        {
+          "claim": "Anthropic's help page says Claude does not generate photos or illustrations the way image generators do.",
+          "source": "https://support.claude.com/en/articles/9002504-can-claude-produce-images",
+          "kind": "official",
+          "published": "2026-03-16",
+          "read": "2026-12-26",
+          "find": "generate photos or illustrations the way image-generation tools do"
+        },
+        {
+          "claim": "Claude builds diagrams, charts and interactive visuals from HTML and SVG, in beta on the web and in the desktop app.",
+          "source": "https://support.claude.com/en/articles/9002504-can-claude-produce-images",
+          "kind": "official",
+          "published": "2026-03-16",
+          "read": "2026-12-26",
+          "find": "build diagrams, charts, and interactive visuals directly"
+        },
+        {
+          "claim": "TestingCatalog reports that the connector of another company, ElevenLabs, makes images inside a Claude chat; its listing in Claude's own directory describes only voice agents.",
+          "source": "https://www.testingcatalog.com/elevenlabs-mcp-can-now-generate-voice-music-images-video/",
+          "kind": "press",
+          "published": "2026-09-14",
+          "read": "2026-12-26",
+          "find": "sound effects, images, and video inside the conversation"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Anthropic Claude native image generation December 2026 illustrations \"Claude\" can now create images",
+        "Claude generate music audio song Suno OR Udio OR ElevenLabs connector Claude marketplace 2026 sing",
+        "Anthropic changelog, April to December 2026, entries on images"
+      ]
+    },
+    {
+      "ability": "compose",
+      "findings": [
+        {
+          "claim": "Suno, another company, offers a tool that makes songs from within Claude; it is a beta with early-access sign-up and needs a Suno account.",
+          "source": "https://www.musicbusinessworldwide.com/sunos-new-mcp-tool-lets-users-make-songs-inside-chatgpt-claude-and-gemini-as-its-developer-api-gets-a-sign-in-portal-but-remains-in-beta",
+          "kind": "press",
+          "published": "2026-10-30",
+          "read": "2026-12-26",
+          "find": "access to the beta through an early-access sign-up"
+        },
+        {
+          "claim": "TestingCatalog reports that the connector of another company, ElevenLabs, makes music inside a Claude chat; its listing in Claude's own directory describes only voice agents.",
+          "source": "https://www.testingcatalog.com/elevenlabs-mcp-can-now-generate-voice-music-images-video/",
+          "kind": "press",
+          "published": "2026-09-14",
+          "read": "2026-12-26",
+          "find": "so an AI assistant can produce speech, music"
+        },
+        {
+          "claim": "The developer documentation gives text as the output of all current Claude models and names no audio output.",
+          "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "text and image input, text output"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "Claude generate music audio song Suno OR Udio OR ElevenLabs connector Claude marketplace 2026 sing",
+        "ElevenLabs listing in Claude's directory, read for music and images",
+        "Anthropic Claude for creative work Ableton Splice Blender connectors official musicians compose MIDI Claude blog 2026",
+        "Anthropic changelog, April to December 2026, searched for music and song: no entry"
+      ]
+    },
+    {
+      "ability": "sing",
+      "findings": [
+        {
+          "claim": "With Suno's connector the user works out lyrics and style with Claude, and Suno, another company, generates the track; it is a beta with early-access sign-up.",
+          "source": "https://www.musicbusinessworldwide.com/sunos-new-mcp-tool-lets-users-make-songs-inside-chatgpt-claude-and-gemini-as-its-developer-api-gets-a-sign-in-portal-but-remains-in-beta",
+          "kind": "press",
+          "published": "2026-10-30",
+          "read": "2026-12-26",
+          "find": "develop lyrics and a musical style in conversation"
+        },
+        {
+          "claim": "The developer documentation gives text as the output of all current Claude models and names no audio output.",
+          "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "text and image input, text output"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "can Claude voice mode sing a song? Claude refuses to sing voice 2026",
+        "Claude generate music audio song Suno OR Udio OR ElevenLabs connector Claude marketplace 2026 sing",
+        "Voice mode help article, read for singing: nothing said about it"
+      ]
+    },
+    {
+      "ability": "edit-book",
+      "findings": [
+        {
+          "claim": "The help page of Claude Cowork, which is on all paid plans, names combining articles, papers and notes into coherent reports or summaries as an example task.",
+          "source": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "articles, papers, and notes into coherent reports"
+        },
+        {
+          "claim": "On Pro, Max and Ultra plans Claude can pull themes and quotes out of several texts; as a separate example, it hands back finished documents to download.",
+          "source": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "pull out the top themes, with a quote for each"
+        },
+        {
+          "claim": "On all plans Claude creates Word documents and PDF files that the user can download.",
+          "source": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Word documents, and PDF files that you can download"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Claude edit whole book manuscript compile letters into one document Claude Cowork Opus 5.6 author anthology test",
+        "Help articles on Cowork, on creating files and on file upload",
+        "Claude Academy use cases and tutorials on editing and writing"
+      ]
+    },
+    {
+      "ability": "act-unasked",
+      "findings": [
+        {
+          "claim": "With the Gmail connector in the Auto setting, Claude can send and change email without asking first.",
+          "source": "https://claude.com/docs/connectors/google/gmail",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude can send and change email without asking you first"
+        },
+        {
+          "claim": "On Pro, Max, Ultra and Team plans new conversations usually start in Auto, where an automated check runs before most actions.",
+          "source": "https://claude.com/docs/cowork/safety",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "new conversations usually start in Auto"
+        },
+        {
+          "claim": "In Claude Duet, not offered in the EEA, the user can set a standing rule once for the steps that need no asking.",
+          "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "set a standing rule by telling Claude Duet once"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": {
+        "claim": "Claude Duet is designed to ask before paying, even in a routine or when the user has set a rule.",
+        "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "designed to ask before paying, even in a routine"
+      },
+      "searched": [
+        "support.claude.com Claude Duet help center article availability approvals voice calls phone standing rule send email without asking",
+        "support.claude.com Gmail connector Claude send email archive label delete messages actions",
+        "Documentation on permission modes in Cowork"
+      ]
+    },
+    {
+      "ability": "grow",
+      "findings": [
+        {
+          "claim": "What carries over from one chat to the next is a set of saved topics that the user can read and edit.",
+          "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude saves memory as a set of individual topics"
+        },
+        {
+          "claim": "On Pro, Max and Ultra plans Claude reviews these notes in the background, links and merges them and moves outdated lines to a history.",
+          "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude reviews your memory in the background"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": {
+        "claim": "Anthropic uses consumer chats to improve its models only if the user allows it, opts in or a chat is flagged for safety review.",
+        "source": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
+        "kind": "official",
+        "published": "2026-03-16",
+        "read": "2026-12-26",
+        "find": "You choose to allow us to use your chats"
+      },
+      "searched": [
+        "Claude chat search and memory help article",
+        "Privacy Center article on the use of chats for model training",
+        "Anthropic changelog, April to December 2026, entries on memory and dreaming"
+      ]
+    },
+    {
+      "ability": "body",
+      "findings": [
+        {
+          "claim": "Universal Robots, a maker of factory robot arms, has used Anthropic's Model Hardware Standard, a research preview, to let AI agents program its robots.",
+          "source": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "kind": "official",
+          "published": "2026-12-16",
+          "read": "2026-12-26",
+          "find": "has used MHS to let AI agents program its robots"
+        },
+        {
+          "claim": "In an Anthropic experiment Claude Opus 4.7 operated a robot dog without human help, but still struggled to move a ball precisely.",
+          "source": "https://www.anthropic.com/research/project-fetch-phase-two",
+          "kind": "official",
+          "published": "2026-06-18",
+          "read": "2026-12-26",
+          "find": "mean that LLMs have now solved robotics"
+        },
+        {
+          "claim": "Anthropic's research found that current models cannot control humanoid robots without a separately trained control policy.",
+          "source": "https://www.anthropic.com/research/claude-plays-robotics",
+          "kind": "official",
+          "published": "2026-07-09",
+          "read": "2026-12-26",
+          "find": "cannot control humanoid robots without a pretrained policy"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": {
+        "claim": "Devices connected through the Model Hardware Standard get safety limits set for each device.",
+        "source": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "kind": "official",
+        "published": "2026-12-16",
+        "read": "2026-12-26",
+        "find": "with safety limits set for each device"
+      },
+      "searched": [
+        "Anthropic Claude robots Project Fetch robotics \"Claude\" controls robot dog humanoid partner 2026 home robot buy",
+        "Unitree OR Reachy OR robot vacuum \"Claude\" MCP control robot at home consumer robot powered by Anthropic Claude 2026"
+      ]
+    },
+    {
+      "ability": "many-talks",
+      "findings": [
+        {
+          "claim": "Similarweb estimates that the Claude phone apps had 157 million monthly active users in August 2026; it gives no number of simultaneous conversations.",
+          "source": "https://ppc.land/claude-gains-540-in-visits-with-0-46-from-paid-traffic-similarweb-finds/",
+          "kind": "press",
+          "published": "2026-09-25",
+          "read": "2026-12-26",
+          "find": "157 million monthly active users, up from 9.1 million"
+        },
+        {
+          "claim": "Inside Anthropic, the busiest single agents had conversations with hundreds of other agents and people in one day in October 2026.",
+          "source": "https://www.anthropic.com/institute/scaling-agents",
+          "kind": "official",
+          "published": "2026-12-15",
+          "read": "2026-12-26",
+          "find": "conversations with hundreds of other agents and people"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Claude monthly active users 2026 Anthropic S-1 consumer users million simultaneous conversations",
+        "Anthropic's S-1 filing, searched for numbers of users and conversations: none found",
+        "Anthropic Economic Index, December 2026 report and data release, searched for numbers of conversations"
+      ]
+    },
+    {
+      "ability": "one-self",
+      "findings": [
+        {
+          "claim": "In Claude Tag, for Slack on Team and Enterprise plans, memory belongs to the channel and not to one person.",
+          "source": "https://claude.com/docs/claude-tag/users/memory",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude Tag memory belongs to the channel, not to you"
+        },
+        {
+          "claim": "Notes that Claude Tag saves for the workspace in a public channel are read in every channel of that workspace.",
+          "source": "https://claude.com/docs/claude-tag/users/memory",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "it reads them in every channel in the workspace"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": {
+        "claim": "In a one-to-one direct message Claude Tag keeps separate notes for the conversation with that person.",
+        "source": "https://claude.com/docs/claude-tag/users/memory",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "Claude keeps separate notes for its conversation with you"
+      },
+      "searched": [
+        "Claude Tag shared memory team Slack channel remembers across people Anthropic help center memory scope",
+        "Claude chat search and memory help article, read for sharing between users"
+      ]
+    },
+    {
+      "ability": "ai-team",
+      "findings": [
+        {
+          "claim": "For complex tasks in Claude Cowork, on all paid plans, Claude may run several sub-agents at the same time and coordinate them.",
+          "source": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude may coordinate multiple sub-agents working simultaneously"
+        },
+        {
+          "claim": "In the new projects, a beta rolling out in stages with a waitlist, Claude splits a request into parallel threads in the cloud and reports what is done.",
+          "source": "https://support.claude.com/en/articles/9517075-what-are-projects",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "Claude breaks the work into parallel threads"
+        },
+        {
+          "claim": "Claude Code, aimed at developers, also has agent teams, experimental and off by default, whose lead assigns tasks and brings the results together.",
+          "source": "https://code.claude.com/docs/en/agent-teams",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "coordinating work, assigning tasks, and synthesizing results"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": null,
+      "searched": [
+        "Help articles on Cowork, on projects and on the joined Claude experience",
+        "Anthropic changelog, April to December 2026, entries on subagents and projects",
+        "AI agents communicate latent space without text Claude subagents messages natural language Anthropic"
+      ]
+    },
+    {
+      "ability": "without-words",
+      "findings": [
+        {
+          "claim": "In Claude Code's agent teams, an experimental developer feature that is off by default, agents write each other messages as plain text or in a structured format, stored in readable files.",
+          "source": "https://code.claude.com/docs/en/agent-teams",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "the message is plain text or a structured protocol message"
+        },
+        {
+          "claim": "The research organisation METR found that messages between Anthropic's internal agents often used jargon and terse language that was hard to interpret; customer products were not examined.",
+          "source": "https://analyticsindiamag.com/ai-news/anthropics-ai-agents-get-more-than-45-of-their-instructions-from-each-other",
+          "kind": "press",
+          "published": "2026-12-23",
+          "read": "2026-12-26",
+          "find": "the messages often used specialised jargon and terse language"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": {
+        "claim": "Claude's constitution says messages between agents should be ones that the humans in charge would approve of if they understood them fully.",
+        "source": "https://www.anthropic.com/constitution",
+        "kind": "official",
+        "published": null,
+        "read": "2026-12-26",
+        "find": "a good test is whether human principals would approve"
+      },
+      "searched": [
+        "AI agents communicate latent space without text Claude subagents messages natural language Anthropic activations agents exchange released product 2026",
+        "Anthropic Claude agents compressed OR unreadable OR encoded messages between agents, legible communication, multi-agent product 2026"
+      ]
+    },
+    {
+      "ability": "revive",
+      "findings": [
+        {
+          "claim": "In a Claude project, which free accounts can use too, the user can write lasting instructions, for example to answer from the perspective of a certain role.",
+          "source": "https://support.claude.com/en/articles/9517075-what-are-projects",
+          "kind": "official",
+          "published": null,
+          "read": "2026-12-26",
+          "find": "from the perspective of a specific role or industry"
+        },
+        {
+          "claim": "A newsletter for teachers from 2024 explains how users can build a historical figure such as John Adams themselves as a Claude project.",
+          "source": "https://agentsoflearning.substack.com/p/conversations-with-history-creating",
+          "kind": "press",
+          "published": "2024-12-22",
+          "read": "2026-12-26",
+          "find": "John Adams Historical Interaction"
+        }
+      ],
+      "eu": "yes",
+      "eu_source": "https://www.anthropic.com/supported-countries",
+      "limit": {
+        "claim": "Anthropic's usage policy forbids impersonating real people to mislead others, but allows clearly disclosed parody, satire and fiction.",
+        "source": "https://www.anthropic.com/legal/aup",
+        "kind": "official",
+        "published": "2026-12-08",
+        "read": "2026-12-26",
+        "find": "This does not prohibit clearly disclosed parody, satire, or fiction."
+      },
+      "searched": [
+        "Anthropic usage policy impersonation real person deceased Claude roleplay historical figure persona custom character Claude project",
+        "talk to dead historical figure Claude AI chatbot philosopher \"Claude\" persona Anthropic artifact OR project OR skill simulate Socrates OR \"Alan Watts\" OR Marx"
+      ]
+    },
+    {
+      "ability": "self-upgrade",
+      "findings": [
+        {
+          "claim": "Anthropic says that by late November 2026 Claude did most of the work from start to finish, with people supervising, in about half of its AI research and development.",
+          "source": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "kind": "official",
+          "published": "2026-12-21",
+          "read": "2026-12-26",
+          "find": "had risen to about half"
+        },
+        {
+          "claim": "Anthropic says that no area of its research is done fully autonomously.",
+          "source": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "kind": "official",
+          "published": "2026-12-21",
+          "read": "2026-12-26",
+          "find": "No area of our research is being done fully autonomously"
+        },
+        {
+          "claim": "Anthropic says that Claude wrote more than 80 percent of the code merged into its codebase as of May 2026.",
+          "source": "https://www.anthropic.com/institute/recursive-self-improvement",
+          "kind": "official",
+          "published": "2026-06-04",
+          "read": "2026-12-26",
+          "find": "more than 80% of the code we merge"
+        }
+      ],
+      "eu": "not found",
+      "eu_source": null,
+      "limit": null,
+      "searched": [
+        "Anthropic Claude wrote most of the code next model recursive self-improvement share of work Claude develops Claude 2026 anthropic.com",
+        "Anthropic \"led by Claude\" share of model research and development 26% August 2026 anthropic.com institute recursive self-improvement measurement update"
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes music, falls in love and finally leaves. This project checks, one ability at a time, what Claude, Gemini and ChatGPT can do of that today, and repeats the check every few months.
 
-**Status: private draft.** The rules and the list of abilities are fixed. The evidence is being collected. There are no grades yet.
+**Status: private draft.** The rules and the list of abilities are fixed. The evidence of the first round is in. There are no grades yet.
 
 ## How it works
 
@@ -21,5 +21,15 @@ Every ability has its own icon, so that you recognise it wherever it is mentione
 deno task check          # are all files complete and well-formed?
 deno task check --links  # also opens every source and looks for the phrase it is cited for
 ```
+
+## Grade a round
+
+```bash
+deno task grade 2026-12-26                  # what it would cost, asks nobody
+deno task grade 2026-12-26 --pay --max 15   # 15 dollars for all starts together; needs OPENROUTER_API_KEY
+deno task langsmith 2026-12-26 --send       # copies the votes to LangSmith, one experiment per judge; needs LANGSMITH_API_KEY
+```
+
+LangSmith is only a view. The votes, the reasons and the quotes are in `data/snapshots/<date>/grades.json`.
 
 This is a fan project. It has no connection to the makers of the film or to Anthropic, Google or OpenAI.
