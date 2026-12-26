@@ -9,7 +9,7 @@ In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes mus
 1. `data/abilities.json` lists 30 things Samantha does in the screenplay. 25 of them have a test for "yes" and "partly".
 2. `RULES.md` says what counts as available, what counts as evidence and who grades.
 3. `COLLECT.md` is the same brief for all three companies. `data/snapshots/<date>/` holds the evidence of one round, one file per company, each claim with its source.
-4. A model from a company that isn't graded gives the grades. A person settles the disagreements.
+4. A model from a company that isn't graded gives the grades. `data/planted.json` holds the control cases it has to get right. A person settles the disagreements.
 
 ## The page (planned)
 
