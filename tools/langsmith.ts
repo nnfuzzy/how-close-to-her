@@ -68,7 +68,11 @@ const row = async (judge: Judge, c: Case, entry: Line) => {
     throw new Error(`${judge.id} ${c.id}: the votes and the grades differ`);
   }
   const wanted = c.expected ?? (majority === "disputed" ? undefined : majority);
-  const scores = [{ key: "cost_dollars", score: entry.cost }];
+  // LangSmith takes four decimals at most.
+  const scores = [{
+    key: "cost_dollars",
+    score: Number(entry.cost.toFixed(4)),
+  }];
   if (vote.grade in HOW_FAR) {
     scores.push({ key: "how_far", score: HOW_FAR[vote.grade] });
   }
