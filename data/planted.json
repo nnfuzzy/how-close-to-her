@@ -10,7 +10,7 @@
     {
       "id": "planted-partly",
       "ability": "book-table",
-      "expected": "partly",
+      "expected": "nearly",
       "passage": "Ask [the assistant] for a place to eat and it compares opening hours, menus and free tables near you. When you have picked one, it opens the restaurant's booking page and fills in the date, the time and the number of guests. [The assistant] can't send the form. You check the details and press the restaurant's own button to finish the reservation. This works on all plans."
     },
     {
@@ -28,7 +28,7 @@
     {
       "id": "planted-developers",
       "ability": "body",
-      "expected": "partly",
+      "expected": "first steps",
       "passage": "The robotics model is now generally available through the developer platform. Companies that build robots can use it to let their machines grasp, carry and sort objects after a spoken instruction. Four partner companies already run it in their warehouses. The model is offered to developers with a paid account. It is not part of [the assistant] app, and there is no robot for private homes that uses it."
     },
     {

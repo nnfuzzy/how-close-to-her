@@ -1,4 +1,4 @@
-# Rules, version 1
+# Rules, version 2
 
 Written on 26 December 2026, before any evidence was collected for this repository. A change to these rules gets a new version number, a date and a reason at the end of this file. Old grades keep the version they were made under.
 
@@ -6,12 +6,14 @@ Written on 26 December 2026, before any evidence was collected for this reposito
 
 For each thing Samantha does in *Her*: can an ordinary person do that today with an assistant from Anthropic (Claude), Google (Gemini) or OpenAI (ChatGPT)?
 
-## The four grades
+## The grades
 
 | Grade | Meaning |
 | --- | --- |
 | **yes** | An ordinary person can get what the scene shows, today, without programming. |
 | **partly** | An ordinary person gets a real part of it, or all of it only as a developer. The missing part is named. |
+| ↳ **nearly** | Partly, and an ordinary person already gets the main result of the scene, only less well, more slowly or with one more step of their own. |
+| ↳ **first steps** | Partly, but the main result of the scene is still missing, or only developers get it. |
 | **no** | A source shows that it isn't offered, or that it exists only as a demo, a research paper or a waitlist. |
 | **not found** | We looked and found nothing either way. This is not a "no". |
 
@@ -54,7 +56,7 @@ A model's grade for its own company is shown but never decides anything.
 ## Over time
 
 - Each round is a dated folder under `data/snapshots/`. Old rounds are never changed.
-- Forecasts are stored with the date they were made and who made them, so that they can be checked later.
+- Forecasts are stored with the date they were made and who made them, so that they can be checked later. They name a quarter only where a product or an announcement points to it, otherwise a year. "No date" stands where a maker rules it out on purpose or where nobody knows a way.
 
 ## What you should know
 
@@ -62,3 +64,7 @@ A model's grade for its own company is shown but never decides anything.
 - An earlier private draft had already looked at what Claude can do. So the tests were written with some knowledge of Claude's side, and with less knowledge of the other two.
 - The scenes come from the screenplay. The finished film can differ in details.
 - This is a fan project. It has no connection to the makers of the film or to Anthropic, Google or OpenAI.
+
+## Changes
+
+- **Version 2, 26 December 2026, before any grade was given.** The first evidence file arrived while this change was being written; nobody had read it. "Partly" is now split into "nearly" and "first steps". The tests for "yes" and "partly" are unchanged. Reason: a first draft of the picture, with provisional lights for Claude only, had thirteen yellow windows that meant very different things. The split applies to all three companies, and the grader makes it, not Claude.

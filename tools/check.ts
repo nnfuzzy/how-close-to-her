@@ -92,7 +92,7 @@ for await (const round of Deno.readDir("data/snapshots")) {
       `${path}: names the provider ${evidence.provider}`,
     );
     want(
-      evidence.rules_version === list.rules_version,
+      evidence.rules_version <= list.rules_version,
       `${path}: wrong rules version`,
     );
     want(

@@ -1,10 +1,13 @@
 // Draws the picture for a post: a house at dusk with one window per ability.
 // The lowest floor holds the everyday things, the last window at the top is
-// "Leaves". A window is lit when an assistant can do it today.
+// "Leaves". A window is lit when an assistant can do it today; the further the
+// blind is down, the more is missing. The date says when it is expected.
 //   deno task image <lights.json> <out.png>
-// lights.json: { "who": "…", "when": "…", "draft": true, "lights": { "talk": "partly", … } }
+// lights.json: { "who": "…", "when": "…", "draft": true, "lights": { "talk": "nearly", … },
+//                "dates": { "talk": "Q2 ’27", … } }
 
-type Light = "yes" | "partly" | "no" | "open";
+type Light = "yes" | "nearly" | "first steps" | "no" | "open";
+const KINDS: Light[] = ["yes", "nearly", "first steps", "no", "open"];
 type Ability = { id: string; icon: string; short: string; scored: boolean };
 
 const [lightsPath, outPath] = Deno.args;
@@ -18,10 +21,17 @@ const { abilities }: { abilities: Ability[] } = JSON.parse(
 const input = JSON.parse(await Deno.readTextFile(lightsPath));
 const light = (a: Ability): Light => {
   const value = a.scored ? input.lights[a.id] : "open";
-  if (!["yes", "partly", "no", "open"].includes(value)) {
+  if (!KINDS.includes(value)) {
     throw new Error(`${a.id}: no light`);
   }
   return value;
+};
+const date = (a: Ability): string => {
+  const kind = light(a);
+  if (kind === "yes") return "now";
+  if (kind === "open") return "?";
+  if (!input.dates[a.id]) throw new Error(`${a.id}: no date`);
+  return input.dates[a.id];
 };
 
 const icons = new Map<string, string>();
@@ -44,7 +54,8 @@ const pane = { w: pitch.x - 16, h: pitch.y - 16 };
 
 const LOOK: Record<Light, { fill: string; edge: string; ink: string }> = {
   yes: { fill: "url(#yes)", edge: "#d9ffe0", ink: "#0d3320" },
-  partly: { fill: "url(#partly)", edge: "#ffe2a3", ink: "#43270a" },
+  nearly: { fill: "url(#nearly)", edge: "#fff0b0", ink: "#40300a" },
+  "first steps": { fill: "url(#first)", edge: "#ffc794", ink: "#3f1c06" },
   no: { fill: "#7a1d2b", edge: "#d4505c", ink: "#ffc9c4" },
   open: { fill: "none", edge: "#7a6a99", ink: "#c3b5de" },
 };
@@ -52,13 +63,14 @@ const LOOK: Record<Light, { fill: string; edge: string; ink: string }> = {
 const pane_ = (kind: Light, w: number, h: number) => {
   const { fill, edge } = LOOK[kind];
   const dash = kind === "open" ? ' stroke-dasharray="7 6"' : "";
-  const blind = kind === "partly"
-    ? [0.05, 0.13].map((f) =>
-      `<rect x="3" y="${h * f}" width="${w - 6}" height="${
-        h * 0.045
-      }" fill="#b86f1c" opacity=".55"/>`
-    ).join("")
-    : "";
+  const slats = kind === "nearly" ? 1 : kind === "first steps" ? 3 : 0;
+  const blind = Array.from(
+    { length: slats },
+    (_, i) =>
+      `<rect x="3" y="${h * (0.045 + i * 0.065)}" width="${w - 6}" height="${
+        h * 0.035
+      }" fill="#6b3208" opacity=".5"/>`,
+  ).join("");
   return `<rect width="${w}" height="${h}" rx="5" fill="${fill}" stroke="${edge}" stroke-width="2"${dash}/>${blind}`;
 };
 
@@ -67,46 +79,46 @@ const windows = abilities.map((a, i) => {
   const floor = Math.floor(i / COLUMNS); // 0 is the ground floor
   const x = house.x + 12 + (i % COLUMNS) * pitch.x + 8;
   const y = house.y + 13 + (FLOORS - 1 - floor) * pitch.y + 8;
-  const size = 46;
+  const size = 44;
+  const ink = LOOK[kind].ink;
   return `<g transform="translate(${x} ${y})"${
     kind === "yes" ? ' filter="url(#glow)"' : ""
   }>
     ${pane_(kind, pane.w, pane.h)}
-    <g transform="translate(${(pane.w - size) / 2} ${
-    kind === "partly" ? 26 : 18
-  }) scale(${size / 24})"
-       fill="none" stroke="${
-    LOOK[kind].ink
-  }" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${
+    <g transform="translate(12 27) scale(${
+    size / 24
+  })" fill="none" stroke="${ink}"
+       stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${
     icons.get(a.icon)
   }</g>
-    <text x="${pane.w / 2}" y="${
+    <text x="${
+    pane.w - 13
+  }" y="58" text-anchor="end" font-size="25" font-weight="700" fill="${ink}">${
+    date(a)
+  }</text>
+    <text x="13" y="${
     pane.h - 13
-  }" text-anchor="middle" font-size="24" font-weight="600" fill="${
-    LOOK[kind].ink
-  }">${a.short}</text>
+  }" font-size="23.5" font-weight="600" fill="${ink}">${a.short}</text>
   </g>`;
 }).join("\n");
 
 const count = (kind: Light) =>
   abilities.filter((a) => light(a) === kind).length;
+const NAMES: Record<Light, string> = {
+  yes: "Can do it",
+  nearly: "Nearly",
+  "first steps": "First steps",
+  no: "Not yet",
+  open: "No test",
+};
 let legendX = house.x;
-const legend =
-  ([["yes", "Can do it"], ["partly", "Partly"], ["no", "Not yet"], [
-    "open",
-    "Nobody can test it",
-  ]] as [
-    Light,
-    string,
-  ][]).map(([kind, name]) => {
-    const label = `${name}: ${count(kind)}`;
-    const item = `<g transform="translate(${legendX} 1243)">${
-      pane_(kind, 38, 28)
-    }
-    <text x="50" y="23" font-size="27" font-weight="600" fill="#fff1df">${label}</text></g>`;
-    legendX += 50 + label.length * 13.6 + 34;
-    return item;
-  }).join("");
+const legend = KINDS.map((kind) => {
+  const label = `${NAMES[kind]} ${count(kind)}`;
+  const item = `<g transform="translate(${legendX} 1235)">${pane_(kind, 38, 28)}
+    <text x="48" y="23" font-size="26" font-weight="600" fill="#fff1df">${label}</text></g>`;
+  legendX += 48 + label.length * 12.6 + 28;
+  return item;
+}).join("");
 
 const struts = Array.from({ length: 12 }, (_, i) => house.x + 40 + i * 82).map((
   x,
@@ -132,7 +144,8 @@ html, body { margin: 0; } svg { display: block; font-family: Sign; }
     <stop offset=".62" stop-color="#b9566a"/><stop offset=".9" stop-color="#f0a071"/>
   </linearGradient>
   <linearGradient id="yes" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9f5c4"/><stop offset="1" stop-color="#5fd488"/></linearGradient>
-  <linearGradient id="partly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset="1" stop-color="#f2a93b"/></linearGradient>
+  <linearGradient id="nearly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffec9c"/><stop offset="1" stop-color="#f6cb41"/></linearGradient>
+  <linearGradient id="first" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb877"/><stop offset="1" stop-color="#e67c32"/></linearGradient>
   <filter id="glow" x="-30%" y="-40%" width="160%" height="180%"><feDropShadow dx="0" dy="0" stdDeviation="11" flood-color="#7df0a4" flood-opacity=".55"/></filter>
   <filter id="neon" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#ff9a6b" flood-opacity=".7"/></filter>
 </defs>
@@ -156,7 +169,10 @@ ${struts}
 <rect x="0" y="1214" width="${W}" height="${H - 1214}" fill="#0f0a1c"/>
 ${windows}
 ${legend}
-<text x="${house.x}" y="1318" font-size="25" font-weight="500" fill="#cdbde6">30 things Samantha does in the film, and what ${input.who} can do. ${input.when}.</text>
+<g font-size="24" font-weight="500" fill="#cdbde6">
+  <text x="${house.x}" y="1301">30 things Samantha does in the film, and what ${input.who} can do. ${input.when}.</text>
+  <text x="${house.x}" y="1331">The dates are ${input.who}’s own guesses.</text>
+</g>
 ${
   input.draft
     ? `<g transform="translate(${
@@ -196,6 +212,6 @@ if (!chrome.success) {
 console.log(
   outPath,
   Object.fromEntries(
-    (["yes", "partly", "no", "open"] as Light[]).map((k) => [k, count(k)]),
+    KINDS.map((k) => [k, count(k)]),
   ),
 );
