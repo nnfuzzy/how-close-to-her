@@ -1,0 +1,31 @@
+{
+  "made": "2026-12-26",
+  "by": "Claude Opus 5.6",
+  "note": "Guesses of one model, for the first of the three assistants that gets a yes. A year is meant up to its last day.",
+  "forecasts": {
+    "fast-reading": {
+      "when": "2027",
+      "why": "A whole book already fits into one request, and the fastest setting we found needs a little over two seconds for its first answer. One second is a small step from there."
+    },
+    "grow": {
+      "when": "2029",
+      "why": "All three keep notes about a person. We found no announcement of a model that itself goes on learning from one person."
+    },
+    "body": {
+      "when": "2029",
+      "why": "Partners and developers already move real robots with all three. What is missing is a robot for the home that ordinary people can buy."
+    },
+    "one-self": {
+      "when": "no date",
+      "why": "The makers keep the conversations of different people apart on purpose."
+    },
+    "without-words": {
+      "when": "2028",
+      "why": "It has been shown in research with open models. The released products still pass text from agent to agent."
+    },
+    "self-upgrade": {
+      "when": "2028",
+      "why": "Two of the makers say that AI does a large share of their research work, and that people still lead it."
+    }
+  }
+}

@@ -3,7 +3,7 @@
 // "Leaves". A window is lit when an assistant can do it today; the further the
 // blind is down, the more is missing. The date says when it is expected.
 //   deno task image <lights.json> <out.png>
-// lights.json comes from `deno task lights`, or by hand for a draft: { "who": "…", "when": "…", "draft": true, "lights": { "talk": "nearly", … },
+// lights.json comes from `deno task lights`, or by hand for a draft: { "who": "…", "when": "…", "draft": true or "a note", "lights": { "talk": "nearly", … },
 //                "dates": { "talk": "Q2 ’27", … } }
 
 type Light = "yes" | "nearly" | "first steps" | "no" | "open";
@@ -183,7 +183,9 @@ ${
   input.draft
     ? `<g transform="translate(${
       W - 50
-    } 150)"><text text-anchor="end" font-size="34" font-weight="700" fill="#ffd98a">Draft</text><text y="34" text-anchor="end" font-size="24" font-weight="500" fill="#ffd98a">not graded yet</text></g>`
+    } 150)"><text text-anchor="end" font-size="34" font-weight="700" fill="#ffd98a">Draft</text><text y="34" text-anchor="end" font-size="24" font-weight="500" fill="#ffd98a">${
+      typeof input.draft === "string" ? input.draft : "not graded yet"
+    }</text></g>`
     : ""
 }
 </svg>`;

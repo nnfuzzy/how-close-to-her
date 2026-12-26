@@ -2,7 +2,7 @@
 
 In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes music, falls in love and finally leaves. This project checks, one ability at a time, what Claude, Gemini and ChatGPT can do of that today, and repeats the check every few months.
 
-**Status: private draft.** The rules and the list of abilities are fixed. The evidence of the first round is in. There are no grades yet.
+**Status: private draft.** The rules and the list of abilities are fixed. The first round, of 26 December 2026, is graded by six judges; five of its 75 cases have no majority and wait for a person.
 
 ## How it works
 
