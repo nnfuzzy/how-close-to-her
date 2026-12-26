@@ -67,6 +67,8 @@ The other 66 grades were not checked. The first round stays as it was published.
 
 You can run it yourself. You need Deno, Chrome (set `CHROME` to its path if you are not on a Mac) and a key for OpenRouter (`OPENROUTER_API_KEY`); the six judges cost 7.80 dollars in the first round. The passages the judges read are not in the repository, because they belong to the sites they come from. So a new round collects its own.
 
+The keys go into a file called `.env`. `.env.example` lists them and says what each one is for: copy it to `.env` and fill it in. Git ignores that file.
+
 ## Search with three models
 
 In the first round only Claude searched. These tools let GPT, Gemini and Claude search in the same way, and they were used for the test above. They are not part of `NEW_ROUND.md` yet.

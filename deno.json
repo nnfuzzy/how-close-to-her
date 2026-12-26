@@ -2,9 +2,9 @@
   "tasks": {
     "check": "deno run --allow-read=data,cache --allow-net tools/check.ts",
     "page": "deno run --allow-net --allow-write=cache tools/page.ts",
-    "collect": "deno run --allow-read --allow-write=cache --allow-env --allow-sys --allow-net=openrouter.ai,api.tavily.com,aws.api.smith.langchain.com,api.smith.langchain.com,eu.api.smith.langchain.com tools/collect.ts",
-    "codex": "deno run --allow-read --allow-write --allow-env --allow-sys --allow-run=codex --allow-net=api.tavily.com tools/codex.ts",
-    "grade": "deno run --allow-read=data,cache --allow-write=data,cache --allow-env=OPENROUTER_API_KEY --allow-net=openrouter.ai tools/grade.ts",
+    "collect": "deno run --env-file --allow-read --allow-write=cache --allow-env --allow-sys --allow-net=openrouter.ai,api.tavily.com,aws.api.smith.langchain.com,api.smith.langchain.com,eu.api.smith.langchain.com tools/collect.ts",
+    "codex": "deno run --env-file --allow-read --allow-write --allow-env --allow-sys --allow-run=codex --allow-net=api.tavily.com tools/codex.ts",
+    "grade": "deno run --env-file --allow-read=data,cache --allow-write=data,cache --allow-env=OPENROUTER_API_KEY --allow-net=openrouter.ai tools/grade.ts",
     "image": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/image.ts",
     "city": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/city.ts",
     "panes": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/panes.ts",
@@ -13,7 +13,7 @@
     "masked": "deno run --allow-read=data,cache --allow-write=cache tools/masked.ts",
     "lights": "deno run --allow-read=data --allow-write=data tools/lights.ts",
     "compare": "deno run --allow-read=data tools/compare.ts",
-    "langsmith": "deno run --allow-read=data,cache --allow-write=cache --allow-env=LANGSMITH_API_KEY,LANGSMITH_ENDPOINT --allow-net=aws.api.smith.langchain.com,api.smith.langchain.com,eu.api.smith.langchain.com tools/langsmith.ts"
+    "langsmith": "deno run --env-file --allow-read=data,cache --allow-write=cache --allow-env=LANGSMITH_API_KEY,LANGSMITH_ENDPOINT --allow-net=aws.api.smith.langchain.com,api.smith.langchain.com,eu.api.smith.langchain.com tools/langsmith.ts"
   },
   "imports": {
     "genkit": "npm:genkit@^1.45.0",
