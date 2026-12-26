@@ -42,7 +42,7 @@ if (problems.length > 0) {
   Deno.exit(1);
 }
 const month = new Intl.DateTimeFormat("en-GB", {
-  month: "long",
+  month: "short",
   year: "numeric",
   timeZone: "UTC",
 }).format(new Date(round));
@@ -53,9 +53,13 @@ await Deno.writeTextFile(
     {
       caption: [
         "30 things from the film. A window shows the best of Claude, Gemini and ChatGPT.",
-        `Graded by six AI models in ${month}. The dates are guesses by ${
-          result.forecasts!.by
-        }.`,
+        `Graded by six AI models${
+          result.decided
+            ? `, ${result.decided} ${
+              result.decided === 1 ? "tie" : "ties"
+            } by a person`
+            : ""
+        }, ${month}. Dates: guesses by ${result.forecasts!.by}.`,
       ],
       draft: false,
       lights,

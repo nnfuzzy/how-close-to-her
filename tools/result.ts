@@ -19,6 +19,7 @@ export type Result = {
   rules_version: number;
   cells: Record<string, string>;
   open: string[];
+  decided: number;
   forecasts: Forecasts | null;
 };
 
@@ -62,6 +63,7 @@ export async function loadRound(round: string): Promise<Result> {
     round,
     rules_version: grades.rules_version,
     cells,
+    decided: Object.keys(decided).length,
     open: Object.keys(cells).filter((id) => cells[id] === "disputed"),
     forecasts: await optional(`${folder}/forecasts.json`),
   };
