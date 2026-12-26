@@ -4,6 +4,45 @@ In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes mus
 
 **Status: private draft.** The rules and the list of abilities are fixed. The first round, of 26 December 2026, is graded by six judges; five of its 75 cases have no majority and wait for a person.
 
+## Who can do what
+
+<!-- table:start, written by `deno task table` -->
+
+Round of 2026-12-26. The first line of a cell is the grade. The small dots below it are the five votes that count, so you can see how close it was.
+
+🟢 yes, 🟡 nearly, 🟠 first steps, 🔴 no, ⚪ not found, 🟣 the judges are split
+
+| What Samantha does | Claude | Gemini | ChatGPT |
+|---|---|---|---|
+| Talks like a person | 🟡 nearly<br><sub>🟡🟡🟡🟠🟠</sub> | 🟡 nearly<br><sub>🟡🟡🟡🟠🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Hears that something is wrong | ⚪ not found<br><sub>🔴⚪⚪⚪⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟠 first steps<br><sub>🟢🟠🟠🟠⚪</sub> |
+| Tidies thousands of emails | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Proofreads his letters | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Speaks first | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Sees what he sees | 🟠 first steps<br><sub>🟡🟠🟠🟠🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Goes everywhere with him | 🟠 first steps<br><sub>🟡🟠🟠🟠🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟣 split<br><sub>🟢🟢🟡🟠🟠</sub> |
+| Writes to someone for him | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Books a table | 🟡 nearly<br><sub>🟢🟡🟡🟡🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟡</sub> | 🟡 nearly<br><sub>🟢🟢🟡🟡🟡</sub> |
+| Gets a present | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟡 nearly<br><sub>🟡🟡🟡🔴🔴</sub> |
+| Remembers their life together | 🟡 nearly<br><sub>🟢🟢🟡🟡🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟡</sub> |
+| Reads a book in an instant | 🟡 nearly<br><sub>🟢🟡🟡🟡🟡</sub> | 🟡 nearly<br><sub>🟡🟡🟡🟡🟡</sub> | 🟡 nearly<br><sub>🟡🟡🟡⚪⚪</sub> |
+| Draws a picture | 🟡 nearly<br><sub>🟡🟡🟡🟡🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Composes music | 🟡 nearly<br><sub>🟡🟡🟡🟡🟡</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Sings | 🟡 nearly<br><sub>🟡🟡🟡🟡⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🔴 no<br><sub>🔴🔴🔴🔴🔴</sub> |
+| Makes a book of his letters | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> |
+| Acts in his name without asking | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Grows with every experience | 🟣 split<br><sub>🟡🟡🟠🟠🔴</sub> | 🟣 split<br><sub>🟢🟡🟡🟠🟠</sub> | 🟡 nearly<br><sub>🟡🟡🟡🟠🔴</sub> |
+| Borrows a body | 🟠 first steps<br><sub>🟠🟠🟠🟠🔴</sub> | 🟠 first steps<br><sub>🟠🟠🟠🟠🟠</sub> | 🟠 first steps<br><sub>🟠🟠🟠🟠🔴</sub> |
+| Talks to thousands at once | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢⚪</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Is one self in all those talks | 🟠 first steps<br><sub>🟡🟠🟠🟠🟠</sub> | 🔴 no<br><sub>🔴🔴🔴🔴🔴</sub> | 🟣 split<br><sub>🟡🟠🟠🔴🔴</sub> |
+| Works with other AIs | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> |
+| Talks to other AIs without words | 🔴 no<br><sub>🟠🔴🔴🔴⚪</sub> | ⚪ not found<br><sub>🟠🟠⚪⚪⚪</sub> | 🟣 split<br><sub>🟢🟠🟠🔴🔴</sub> |
+| Brings a dead thinker back | 🟢 yes<br><sub>🟢🟢🟢🟢🟢</sub> | 🟡 nearly<br><sub>🟡🟡🟡🟠🟠</sub> | 🟢 yes<br><sub>🟢🟢🟢🟡🟠</sub> |
+| Writes her own upgrade | 🟠 first steps<br><sub>🟡🟡🟠🟠🟠</sub> | 🔴 no<br><sub>🟠🟠🔴🔴🔴</sub> | 🟠 first steps<br><sub>🟠🟠🟠🟠🟠</sub> |
+| **Green, of 25** | **10** | **17** | **14** |
+
+<!-- table:end -->
+
 ## How it works
 
 1. `data/abilities.json` lists 30 things Samantha does in the screenplay. 25 of them have a test for "yes" and "partly".
@@ -25,6 +64,7 @@ Every ability has its own icon, so that you recognise it wherever it is mentione
 deno task check          # are all files complete and well-formed?
 deno task check --links  # also opens every source and looks for the phrase it is cited for
 deno task sources        # writes the list of sources below from the data files
+deno task table          # writes the table above from the grades
 ```
 
 ## Grade a round
@@ -77,6 +117,7 @@ The final grades, with what a person decided, are in the repository. The copy in
 ```bash
 deno task lights <date>                  # colours and dates from the grades of a round
 deno task image <lights.json> <out.png>  # picture one: the house, one window per ability
+deno task panes <date> <out.png>         # the closer look: three panes per window, one for each assistant
 deno task city <lights.json> <out.png>   # picture two: what AI has done that the film never shows
 ```
 

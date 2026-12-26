@@ -6,6 +6,8 @@
 // lights.json comes from `deno task lights`, or by hand for a draft: { "who": "…", "when": "…", "draft": true or "a note", "lights": { "talk": "nearly", … },
 //                "dates": { "talk": "Q2 ’27", … } }
 
+import { font, icon, render } from "./draw.ts";
+
 type Light = "yes" | "nearly" | "first steps" | "no" | "open";
 const KINDS: Light[] = ["yes", "nearly", "first steps", "no", "open"];
 type Ability = { id: string; icon: string; short: string; scored: boolean };
@@ -41,16 +43,7 @@ const caption: string[] = input.caption ?? [
 ];
 
 const icons = new Map<string, string>();
-for (const a of abilities) {
-  const svg = await Deno.readTextFile(`assets/icons/${a.icon}.svg`);
-  icons.set(
-    a.icon,
-    svg.slice(
-      svg.indexOf(">", svg.indexOf("<svg")) + 1,
-      svg.lastIndexOf("</svg>"),
-    ),
-  );
-}
+for (const a of abilities) icons.set(a.icon, await icon(a.icon));
 
 const W = 1080, H = 1350;
 const COLUMNS = 5, FLOORS = 6;
@@ -132,15 +125,8 @@ const struts = Array.from({ length: 12 }, (_, i) => house.x + 40 + i * 82).map((
   "",
 );
 
-const font = btoa(
-  Array.from(
-    await Deno.readFile("assets/fonts/bricolage-grotesque-latin.woff2"),
-    (b) => String.fromCharCode(b),
-  ).join(""),
-);
-
 const html = `<!doctype html><meta charset="utf-8"><style>
-@font-face { font-family: Sign; src: url(data:font/woff2;base64,${font}); font-weight: 200 800; }
+@font-face { font-family: Sign; src: url(data:font/woff2;base64,${await font()}); font-weight: 200 800; }
 html, body { margin: 0; } svg { display: block; font-family: Sign; }
 </style>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
@@ -190,33 +176,7 @@ ${
 }
 </svg>`;
 
-const page = await Deno.makeTempFile({ suffix: ".html" });
-const profile = await Deno.makeTempDir();
-await Deno.writeTextFile(page, html);
-const chrome = await new Deno.Command(
-  Deno.env.get("CHROME") ??
-    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-  {
-    args: [
-      "--headless=new",
-      `--user-data-dir=${profile}`,
-      "--hide-scrollbars",
-      "--force-device-scale-factor=2",
-      `--window-size=${W},${H}`,
-      `--screenshot=${
-        outPath.startsWith("/") ? outPath : `${Deno.cwd()}/${outPath}`
-      }`,
-      `file://${page}`,
-    ],
-    stderr: "piped",
-  },
-).output();
-await Deno.remove(page);
-await Deno.remove(profile, { recursive: true }).catch(() => {});
-if (!chrome.success) {
-  console.error(new TextDecoder().decode(chrome.stderr).slice(-800));
-  Deno.exit(1);
-}
+await render(html, outPath, W, H);
 console.log(
   outPath,
   Object.fromEntries(

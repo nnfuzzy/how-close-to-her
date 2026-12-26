@@ -5,6 +5,8 @@
     "grade": "deno run --allow-read=data,cache --allow-write=data,cache --allow-env=OPENROUTER_API_KEY --allow-net=openrouter.ai tools/grade.ts",
     "image": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/image.ts",
     "city": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/city.ts",
+    "panes": "deno run --allow-read --allow-write --allow-env=CHROME,TMPDIR --allow-run tools/panes.ts",
+    "table": "deno run --allow-read=data,README.md --allow-write=README.md tools/table.ts",
     "sources": "deno run --allow-read=data,README.md --allow-write=README.md tools/sources.ts",
     "masked": "deno run --allow-read=data,cache --allow-write=cache tools/masked.ts",
     "lights": "deno run --allow-read=data --allow-write=data tools/lights.ts",

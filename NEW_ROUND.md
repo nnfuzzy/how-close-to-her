@@ -61,8 +61,10 @@ Go through `data/not-in-the-script.json`: does every status still hold (a drug m
 deno task lights <date>
 deno task image data/snapshots/<date>/lights.json cache/picture-1.png
 deno task city data/snapshots/<date>/lights.json cache/picture-2.png
+deno task panes <date> cache/closer.png
+deno task table      # the traffic lights in the README
 deno task sources    # the list in the README
 deno task compare    # what changed since the last round, and which forecasts came true
 ```
 
-The comparison is the story of the next post. Look at both pictures in phone size before anyone posts them.
+The comparison is the story of the next post. Look at all pictures in phone size before anyone posts them.
