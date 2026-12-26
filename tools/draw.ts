@@ -4,6 +4,9 @@
 export const SKY = `<stop offset="0" stop-color="#12161b"/>
     <stop offset="1" stop-color="#1f262d"/>`;
 
+/** Where the rules, the votes and the sources are; it stands on every picture. */
+export const ADDRESS = "github.com/nnfuzzy/how-close-to-her";
+
 /** The inside of a Lucide icon, so that the picture sets size and colour itself. */
 export async function icon(name: string): Promise<string> {
   const svg = await Deno.readTextFile(`assets/icons/${name}.svg`);

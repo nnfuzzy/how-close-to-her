@@ -54,7 +54,7 @@ const TOWERS: Record<string, Box> = {
   Biology: { x: 377, y: 408, w: 326 },
   Medicine: { x: 720, y: 376, w: 326 },
 };
-import { SKY } from "./draw.ts";
+import { ADDRESS, SKY } from "./draw.ts";
 
 const INK = "#1b2026";
 
@@ -172,7 +172,8 @@ ${house}
 <rect x="0" y="${GROUND}" width="${W}" height="${H - GROUND}" fill="#0c0f13"/>
 <g font-size="26" font-weight="500" fill="#bcc5cd">
   <text x="42" y="1286">In the screenplay, no AI does any of this. Work of many labs, not of one assistant.</text>
-  <text x="42" y="1322">Each window has a source, opened on ${day}.</text>
+  <text x="42" y="1322">Every source opened on ${day}.</text>
+  <text x="1038" y="1322" text-anchor="end" font-weight="700" fill="#f5f2ea">${ADDRESS}</text>
 </g>
 ${
   input.draft

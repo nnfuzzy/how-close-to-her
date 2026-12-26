@@ -4,7 +4,7 @@
 // count, the further it is down. A pane without a majority says so.
 //   deno task panes <date> <out.png>
 
-import { font, icon, render, SKY } from "./draw.ts";
+import { ADDRESS, font, icon, render, SKY } from "./draw.ts";
 import { read } from "./cases.ts";
 import { PROVIDERS } from "./mask.ts";
 import { loadRound, NAMES } from "./result.ts";
@@ -49,7 +49,7 @@ const LOOK: Record<string, { name: string; fill: string; edge: string }> = {
 };
 
 const W = 1080, H = 1350, COLUMNS = 5, FLOORS = 5;
-const house = { x: 50, y: 270, w: 980, h: 906 };
+const house = { x: 50, y: 270, w: 980, h: 878 };
 const pitch = { x: (house.w - 24) / COLUMNS, y: (house.h - 20) / FLOORS };
 const frame = { w: pitch.x - 14, h: pitch.y - 14 };
 
@@ -126,7 +126,7 @@ let legendX = house.x;
 const shown = new Set(Object.values(result.cells));
 const legend = Object.entries(LOOK).filter(([grade]) => shown.has(grade)).map(
   ([grade, { name }]) => {
-    const item = `<g transform="translate(${legendX} 1200)">${
+    const item = `<g transform="translate(${legendX} 1170)">${
       pane(grade, SAMPLE[grade] ?? null, 26, 34)
     }<text x="35" y="25" font-size="22" font-weight="600" fill="#f5f2ea">${name}</text></g>`;
     legendX += 35 + WIDTH[grade] + 40;
@@ -170,17 +170,18 @@ ${key}
 <rect x="${house.x}" y="${house.y}" width="${house.w}" height="${
   H - house.y
 }" fill="#29313a"/>
-<rect x="0" y="1180" width="${W}" height="${H - 1180}" fill="#0c0f13"/>
+<rect x="0" y="1152" width="${W}" height="${H - 1152}" fill="#0c0f13"/>
 ${windows}
 ${legend}
 <g font-size="24" font-weight="500" fill="#bcc5cd">
-  <text x="${house.x}" y="1268">Colour: the grade most judges gave. Blind: the lower the votes, the further down.</text>
-  <text x="${house.x}" y="1299">Graded by six AI models, none on its own company${ties}, ${month}.</text>
-  <text x="${house.x}" y="1330">${
+  <text x="${house.x}" y="1238">Colour: the grade most judges gave. Blind: the lower the votes, the further down.</text>
+  <text x="${house.x}" y="1269">Graded by six AI models, none on its own company${ties}, ${month}.</text>
+  <text x="${house.x}" y="1300">${
   result.forecasts
     ? `A year: when ${result.forecasts.by} expects the first green pane.`
     : ""
 }</text>
+  <text x="${house.x}" y="1333" font-weight="700" fill="#f5f2ea">${ADDRESS}</text>
 </g>
 </svg>`;
 

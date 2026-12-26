@@ -4,7 +4,7 @@ In 2013 the film *Her* showed Samantha, an AI that reads your mail, composes mus
 
 **Made by talking, in one evening.** Nobody had planned this project. It came out of a voice call with Claude Code on 26 December 2026, and the first round was collected, graded and drawn the same evening. The person behind it talked and made the decisions, and typed almost nothing. Claude Opus 5.6 searched for the sources and wrote the rules, the code and the texts. So one of the three assistants compared here also did the work. That is why six models from six companies vote, none of them counts for its own company, and every finding has a link you can check.
 
-**Status: private draft.** The rules and the list of abilities are fixed. The first round, of 26 December 2026, is graded by six judges; five of its 75 cases had no majority. There a person decided for the middle one of the five votes, after the votes were known (`decisions.json`).
+**Status: first round done.** The next one is planned for late January 2027. The round of 26 December 2026 was graded by six judges; five of its 75 cases had no majority. There a person decided for the middle one of the five votes, after the votes were known (`decisions.json`).
 
 ## Who can do what
 
@@ -59,6 +59,8 @@ Every ability has its own icon, so that you recognise it wherever it is mentione
 ## A new round
 
 `NEW_ROUND.md` has the eight steps, from collecting to the pictures. `deno task compare` then shows what changed since the last round and which forecasts came true.
+
+You can run it yourself. You need Deno, Chrome (set `CHROME` to its path if you are not on a Mac) and a key for OpenRouter (`OPENROUTER_API_KEY`); the six judges cost 7.80 dollars in the first round. The passages the judges read are not in the repository, because they belong to the sites they come from. So a new round collects its own.
 
 ## Check the data
 
@@ -182,3 +184,7 @@ What each page is cited for, with the exact phrase, stands in `data/snapshots/20
 <!-- sources:end -->
 
 This is a fan project. It has no connection to the makers of the film or to Anthropic, Google or OpenAI.
+
+## Licence
+
+The code, the rules and the data are under the MIT licence (`LICENSE`). The icons are from [Lucide](https://lucide.dev) and the font is Bricolage Grotesque; both keep their own licences, next to the files. Short quotes belong to their sources.

@@ -6,7 +6,7 @@
 // lights.json comes from `deno task lights`, or by hand for a draft: { "who": "…", "when": "…", "draft": true or "a note", "lights": { "talk": "nearly", … },
 //                "dates": { "talk": "Q2 ’27", … } }
 
-import { font, icon, render, SKY } from "./draw.ts";
+import { ADDRESS, font, icon, render, SKY } from "./draw.ts";
 
 type Light = "yes" | "nearly" | "first steps" | "no" | "open";
 const KINDS: Light[] = ["yes", "nearly", "first steps", "no", "open"];
@@ -47,7 +47,7 @@ for (const a of abilities) icons.set(a.icon, await icon(a.icon));
 
 const W = 1080, H = 1350;
 const COLUMNS = 5, FLOORS = 6;
-const house = { x: 50, y: 424, w: 980, h: 790 };
+const house = { x: 50, y: 424, w: 980, h: 762 };
 const pitch = { x: (house.w - 24) / COLUMNS, y: (house.h - 26) / FLOORS };
 const pane = { w: pitch.x - 16, h: pitch.y - 16 };
 
@@ -113,7 +113,7 @@ const NAMES: Record<Light, string> = {
 let legendX = house.x;
 const legend = KINDS.map((kind) => {
   const label = `${NAMES[kind]} ${count(kind)}`;
-  const item = `<g transform="translate(${legendX} 1235)">${pane_(kind, 38, 28)}
+  const item = `<g transform="translate(${legendX} 1207)">${pane_(kind, 38, 28)}
     <text x="48" y="23" font-size="26" font-weight="600" fill="#f5f2ea">${label}</text></g>`;
   legendX += 48 + label.length * 12.6 + 28;
   return item;
@@ -157,12 +157,13 @@ ${struts}
 <rect x="${house.x}" y="${house.y}" width="${house.w}" height="${
   H - house.y
 }" fill="#29313a"/>
-<rect x="0" y="1214" width="${W}" height="${H - 1214}" fill="#0c0f13"/>
+<rect x="0" y="1186" width="${W}" height="${H - 1186}" fill="#0c0f13"/>
 ${windows}
 ${legend}
 <g font-size="24" font-weight="500" fill="#bcc5cd">
-  <text x="${house.x}" y="1301">${caption[0]}</text>
-  <text x="${house.x}" y="1331">${caption[1]}</text>
+  <text x="${house.x}" y="1272">${caption[0]}</text>
+  <text x="${house.x}" y="1302">${caption[1]}</text>
+  <text x="${house.x}" y="1333" font-weight="700" fill="#f5f2ea">${ADDRESS}</text>
 </g>
 ${
   input.draft
